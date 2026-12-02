@@ -2595,6 +2595,14 @@
   ],
   "announcements": [
     {
+      "id": "869637aaa828ba47b0abc1ea6dcb44d7048c",
+      "title": "Medidas antitrampa",
+      "title_es": "Medidas antitrampa",
+      "pub_timestamp": "1796108400",
+      "category": "anti_cheat",
+      "heroChanges": []
+    },
+    {
       "id": "520e7e2bad2cba45b2aafd2aff67fcbc3ea6",
       "title": "Medidas antitrampa",
       "title_es": "Medidas antitrampa",
