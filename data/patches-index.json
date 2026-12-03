@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-02",
+      "title": "Anuncio de actualización del servidor-03/12",
+      "count": 1,
+      "firstPatchId": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+      "lastPatchId": "41d15390a2fe4a4cf1abda9a89f41679d0b3"
+    },
+    {
       "date": "2026-11-16",
       "title": "Anuncio de actualización del servidor-17/11",
       "count": 1,

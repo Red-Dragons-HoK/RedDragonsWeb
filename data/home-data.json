@@ -1,6 +1,57 @@
 {
   "patches": [
     {
+      "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+      "title": "Anuncio de actualización del servidor-03/12",
+      "title_es": "Anuncio de actualización del servidor-03/12",
+      "pub_timestamp": "1796205600",
+      "category": "server_update",
+      "heroChanges": [
+        {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nNuevo efecto: al iniciar el regreso a la base, toca de nuevo para viajar en una nube voladora y llegar más rápido. El vuelo se puede interrumpir.\n\nHabilidad 2\n\nAjustes en los efectos:\n\nAntes: Wukong se impulsa en la dirección indicada. Si encuentra un objetivo en el camino, salta por los aires y obtiene un aumento del 90% de velocidad de movimiento que disminuye gradualmente durante 1s. El salto se interrumpe al usar un ataque básico o una habilidad.\n\nAhora: si Wukong impacta contra un objetivo enemigo al desplazarse, invoca un Doppelgänger que inflige 320 (+64 por nivel de habilidad) (+100% de ataque físico adicional) de daño físico (no puede asestar golpes críticos ni activar el robo de vida de los ataques básicos e inflige entre un 25% y un 50% más de daño al Jefe Supremo y al Tirano). Si el objetivo es un súbdito o un monstruo (excepto el Jefe Supremo y el Tirano) y tiene menos del 15% de su salud máx., lo elimina al instante.\n\nDefinitiva\n\nDaño adicional de marca:\n\nAntes: 270 (+135 por nivel de habilidad)\n\nAhora: 240 (+120 por nivel de habilidad) (+65% de ataque físico adicional)",
+          "lane": null
+        },
+        {
+          "displayName": "Mi Yue",
+          "name": "Mi Yue",
+          "changesText": "Mejoras de calidad\n\nCambios de mecánicas\n\nPasiva\n\nMejoras en la selección de objetivos: se ajustó la lógica de los sirvientes sombríos para que no ataquen automáticamente cuando Mi Yue esté fuera del campo de visión del objetivo enemigo.\n\nAjustes de efectos: inflige 40-80 (+8% de ataque mágico) de daño mágico a los héroes. El daño aumenta un 100% contra unidades que no son héroes.\n\nHabilidad 1\n\nDaño base:\n\nAntes: 200 (+20 por nivel de habilidad) (+24% de ataque mágico)\n\nAhora: 200 (+40 por nivel de habilidad) (+35% de ataque mágico)\n\nHabilidad 2\n\nNuevo efecto: el vínculo también se extenderá a otros 2/3/4 enemigos cercanos (la cantidad aumenta en los niveles de habilidad 3 y 5).\n\nMejoras en la jugabilidad de la habilidad\n\nAjustes de efectos: por cada enemigo vinculado, recupera 35 (+7 por nivel de habilidad) (+0.5% de salud adicional) de salud (la mitad si no es un héroe), inflige 35 (+7 por nivel de habilidad) (+7% de ataque mágico) de daño mágico al objetivo (una vez cada 0.5s durante 4s) y lo ralentiza hasta un 15% (+3% por nivel de habilidad). La ralentización aumenta con el tiempo y alcanza su intensidad máxima a los 4s. Los ataques básicos de Mi Yue infligen 25 (+5 por nivel de habilidad) (+15% de ataque mágico) (+100% de ataque físico) de daño mágico y le otorgan 10 de poder sombrío al golpear a un objetivo.\n\nEnfriamiento:\n\nAntes: 9s\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nAjustes en los efectos:\n\nAntes: entra en enfriamiento tras su uso\n\nAhora: entra en enfriamiento cuando termina el vínculo\n\nDaño base:\n\nAntes: 30 (+12 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 35 (+7 por nivel de habilidad) (+7% de ataque mágico)\n\nRecuperación base:\n\nAntes: 10 (+2 por nivel de habilidad) (+0.25% de salud adicional)\n\nAhora: 35 (+7 por nivel de habilidad) (+0.5% de salud adicional)\n\nDefinitiva\n\nDaño base:\n\nAntes: 380 (+190 por nivel de habilidad) (+70% de ataque mágico)\n\nAhora: 380 (+190 por nivel de habilidad) (+76% de ataque mágico)\n\nEnfriamiento:\n\nAntes: 24s (-2s por nivel de habilidad)\n\nAhora: 25s (-2.5s por nivel de habilidad)\n\nBonus de velocidad de movimiento:\n\nAntes: 30%\n\nAhora: 70 (+35 por nivel de habilidad)",
+          "lane": null
+        },
+        {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nAtaque básico mejorado:\n\nAntes: 70-140 (+120% de ataque físico) (+30% de ataque mágico)\n\nAhora: 70-140 (+124% de ataque físico) (+30% de ataque mágico)\n\nAjustes en los efectos:\n\nAntes: con la energía al máximo, Erin obtiene 30-45 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 450)\n\nAhora: con la energía al máximo, Erin obtiene 25-50 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 675)\n\nDefinitiva\n\nAjustes de efectos: se aumentó ligeramente el intervalo base entre ataques (ahora escala con el 15% de la velocidad de ataque)\n\nDaño base:\n\nAntes: 72-144 (+35% de ataque físico) (+25% de ataque mágico)\n\nAhora: 76-152 (+38.5% de ataque físico) (+28% de ataque mágico)\n\nAjustes de efectos: ahora puede usar la habilidad 1 mientras esta habilidad está activa.",
+          "lane": null
+        },
+        {
+          "displayName": "Guiguzi",
+          "name": "Guiguzi",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Animista\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 110 (+22 por nivel de habilidad) (+17% de ataque mágico)\n\nDaño final:\n\nAntes: 400 (+80 por nivel de habilidad) (+60% de ataque mágico)\n\nAhora: 440 (+88 por nivel de habilidad) (+65% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Atributos potenciados\n\nEfectos de habilidad mejorados\n\nPasiva: Explosión\n\nDaño base:\n\nAntes: 20-100\n\nAhora: 30-70 (+7% de ataque físico adicional)\n\nHabilidad 1: Postura de Golpeo\n\nEnfriamiento:\n\nAntes: 8s (-0.4s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nHabilidad 2: Postura de Guardia\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHabilidad 2: Postura del Tigre Saltador\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHaya\n\nAtributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Luna Creciente\n\nDaño base:\n\nAntes: 325 (+65 por nivel de habilidad) (+65% de ataque mágico)\n\nAhora: 350 (+70 por nivel de habilidad) (+70% de ataque mágico)\n\nDaño verdadero:\n\nAntes: 75 (+14 por nivel de habilidad) (+14% de ataque mágico)\n\nAhora: 100 (+20 por nivel de habilidad) (+18% de ataque mágico)\n\nHabilidad 2: Rayos Errantes\n\nDaño del orbe principal:\n\nAntes: 115 (+23 por nivel de habilidad) (+23% de ataque mágico)\n\nAhora: 120 (+24 por nivel de habilidad) (+24% de ataque mágico)\n\nDaño del orbe secundario:\n\nAntes: 50 (+10 por nivel de habilidad) (+10% de ataque mágico)\n\nAhora: 55 (+11 por nivel de habilidad) (+11% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Caminante de Olas\n\nDaño base:\n\nAntes: 460 (+92 por nivel de habilidad) (+13% de salud adicional)\n\nAhora: 435 (+87 por nivel de habilidad) (+12% de salud adicional)",
+          "lane": null
+        },
+        {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Golpe de Genialidad\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+65% de ataque físico adicional)\n\nAhora: 185 (+37 por nivel de habilidad) (+60% de ataque físico adicional)\n\nDaño de la formación de espadas:\n\nAntes: 325 (+65 por nivel de habilidad) (+115% de ataque físico adicional)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)",
+          "lane": null
+        }
+      ]
+    },
+    {
       "id": "b0249e87a6baea4c00a90e0a8f3a820e5fe5",
       "title": "Anuncio de actualización del servidor-17/11",
       "title_es": "Anuncio de actualización del servidor-17/11",
@@ -2594,6 +2645,57 @@
     }
   ],
   "announcements": [
+    {
+      "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+      "title": "Anuncio de actualización del servidor-03/12",
+      "title_es": "Anuncio de actualización del servidor-03/12",
+      "pub_timestamp": "1796205600",
+      "category": "server_update",
+      "heroChanges": [
+        {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nNuevo efecto: al iniciar el regreso a la base, toca de nuevo para viajar en una nube voladora y llegar más rápido. El vuelo se puede interrumpir.\n\nHabilidad 2\n\nAjustes en los efectos:\n\nAntes: Wukong se impulsa en la dirección indicada. Si encuentra un objetivo en el camino, salta por los aires y obtiene un aumento del 90% de velocidad de movimiento que disminuye gradualmente durante 1s. El salto se interrumpe al usar un ataque básico o una habilidad.\n\nAhora: si Wukong impacta contra un objetivo enemigo al desplazarse, invoca un Doppelgänger que inflige 320 (+64 por nivel de habilidad) (+100% de ataque físico adicional) de daño físico (no puede asestar golpes críticos ni activar el robo de vida de los ataques básicos e inflige entre un 25% y un 50% más de daño al Jefe Supremo y al Tirano). Si el objetivo es un súbdito o un monstruo (excepto el Jefe Supremo y el Tirano) y tiene menos del 15% de su salud máx., lo elimina al instante.\n\nDefinitiva\n\nDaño adicional de marca:\n\nAntes: 270 (+135 por nivel de habilidad)\n\nAhora: 240 (+120 por nivel de habilidad) (+65% de ataque físico adicional)",
+          "lane": null
+        },
+        {
+          "displayName": "Mi Yue",
+          "name": "Mi Yue",
+          "changesText": "Mejoras de calidad\n\nCambios de mecánicas\n\nPasiva\n\nMejoras en la selección de objetivos: se ajustó la lógica de los sirvientes sombríos para que no ataquen automáticamente cuando Mi Yue esté fuera del campo de visión del objetivo enemigo.\n\nAjustes de efectos: inflige 40-80 (+8% de ataque mágico) de daño mágico a los héroes. El daño aumenta un 100% contra unidades que no son héroes.\n\nHabilidad 1\n\nDaño base:\n\nAntes: 200 (+20 por nivel de habilidad) (+24% de ataque mágico)\n\nAhora: 200 (+40 por nivel de habilidad) (+35% de ataque mágico)\n\nHabilidad 2\n\nNuevo efecto: el vínculo también se extenderá a otros 2/3/4 enemigos cercanos (la cantidad aumenta en los niveles de habilidad 3 y 5).\n\nMejoras en la jugabilidad de la habilidad\n\nAjustes de efectos: por cada enemigo vinculado, recupera 35 (+7 por nivel de habilidad) (+0.5% de salud adicional) de salud (la mitad si no es un héroe), inflige 35 (+7 por nivel de habilidad) (+7% de ataque mágico) de daño mágico al objetivo (una vez cada 0.5s durante 4s) y lo ralentiza hasta un 15% (+3% por nivel de habilidad). La ralentización aumenta con el tiempo y alcanza su intensidad máxima a los 4s. Los ataques básicos de Mi Yue infligen 25 (+5 por nivel de habilidad) (+15% de ataque mágico) (+100% de ataque físico) de daño mágico y le otorgan 10 de poder sombrío al golpear a un objetivo.\n\nEnfriamiento:\n\nAntes: 9s\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nAjustes en los efectos:\n\nAntes: entra en enfriamiento tras su uso\n\nAhora: entra en enfriamiento cuando termina el vínculo\n\nDaño base:\n\nAntes: 30 (+12 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 35 (+7 por nivel de habilidad) (+7% de ataque mágico)\n\nRecuperación base:\n\nAntes: 10 (+2 por nivel de habilidad) (+0.25% de salud adicional)\n\nAhora: 35 (+7 por nivel de habilidad) (+0.5% de salud adicional)\n\nDefinitiva\n\nDaño base:\n\nAntes: 380 (+190 por nivel de habilidad) (+70% de ataque mágico)\n\nAhora: 380 (+190 por nivel de habilidad) (+76% de ataque mágico)\n\nEnfriamiento:\n\nAntes: 24s (-2s por nivel de habilidad)\n\nAhora: 25s (-2.5s por nivel de habilidad)\n\nBonus de velocidad de movimiento:\n\nAntes: 30%\n\nAhora: 70 (+35 por nivel de habilidad)",
+          "lane": null
+        },
+        {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nAtaque básico mejorado:\n\nAntes: 70-140 (+120% de ataque físico) (+30% de ataque mágico)\n\nAhora: 70-140 (+124% de ataque físico) (+30% de ataque mágico)\n\nAjustes en los efectos:\n\nAntes: con la energía al máximo, Erin obtiene 30-45 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 450)\n\nAhora: con la energía al máximo, Erin obtiene 25-50 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 675)\n\nDefinitiva\n\nAjustes de efectos: se aumentó ligeramente el intervalo base entre ataques (ahora escala con el 15% de la velocidad de ataque)\n\nDaño base:\n\nAntes: 72-144 (+35% de ataque físico) (+25% de ataque mágico)\n\nAhora: 76-152 (+38.5% de ataque físico) (+28% de ataque mágico)\n\nAjustes de efectos: ahora puede usar la habilidad 1 mientras esta habilidad está activa.",
+          "lane": null
+        },
+        {
+          "displayName": "Guiguzi",
+          "name": "Guiguzi",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Animista\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 110 (+22 por nivel de habilidad) (+17% de ataque mágico)\n\nDaño final:\n\nAntes: 400 (+80 por nivel de habilidad) (+60% de ataque mágico)\n\nAhora: 440 (+88 por nivel de habilidad) (+65% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Atributos potenciados\n\nEfectos de habilidad mejorados\n\nPasiva: Explosión\n\nDaño base:\n\nAntes: 20-100\n\nAhora: 30-70 (+7% de ataque físico adicional)\n\nHabilidad 1: Postura de Golpeo\n\nEnfriamiento:\n\nAntes: 8s (-0.4s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nHabilidad 2: Postura de Guardia\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHabilidad 2: Postura del Tigre Saltador\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHaya\n\nAtributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Luna Creciente\n\nDaño base:\n\nAntes: 325 (+65 por nivel de habilidad) (+65% de ataque mágico)\n\nAhora: 350 (+70 por nivel de habilidad) (+70% de ataque mágico)\n\nDaño verdadero:\n\nAntes: 75 (+14 por nivel de habilidad) (+14% de ataque mágico)\n\nAhora: 100 (+20 por nivel de habilidad) (+18% de ataque mágico)\n\nHabilidad 2: Rayos Errantes\n\nDaño del orbe principal:\n\nAntes: 115 (+23 por nivel de habilidad) (+23% de ataque mágico)\n\nAhora: 120 (+24 por nivel de habilidad) (+24% de ataque mágico)\n\nDaño del orbe secundario:\n\nAntes: 50 (+10 por nivel de habilidad) (+10% de ataque mágico)\n\nAhora: 55 (+11 por nivel de habilidad) (+11% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Caminante de Olas\n\nDaño base:\n\nAntes: 460 (+92 por nivel de habilidad) (+13% de salud adicional)\n\nAhora: 435 (+87 por nivel de habilidad) (+12% de salud adicional)",
+          "lane": null
+        },
+        {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Golpe de Genialidad\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+65% de ataque físico adicional)\n\nAhora: 185 (+37 por nivel de habilidad) (+60% de ataque físico adicional)\n\nDaño de la formación de espadas:\n\nAntes: 325 (+65 por nivel de habilidad) (+115% de ataque físico adicional)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)",
+          "lane": null
+        }
+      ]
+    },
     {
       "id": "869637aaa828ba47b0abc1ea6dcb44d7048c",
       "title": "Medidas antitrampa",
@@ -5724,6 +5826,426 @@
     }
   ],
   "heroSearchIndex": {
+    "Wukong": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nNuevo efecto: al iniciar el regreso a la base, toca de nuevo para viajar en una nube voladora y llegar más rápido. El vuelo se puede interrumpir.\n\nHabilidad 2\n\nAjustes en los efectos:\n\nAntes: Wukong se impulsa en la dirección indicada. Si encuentra un objetivo en el camino, salta por los aires y obtiene un aumento del 90% de velocidad de movimiento que disminuye gradualmente durante 1s. El salto se interrumpe al usar un ataque básico o una habilidad.\n\nAhora: si Wukong impacta contra un objetivo enemigo al desplazarse, invoca un Doppelgänger que inflige 320 (+64 por nivel de habilidad) (+100% de ataque físico adicional) de daño físico (no puede asestar golpes críticos ni activar el robo de vida de los ataques básicos e inflige entre un 25% y un 50% más de daño al Jefe Supremo y al Tirano). Si el objetivo es un súbdito o un monstruo (excepto el Jefe Supremo y el Tirano) y tiene menos del 15% de su salud máx., lo elimina al instante.\n\nDefinitiva\n\nDaño adicional de marca:\n\nAntes: 270 (+135 por nivel de habilidad)\n\nAhora: 240 (+120 por nivel de habilidad) (+65% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "bf6d6ad0a3c5fa4655aaf32adf98c6b81001",
+          "title": "Anuncio de actualización del servidor-01/08",
+          "title_es": "Anuncio de actualización del servidor-01/08",
+          "pub_timestamp": "1753956000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Atributos potenciados\n\nAumento de escudo de la habilidad 1\n\nHabilidad 1: Manto Protector\n\nEscudo:\n\nAntes: 500 (+100 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)\n\nAhora: 600 (+120 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "c5e77f47acd3fa45c6aa5d3ad7be22059fc6",
+          "title": "Anuncio de actualización del servidor-17 de octubre",
+          "title_es": "Anuncio de actualización del servidor-17 de octubre",
+          "pub_timestamp": "1729008000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Potenciadores de atributos\n\nSe redujo el enfriamiento de la definitiva y se aumentó el daño base de la pasiva.\n\n\"Últimamente, el rendimiento de Wukong es bajo. Su ataque básico mejorado, al ser su principal fuente de daño, depende mucho de completar su equipamiento. Aumentamos el crecimiento de su ataque básico mejorado para que vuelva a ser una amenaza incluso cuando está en desventaja\".\n\nAtributos base\n\nDefensa física base:\n\nAntes: 94 (+20.8 por nivel de héroe)\n\nAhora: 150 (+20.8 por nivel de héroe)\n\nPasiva: El Rey Mono\n\nDaño base de ataque básico mejorado:\n\nAntes: 475 (+100% de ataque físico)\n\nAhora: 475 (+10 por nivel de héroe) (+100% de ataque físico)\n\nDefinitiva: Garrote de Oro\n\nEnfriamiento:\n\nAntes: 40s (-5s por nivel de habilidad)\n\nAhora: 35s (-5s por nivel de habilidad)"
+        }
+      },
+      {
+        "patch": {
+          "id": "87081abea2c47a465baa7f3ace606fb0c0a9",
+          "title": "Anuncio de actualización del servidor-11 de julio",
+          "title_es": "Anuncio de actualización del servidor-11 de julio",
+          "pub_timestamp": "1720540800"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Wukong",
+          "name": "Wukong",
+          "changesText": "Aumentamos el daño de la definitiva y el escudo de la habilidad 1, lo que favorece el juego temprano del Rey Mono.\n\nActualmente, Wukong es demasiado débil, por lo que reforzamos el escudo de la habilidad 1 para darle una respuesta más contundente cuando bloquea habilidades. Como la definitiva es una parte importante de sus combos de habilidad, también quisimos mejorar adecuadamente sus atributos en el juego temprano.\n\nHabilidad 1: Manto Protector\n\nEscudo obtenido tras bloqueo exitoso:\n\nAntes: 500 (+100 por nivel de habilidad) (+150% de ataque físico)\n\nAhora: 500 (+100 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)\n\nDefinitiva: Garrote de Oro\n\nDaño de área infligido:\n\nAntes: 150 (+40 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 250 (+125 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAtributos debilitados"
+        }
+      }
+    ],
+    "Mi Yue": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Mi Yue",
+          "name": "Mi Yue",
+          "changesText": "Mejoras de calidad\n\nCambios de mecánicas\n\nPasiva\n\nMejoras en la selección de objetivos: se ajustó la lógica de los sirvientes sombríos para que no ataquen automáticamente cuando Mi Yue esté fuera del campo de visión del objetivo enemigo.\n\nAjustes de efectos: inflige 40-80 (+8% de ataque mágico) de daño mágico a los héroes. El daño aumenta un 100% contra unidades que no son héroes.\n\nHabilidad 1\n\nDaño base:\n\nAntes: 200 (+20 por nivel de habilidad) (+24% de ataque mágico)\n\nAhora: 200 (+40 por nivel de habilidad) (+35% de ataque mágico)\n\nHabilidad 2\n\nNuevo efecto: el vínculo también se extenderá a otros 2/3/4 enemigos cercanos (la cantidad aumenta en los niveles de habilidad 3 y 5).\n\nMejoras en la jugabilidad de la habilidad\n\nAjustes de efectos: por cada enemigo vinculado, recupera 35 (+7 por nivel de habilidad) (+0.5% de salud adicional) de salud (la mitad si no es un héroe), inflige 35 (+7 por nivel de habilidad) (+7% de ataque mágico) de daño mágico al objetivo (una vez cada 0.5s durante 4s) y lo ralentiza hasta un 15% (+3% por nivel de habilidad). La ralentización aumenta con el tiempo y alcanza su intensidad máxima a los 4s. Los ataques básicos de Mi Yue infligen 25 (+5 por nivel de habilidad) (+15% de ataque mágico) (+100% de ataque físico) de daño mágico y le otorgan 10 de poder sombrío al golpear a un objetivo.\n\nEnfriamiento:\n\nAntes: 9s\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nAjustes en los efectos:\n\nAntes: entra en enfriamiento tras su uso\n\nAhora: entra en enfriamiento cuando termina el vínculo\n\nDaño base:\n\nAntes: 30 (+12 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 35 (+7 por nivel de habilidad) (+7% de ataque mágico)\n\nRecuperación base:\n\nAntes: 10 (+2 por nivel de habilidad) (+0.25% de salud adicional)\n\nAhora: 35 (+7 por nivel de habilidad) (+0.5% de salud adicional)\n\nDefinitiva\n\nDaño base:\n\nAntes: 380 (+190 por nivel de habilidad) (+70% de ataque mágico)\n\nAhora: 380 (+190 por nivel de habilidad) (+76% de ataque mágico)\n\nEnfriamiento:\n\nAntes: 24s (-2s por nivel de habilidad)\n\nAhora: 25s (-2.5s por nivel de habilidad)\n\nBonus de velocidad de movimiento:\n\nAntes: 30%\n\nAhora: 70 (+35 por nivel de habilidad)"
+        }
+      },
+      {
+        "patch": {
+          "id": "f91a9f3ea5e7aa447ca9865ad64f8d721d00",
+          "title": "Anuncio de actualización del servidor-09/04",
+          "title_es": "Anuncio de actualización del servidor-09/04",
+          "pub_timestamp": "1775642400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Mi Yue",
+          "name": "Mi Yue",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Cadenas Hambrientas\n\nDaño base:\n\nAntes: 25 (+11 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 30 (+12 por nivel de habilidad) (+7% de ataque mágico)"
+        }
+      }
+    ],
+    "Erin": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Mejoras de calidad\n\nPasiva\n\nAtaque básico mejorado:\n\nAntes: 70-140 (+120% de ataque físico) (+30% de ataque mágico)\n\nAhora: 70-140 (+124% de ataque físico) (+30% de ataque mágico)\n\nAjustes en los efectos:\n\nAntes: con la energía al máximo, Erin obtiene 30-45 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 450)\n\nAhora: con la energía al máximo, Erin obtiene 25-50 de vel. de movimiento adicional por cada 100 de ataque mágico (hasta un máximo de 675)\n\nDefinitiva\n\nAjustes de efectos: se aumentó ligeramente el intervalo base entre ataques (ahora escala con el 15% de la velocidad de ataque)\n\nDaño base:\n\nAntes: 72-144 (+35% de ataque físico) (+25% de ataque mágico)\n\nAhora: 76-152 (+38.5% de ataque físico) (+28% de ataque mágico)\n\nAjustes de efectos: ahora puede usar la habilidad 1 mientras esta habilidad está activa."
+        }
+      },
+      {
+        "patch": {
+          "id": "87e10116aac93a45f4a8b40ac4c9c2891683",
+          "title": "Anuncio de actualización del servidor-13/08",
+          "title_es": "Anuncio de actualización del servidor-13/08",
+          "pub_timestamp": "1786528800"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 525 (+105 por nivel de habilidad) (+120% de ataque físico adicional) (+110% de ataque mágico)\n\nAhora: 510 (+102 por nivel de habilidad) (+115% de ataque físico adicional) (+100% de ataque mágico)\n\nDaño de contacto:\n\nAntes: 175 (+35 por nivel de habilidad) (+40% de ataque físico adicional) (+37% de ataque mágico)\n\nAhora: 170 (+34 por nivel de habilidad) (+38% de ataque físico adicional) (+33% de ataque mágico)\n\nDefinitiva: Vals - Laurel Floreciente\n\nDaño base:\n\nAntes: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+30% de ataque mágico)\n\nAhora: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+25% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "22df629fa9c47a4577a9d11a256a3d89073b",
+          "title": "Anuncio de actualización del servidor-16/12",
+          "title_es": "Anuncio de actualización del servidor-16/12",
+          "pub_timestamp": "1765794600"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Ajustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 380 (+76 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)\n\nAhora: 525 (+105 por nivel de habilidad) (+120% de ataque físico adicional) (+110% de ataque mágico)\n\nDaño de contacto:\n\nAntes: 135 (+27 por nivel de habilidad) (+22% de ataque físico) (+32% de ataque mágico)\n\nAhora: 175 (+35 por nivel de habilidad) (+40% de ataque físico adicional) (+37% de ataque mágico)\n\nDefinitiva: Vals - Laurel Floreciente\n\nAjuste de impactos:\n\nCada 3 hojas cuentan como 1 ataque básico\n\nDaño base (cuenta como 1 ataque básico):\n\nAntes: 60 (+30 por nivel de habilidad) (+40% de ataque físico) (+35% de ataque mágico)\n\nAhora: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+30% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
+          "title": "Anuncio de actualización del servidor-24 de enero",
+          "title_es": "Anuncio de actualización del servidor-24 de enero",
+          "pub_timestamp": "1737648000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de la habilidad 1 y la defensa física.\n\nDurante el evento ¡Soy desarrollador de HoK! del Honor of Kings Camp, hubo muchas peticiones para potenciar a Erin, así que aumentamos su viabilidad en el juego temprano.\n\nAtributos base\n\nDefensa física base:\n\nAntes: 86 (+17.2 por nivel de héroe)\n\nAhora: 120 (+17.2 por nivel de héroe)\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 350 (+70 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)\n\nAhora: 380 (+76 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
+          "title": "Anuncio de actualización del servidor-5 de septiembre",
+          "title_es": "Anuncio de actualización del servidor-5 de septiembre",
+          "pub_timestamp": "1725379200"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Erin",
+          "name": "Erin",
+          "changesText": "Se mejoraron los atributos base.\n\nErin puede usar tanto equipamiento físico como mágico. Mejoramos sus atributos base para que siga siendo fuerte con distintos estilos de juego.\n\nAtributos base\n\nVelocidad de movimiento base:\n\nAntes: 360\n\nAhora: 370\n\nSalud base:\n\nAntes: 3142 (+190.1 por nivel de héroe)\n\nAhora: 3245 (+194 por nivel de héroe)\n\nAtaque físico base:\n\nAntes: 164 (+10.9 por nivel de héroe)\n\nAhora: 166 (+11.7 por nivel de héroe)\n\nAtributos potenciados"
+        }
+      }
+    ],
+    "Guiguzi": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Guiguzi",
+          "name": "Guiguzi",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Animista\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 110 (+22 por nivel de habilidad) (+17% de ataque mágico)\n\nDaño final:\n\nAntes: 400 (+80 por nivel de habilidad) (+60% de ataque mágico)\n\nAhora: 440 (+88 por nivel de habilidad) (+65% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
+          "title": "Anuncio de actualización del servidor-20 de marzo",
+          "title_es": "Anuncio de actualización del servidor-20 de marzo",
+          "pub_timestamp": "1742378400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Guiguzi",
+          "name": "Guiguzi",
+          "changesText": "Atributos potenciados\n\nAumento del escudo de la habilidad 2\n\nHabilidad 2: El Animista\n\nEscudo:\n\nAntes: 500 (+100 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 600 (+120 por nivel de habilidad) (+120% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
+          "title": "Anuncio de actualización del servidor-24 de enero",
+          "title_es": "Anuncio de actualización del servidor-24 de enero",
+          "pub_timestamp": "1737648000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Guiguzi",
+          "name": "Guiguzi",
+          "changesText": "Atributos potenciados\n\nSe redujo el enfriamiento de algunas de sus habilidades y se aumentó el daño de su pasiva.\n\nHubo muchas peticiones para potenciar a Guiguzi durante el evento ¡Soy diseñador en HoK! del Campamento de HoK. Los jugadores que usan a Guiguzi quieren demostrar lo bueno que puede llegar a ser, pero no siempre lo logran. Por eso, redujimos algunos de los enfriamientos de sus habilidades para darles más oportunidades de demostrar lo bueno que puede llegar a ser este héroe.\n\nPasiva: Las Leyes de la Naturaleza\n\nDaño base:\n\nAntes: 300-580 (+45% de ataque mágico)\n\nAhora: 300-600 (+55% de ataque mágico)\n\nEfecto de ralentización:\n\nAntes: 50%\n\nAhora: 25%-50%\n\nHabilidad 1: Profecía - Mano Oculta\n\nEnfriamiento:\n\nAntes: 10s\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nHabilidad 2: El Animista\n\nEnfriamiento:\n\nAntes: 10s (-0.2s por nivel de habilidad)\n\nAhora: 10s (-0.4s por nivel de habilidad)"
+        }
+      }
+    ],
+    "Pei": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Atributos potenciados\n\nEfectos de habilidad mejorados\n\nPasiva: Explosión\n\nDaño base:\n\nAntes: 20-100\n\nAhora: 30-70 (+7% de ataque físico adicional)\n\nHabilidad 1: Postura de Golpeo\n\nEnfriamiento:\n\nAntes: 8s (-0.4s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nHabilidad 2: Postura de Guardia\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHabilidad 2: Postura del Tigre Saltador\n\nCosto de energía:\n\nAntes: 50\n\nAhora: 45\n\nHaya\n\nAtributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Luna Creciente\n\nDaño base:\n\nAntes: 325 (+65 por nivel de habilidad) (+65% de ataque mágico)\n\nAhora: 350 (+70 por nivel de habilidad) (+70% de ataque mágico)\n\nDaño verdadero:\n\nAntes: 75 (+14 por nivel de habilidad) (+14% de ataque mágico)\n\nAhora: 100 (+20 por nivel de habilidad) (+18% de ataque mágico)\n\nHabilidad 2: Rayos Errantes\n\nDaño del orbe principal:\n\nAntes: 115 (+23 por nivel de habilidad) (+23% de ataque mágico)\n\nAhora: 120 (+24 por nivel de habilidad) (+24% de ataque mágico)\n\nDaño del orbe secundario:\n\nAntes: 50 (+10 por nivel de habilidad) (+10% de ataque mágico)\n\nAhora: 55 (+11 por nivel de habilidad) (+11% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "13cd3064a8b22a4007a8eb8aec9171473035",
+          "title": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
+          "title_es": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
+          "pub_timestamp": "1781604000"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nPasiva: Instintos de Bestia\n\nAumento de vel. de movimiento:\n\nAntes: 30\n\nAhora: 25-50\n\nAtaque físico:\n\nAntes: 35-70\n\nAhora: 25-50\n\nDefensa física:\n\nAntes: 70-140\n\nAhora: 60-120\n\nDefensa mágica:\n\nAntes: 70-140\n\nAhora: 60-120\n\nHabilidad 2: Postura del Tigre Saltador\n\nReducción de enfriamiento:\n\nAntes: 50%\n\nAhora: 30-60%\n\nHabilidad 3: Forma de Tigre\n\nEnfriamiento\n\nAntes: 5.6s (-0.8s por nivel de habilidad)\n\nAhora: 5.4s (-0.6s por nivel de habilidad)\n\nDuración del ataque básico mejorado:\n\nAntes: 7s\n\nAhora: 5s\n\nDefinitiva: Forma Humana\n\nEnfriamiento\n\nAntes: 5.6s (-0.8s por nivel de habilidad)\n\nAhora: 5.4s (-0.6s por nivel de habilidad)\n\nDuración del ataque básico mejorado:\n\nAntes: 7s\n\nAhora: 5s"
+        }
+      },
+      {
+        "patch": {
+          "id": "f91a9f3ea5e7aa447ca9865ad64f8d721d00",
+          "title": "Anuncio de actualización del servidor-09/04",
+          "title_es": "Anuncio de actualización del servidor-09/04",
+          "pub_timestamp": "1775642400"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Ajustes en los atributos\n\nSe ajustó el daño de la pasiva\n\nPasiva: Explosión\n\nDaño adicional:\n\nAntes: 25-109\n\nAhora: 20-100"
+        }
+      },
+      {
+        "patch": {
+          "id": "3ff56618a3579a4518aa57fa3fce28cae6cb",
+          "title": "Anuncio de actualización del servidor-15/05",
+          "title_es": "Anuncio de actualización del servidor-15/05",
+          "pub_timestamp": "1747216800"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Mejoras en los atributos\n\nMejoramos el escudo de la habilidad 2\n\nCompétence 2 : Posture de garde\n\nEscudo:\n\nAntes: 400 (+80 por nivel de habilidad) (+150% de ataque físico adicional)\n\nAhora: 450 (+90 por nivel de habilidad) (+170% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "22e5c0c4aa3a6a4658abfe8ae8c7833e076e",
+          "title": "Anuncio de actualización del servidor-13 de febrero",
+          "title_es": "Anuncio de actualización del servidor-13 de febrero",
+          "pub_timestamp": "1739376000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Pei",
+          "name": "Pei",
+          "changesText": "Atributos potenciados\n\nForma de tigre potenciada\n\n\"Pei necesita cambiar de forma para maximizar la potencia de sus habilidades, pero en su forma de tigre tiene un alcance mucho menor y debe acercarse mucho a los enemigos. Decidimos aumentar los atributos de la forma de tigre para darle un mayor margen de error\".\n\nPasiva de la forma de tigre: Instintos de Bestia\n\nAumento de ataque físico:\n\nAntes: 20-62\n\nAhora: 35-70\n\nAumento de defensa física y mágica:\n\nAntes: 60-116\n\nAhora: 70-140\n\nHabilidad 2 de la forma de tigre: Postura del Tigre Saltador\n\nEnfriamiento:\n\nAntes: 8s (- 0.6s por nivel de habilidad)\n\nAhora: 7s (- 0.4s por nivel de habilidad)\n\nCosto de energía:\n\nAntes: 50 (+5 por nivel de habilidad)\n\nAhora: 50"
+        }
+      }
+    ],
+    "Ata": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Caminante de Olas\n\nDaño base:\n\nAntes: 460 (+92 por nivel de habilidad) (+13% de salud adicional)\n\nAhora: 435 (+87 por nivel de habilidad) (+12% de salud adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "15bbc3cda94d1a4ed9a94fdaf9d4f9fb2160",
+          "title": "Anuncio de actualización del servidor-11/03",
+          "title_es": "Anuncio de actualización del servidor-11/03",
+          "pub_timestamp": "1773136800"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos potenciados\n\nSalud base: 3602 → 3700"
+        }
+      },
+      {
+        "patch": {
+          "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
+          "title": "Anuncio de actualización del servidor-08/01",
+          "title_es": "Anuncio de actualización del servidor-08/01",
+          "pub_timestamp": "1767780000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos potenciados\n\nEfectos de habilidad mejorados\n\nPasiva: Hijo del Mar\n\nTasa de conversión de salud base (unidades no heroicas):\n\nAntes: 15%\n\nAhora: 20%\n\nHabilidad 1: Caminante de Olas\n\nAntes: 450 (+90 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 460 (+92 por nivel de habilidad) (+13% de salud adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "bf6d6ad0a3c5fa4655aaf32adf98c6b81001",
+          "title": "Anuncio de actualización del servidor-01/08",
+          "title_es": "Anuncio de actualización del servidor-01/08",
+          "pub_timestamp": "1753956000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de la habilidad 1\n\nHabilidad 1: Caminante de Olas\n\nEnfriamiento:\n\nAntes: 8s (- 0.3s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 420 (+84 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 450 (+90 por nivel de habilidad) (+12% de salud adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
+          "title": "Anuncio de actualización del servidor-20 de marzo",
+          "title_es": "Anuncio de actualización del servidor-20 de marzo",
+          "pub_timestamp": "1742378400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Ata",
+          "name": "Ata",
+          "changesText": "Atributos potenciados\n\nAumento del daño de la habilidad 1\n\nHabilidad 1: Caminante de Olas\n\nDaño base:\n\nAntes: 350 (+70 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+12% de salud adicional)"
+        }
+      }
+    ],
+    "Li Bai": [
+      {
+        "patch": {
+          "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
+          "title": "Anuncio de actualización del servidor-03/12",
+          "title_es": "Anuncio de actualización del servidor-03/12",
+          "pub_timestamp": "1796205600"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Golpe de Genialidad\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+65% de ataque físico adicional)\n\nAhora: 185 (+37 por nivel de habilidad) (+60% de ataque físico adicional)\n\nDaño de la formación de espadas:\n\nAntes: 325 (+65 por nivel de habilidad) (+115% de ataque físico adicional)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
+          "title": "30/07: notas del parche de la temporada 15.a",
+          "title_es": "30/07: notas del parche de la temporada 15.a",
+          "pub_timestamp": "1785319200"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Mecánicas mejoradas\n\nSe ajustó el efecto de habilidad\n\nHabilidad 2: Golpe de Genialidad\n\nNuevo efecto:\n\nCuando Li Bai está dentro del alcance de la habilidad, tiene entre un 10% y un 20% de probabilidad (según el nivel de la habilidad) de evadir los ataques de los enemigos dentro de la formación de espadas.\n\nSi el enemigo está fuera de la formación de espadas, la probabilidad de evasión se duplica."
+        }
+      },
+      {
+        "patch": {
+          "id": "8d0c7695abe57a4eb0aa4a5aa9b014c48f93",
+          "title": "Anuncio de actualización del servidor-30/10",
+          "title_es": "Anuncio de actualización del servidor-30/10",
+          "pub_timestamp": "1761732000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nHabilidad 1: Tajo de Estupor\n\nDaño base:\n\nAntes: 350 (+60 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAhora: 350 (+70 por nivel de habilidad) (+110% de ataque físico adicional)\n\nDefinitiva: Ráfaga Parpadeante\n\nDaño base:\n\nAntes: 240 (+60 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 240 (+120 por nivel de habilidad) (+60% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
+          "title": "Anuncio de actualización del servidor-24 de enero",
+          "title_es": "Anuncio de actualización del servidor-24 de enero",
+          "pub_timestamp": "1737648000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Atributos potenciados\n\nSe aumentaron los atributos base y el daño de la definitiva.\n\nEl estilo de combate de Li Bai se basa en la agilidad. Aumentamos sus atributos para mejorar su supervivencia si comete un error.\n\nAtributos base\n\nAtaque físico base:\n\nAntes: 169 (+11.5 por nivel de héroe)\n\nAhora: 171 (+11.7 por nivel de héroe)\n\nDefensa física base\n\nAntes: 98 (+18.6 por nivel de héroe)\n\nAhora: 120 (+18.6 por nivel de héroe)\n\nDefinitiva: Ráfaga Parpadeante\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+50% de ataque físico adicional)\n\nAhora: 240 (+60 por nivel de habilidad) (+60% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "fa5dafe7a3d9da4a7aaaef5ac8c896bab7b9",
+          "title": "Anuncio de actualización del servidor-8 de agosto",
+          "title_es": "Anuncio de actualización del servidor-8 de agosto",
+          "pub_timestamp": "1722960000"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Li Bai",
+          "name": "Li Bai",
+          "changesText": "Se aumentó el daño de la habilidad 1.\n\nEl aumento del daño de la habilidad 1 de Li Bai le permite infligir bastante daño antes de obtener la definitiva.\n\nHabilidad 1: Tajo de Estupor\n\nDaño infligido:\n\nAntes: 350 (+45 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAhora: 350 (+60 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAjustes en sus habilidades"
+        }
+      }
+    ],
     "Butterfly": [
       {
         "patch": {
@@ -7984,64 +8506,6 @@
         }
       }
     ],
-    "Erin": [
-      {
-        "patch": {
-          "id": "87e10116aac93a45f4a8b40ac4c9c2891683",
-          "title": "Anuncio de actualización del servidor-13/08",
-          "title_es": "Anuncio de actualización del servidor-13/08",
-          "pub_timestamp": "1786528800"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Erin",
-          "name": "Erin",
-          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 525 (+105 por nivel de habilidad) (+120% de ataque físico adicional) (+110% de ataque mágico)\n\nAhora: 510 (+102 por nivel de habilidad) (+115% de ataque físico adicional) (+100% de ataque mágico)\n\nDaño de contacto:\n\nAntes: 175 (+35 por nivel de habilidad) (+40% de ataque físico adicional) (+37% de ataque mágico)\n\nAhora: 170 (+34 por nivel de habilidad) (+38% de ataque físico adicional) (+33% de ataque mágico)\n\nDefinitiva: Vals - Laurel Floreciente\n\nDaño base:\n\nAntes: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+30% de ataque mágico)\n\nAhora: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+25% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "22df629fa9c47a4577a9d11a256a3d89073b",
-          "title": "Anuncio de actualización del servidor-16/12",
-          "title_es": "Anuncio de actualización del servidor-16/12",
-          "pub_timestamp": "1765794600"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Erin",
-          "name": "Erin",
-          "changesText": "Ajustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 380 (+76 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)\n\nAhora: 525 (+105 por nivel de habilidad) (+120% de ataque físico adicional) (+110% de ataque mágico)\n\nDaño de contacto:\n\nAntes: 135 (+27 por nivel de habilidad) (+22% de ataque físico) (+32% de ataque mágico)\n\nAhora: 175 (+35 por nivel de habilidad) (+40% de ataque físico adicional) (+37% de ataque mágico)\n\nDefinitiva: Vals - Laurel Floreciente\n\nAjuste de impactos:\n\nCada 3 hojas cuentan como 1 ataque básico\n\nDaño base (cuenta como 1 ataque básico):\n\nAntes: 60 (+30 por nivel de habilidad) (+40% de ataque físico) (+35% de ataque mágico)\n\nAhora: 72 (+36 por nivel de habilidad) (+35% de ataque físico) (+30% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
-          "title": "Anuncio de actualización del servidor-24 de enero",
-          "title_es": "Anuncio de actualización del servidor-24 de enero",
-          "pub_timestamp": "1737648000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Erin",
-          "name": "Erin",
-          "changesText": "Atributos potenciados\n\nSe aumentó el daño de la habilidad 1 y la defensa física.\n\nDurante el evento ¡Soy desarrollador de HoK! del Honor of Kings Camp, hubo muchas peticiones para potenciar a Erin, así que aumentamos su viabilidad en el juego temprano.\n\nAtributos base\n\nDefensa física base:\n\nAntes: 86 (+17.2 por nivel de héroe)\n\nAhora: 120 (+17.2 por nivel de héroe)\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño base:\n\nAntes: 350 (+70 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)\n\nAhora: 380 (+76 por nivel de habilidad) (+40% de ataque físico) (+100% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
-          "title": "Anuncio de actualización del servidor-5 de septiembre",
-          "title_es": "Anuncio de actualización del servidor-5 de septiembre",
-          "pub_timestamp": "1725379200"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Erin",
-          "name": "Erin",
-          "changesText": "Se mejoraron los atributos base.\n\nErin puede usar tanto equipamiento físico como mágico. Mejoramos sus atributos base para que siga siendo fuerte con distintos estilos de juego.\n\nAtributos base\n\nVelocidad de movimiento base:\n\nAntes: 360\n\nAhora: 370\n\nSalud base:\n\nAntes: 3142 (+190.1 por nivel de héroe)\n\nAhora: 3245 (+194 por nivel de héroe)\n\nAtaque físico base:\n\nAntes: 164 (+10.9 por nivel de héroe)\n\nAhora: 166 (+11.7 por nivel de héroe)\n\nAtributos potenciados"
-        }
-      }
-    ],
     "Sakeer": [
       {
         "patch": {
@@ -8329,64 +8793,6 @@
           "displayName": "Yang Jian",
           "name": "Yang Jian",
           "changesText": "Se redujeron los enfriamientos de la habilidad 1 y la definitiva, y se aumentó la curación de la definitiva.\n\nYang Jian a menudo necesita impulsarse hacia los enemigos. Aumentamos la frecuencia y el valor de la recuperación de la definitiva para que pueda aguantar más tiempo en combate.\n\nHabilidad 1: Suelten a los Perros\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nDefinitiva: Vista de Origen\n\nEnfriamiento:\n\nAntes: 28s (-6s por nivel de habilidad)\n\nAhora: 22s (-3s por nivel de habilidad)\n\nRecuperación de salud por golpe de rayo:\n\nAntes: 220 (+110 por nivel de habilidad) (+5% de salud adicional)\n\nAhora: 220 (+110 por nivel de habilidad) (+50% de ataque físico adicional) (+5% de salud adicional)\n\nVista previa del modo\n\nDestreza Sin Límites\n\nÚltimamente, Daji ha tenido sueños alarmantes en los que el Valle sufre la invasión de unas criaturas misteriosas que mutaron a causa de un poder extraño. Los héroes del Valle también descubrieron que sus habilidades cambiaron de formas inesperadas y que ahora podían usarlas hasta dos y tres veces. ¿Cómo serán las batallas en el Valle tras estos misteriosos acontecimientos? Descúbrelo en Destreza Sin Límites, ¡el nuevo modo que llegará próximamente!\n\nFecha: del 06/09 a las 00:00:00 al 24/09 a las 23:59:59 (UTC-0)\n\nUbicación: \"Modos\" > \"Casual\" o la entrada de evento rápido en la sala.\n\nInformación del evento\n\nPrueba de Arli\n\nDetalles: ¡usa a Arli en partidas para reclamar regalos!\n\nFecha: 09/09-15/09\n\nPrueba de Shangguan\n\nDetalles: ¡usa a Shangguan en partidas para reclamar regalos!\n\nFecha: 13/09-19/09\n\nPrueba de Sun Bin\n\nDetalles: ¡usa a Sun Bin en partidas para reclamar regalos!\n\nFecha: 16/09-22/09\n\nSelección Semanal de Héroes\n\nDetalles: ¡usa a Garo en partidas para reclamar regalos!\n\nFecha: 10/09-17/09\n\nDestreza Sin Límites\n\nDetalles: ¡juega en Destreza Sin Límites para ganar recompensas!\n\nFecha: 06/09-08/09\n\nColecciona e Intercambia\n\nDetalles: participa en partidas para reclamar recompensas e intercambiarlas gratis por el efecto Liebre de Jade.\n\nFecha: 11/09-17/09\n\n¡Privilegios de lucha de viernes!\n\nDetalles: obtén el doble de puntos de valentía de las partidas durante el evento. ¡Disponible para todos los rangos!\n\nFecha: 13/09-14/09\n\n¡Privilegios de lucha de viernes 2!\n\nDetalles: obtén el doble de puntos de valentía de las partidas durante el evento.¡Disponible para todos los rangos!\n\nFecha: 20/09-21/09\n\nTarjeta de protección estelar gratis\n\nDetalles: forma equipo con amigos para obtener una tarjeta de protección estelar.\n\nFecha: 13/09-14/09\n\nTarjeta de protección estelar gratis 2\n\nDetalles: forma equipo con amigos para obtener una tarjeta de protección estelar.\n\nFecha: 20/09-21/09\n\nMito de Wukong\n\nDetalles: ¡el Rey Mono está de vuelta! Participa en una partida para reclamar recompensas e intercambia gratis por el aspecto Rey Dorado.\n\nFecha: 05/09-18/09\n\nAspectos de la serie Era Ámbar disponibles por tiempo limitado\n\nLos aspectos Kaizer Era Ámbar y Garo Era Ámbar están disponibles por tiempo limitado.\n\nl Horario de venta:\n\nKaizer Era Ámbar: 06/09-05/11 (UTC+0). Solo 1350 fichas la primera semana (precio completo: 1688 fichas).\n\nGaro Era Ámbar: 07/09-06/11 (UTC+0). Solo 710 fichas la primera semana (precio completo: 888 fichas).\n\nEvento supereconómico:\n\nl Tienda - Tienda de descuentos especiales: el tesoro de Era Ámbar ya está disponible. Puedes comprarlo por tan solo 20 fichas y tener la oportunidad de ganar un aspecto en el sorteo.\n\nl Centro de eventos - Reembolso de aspectos de serie: del 06/09 al 12/09, obtén 2 aspectos de Era Ámbar para recibir un reembolso de fichas de tiempo limitado.\n\nCompras totales\n\nFecha: 06/09-10/09 (UTC+0)\n\nDetalles: durante el evento, compra la cantidad especificada de fichas para obtener puntos de honor, fragmentos de aspecto prémium, cupones para Sorteo de aspecto, paquetes de selección de marco de avatar ¡y más!\n\nUbicación: Centro de eventos\n\nOfertas especiales de héroes\n\nFecha: 05/09-11/09 (UTC+0)\n\nDetalles: ahora habrá algunos héroes disponibles con descuento. Cómpralos por la mitad de astrogemas o fichas. Héroes con descuento: Kaizer, Garo.\n\nUbicación: \"Tienda\" > \"Héroes\""
-        }
-      }
-    ],
-    "Li Bai": [
-      {
-        "patch": {
-          "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
-          "title": "30/07: notas del parche de la temporada 15.a",
-          "title_es": "30/07: notas del parche de la temporada 15.a",
-          "pub_timestamp": "1785319200"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Li Bai",
-          "name": "Li Bai",
-          "changesText": "Mecánicas mejoradas\n\nSe ajustó el efecto de habilidad\n\nHabilidad 2: Golpe de Genialidad\n\nNuevo efecto:\n\nCuando Li Bai está dentro del alcance de la habilidad, tiene entre un 10% y un 20% de probabilidad (según el nivel de la habilidad) de evadir los ataques de los enemigos dentro de la formación de espadas.\n\nSi el enemigo está fuera de la formación de espadas, la probabilidad de evasión se duplica."
-        }
-      },
-      {
-        "patch": {
-          "id": "8d0c7695abe57a4eb0aa4a5aa9b014c48f93",
-          "title": "Anuncio de actualización del servidor-30/10",
-          "title_es": "Anuncio de actualización del servidor-30/10",
-          "pub_timestamp": "1761732000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Li Bai",
-          "name": "Li Bai",
-          "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nHabilidad 1: Tajo de Estupor\n\nDaño base:\n\nAntes: 350 (+60 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAhora: 350 (+70 por nivel de habilidad) (+110% de ataque físico adicional)\n\nDefinitiva: Ráfaga Parpadeante\n\nDaño base:\n\nAntes: 240 (+60 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 240 (+120 por nivel de habilidad) (+60% de ataque físico adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
-          "title": "Anuncio de actualización del servidor-24 de enero",
-          "title_es": "Anuncio de actualización del servidor-24 de enero",
-          "pub_timestamp": "1737648000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Li Bai",
-          "name": "Li Bai",
-          "changesText": "Atributos potenciados\n\nSe aumentaron los atributos base y el daño de la definitiva.\n\nEl estilo de combate de Li Bai se basa en la agilidad. Aumentamos sus atributos para mejorar su supervivencia si comete un error.\n\nAtributos base\n\nAtaque físico base:\n\nAntes: 169 (+11.5 por nivel de héroe)\n\nAhora: 171 (+11.7 por nivel de héroe)\n\nDefensa física base\n\nAntes: 98 (+18.6 por nivel de héroe)\n\nAhora: 120 (+18.6 por nivel de héroe)\n\nDefinitiva: Ráfaga Parpadeante\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+50% de ataque físico adicional)\n\nAhora: 240 (+60 por nivel de habilidad) (+60% de ataque físico adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "fa5dafe7a3d9da4a7aaaef5ac8c896bab7b9",
-          "title": "Anuncio de actualización del servidor-8 de agosto",
-          "title_es": "Anuncio de actualización del servidor-8 de agosto",
-          "pub_timestamp": "1722960000"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Li Bai",
-          "name": "Li Bai",
-          "changesText": "Se aumentó el daño de la habilidad 1.\n\nEl aumento del daño de la habilidad 1 de Li Bai le permite infligir bastante daño antes de obtener la definitiva.\n\nHabilidad 1: Tajo de Estupor\n\nDaño infligido:\n\nAntes: 350 (+45 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAhora: 350 (+60 por nivel de habilidad) (+110% de ataque físico adicional)\n\nAjustes en sus habilidades"
         }
       }
     ],
@@ -9106,64 +9512,6 @@
         }
       }
     ],
-    "Pei": [
-      {
-        "patch": {
-          "id": "13cd3064a8b22a4007a8eb8aec9171473035",
-          "title": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
-          "title_es": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
-          "pub_timestamp": "1781604000"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Pei",
-          "name": "Pei",
-          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nPasiva: Instintos de Bestia\n\nAumento de vel. de movimiento:\n\nAntes: 30\n\nAhora: 25-50\n\nAtaque físico:\n\nAntes: 35-70\n\nAhora: 25-50\n\nDefensa física:\n\nAntes: 70-140\n\nAhora: 60-120\n\nDefensa mágica:\n\nAntes: 70-140\n\nAhora: 60-120\n\nHabilidad 2: Postura del Tigre Saltador\n\nReducción de enfriamiento:\n\nAntes: 50%\n\nAhora: 30-60%\n\nHabilidad 3: Forma de Tigre\n\nEnfriamiento\n\nAntes: 5.6s (-0.8s por nivel de habilidad)\n\nAhora: 5.4s (-0.6s por nivel de habilidad)\n\nDuración del ataque básico mejorado:\n\nAntes: 7s\n\nAhora: 5s\n\nDefinitiva: Forma Humana\n\nEnfriamiento\n\nAntes: 5.6s (-0.8s por nivel de habilidad)\n\nAhora: 5.4s (-0.6s por nivel de habilidad)\n\nDuración del ataque básico mejorado:\n\nAntes: 7s\n\nAhora: 5s"
-        }
-      },
-      {
-        "patch": {
-          "id": "f91a9f3ea5e7aa447ca9865ad64f8d721d00",
-          "title": "Anuncio de actualización del servidor-09/04",
-          "title_es": "Anuncio de actualización del servidor-09/04",
-          "pub_timestamp": "1775642400"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Pei",
-          "name": "Pei",
-          "changesText": "Ajustes en los atributos\n\nSe ajustó el daño de la pasiva\n\nPasiva: Explosión\n\nDaño adicional:\n\nAntes: 25-109\n\nAhora: 20-100"
-        }
-      },
-      {
-        "patch": {
-          "id": "3ff56618a3579a4518aa57fa3fce28cae6cb",
-          "title": "Anuncio de actualización del servidor-15/05",
-          "title_es": "Anuncio de actualización del servidor-15/05",
-          "pub_timestamp": "1747216800"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Pei",
-          "name": "Pei",
-          "changesText": "Mejoras en los atributos\n\nMejoramos el escudo de la habilidad 2\n\nCompétence 2 : Posture de garde\n\nEscudo:\n\nAntes: 400 (+80 por nivel de habilidad) (+150% de ataque físico adicional)\n\nAhora: 450 (+90 por nivel de habilidad) (+170% de ataque físico adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "22e5c0c4aa3a6a4658abfe8ae8c7833e076e",
-          "title": "Anuncio de actualización del servidor-13 de febrero",
-          "title_es": "Anuncio de actualización del servidor-13 de febrero",
-          "pub_timestamp": "1739376000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Pei",
-          "name": "Pei",
-          "changesText": "Atributos potenciados\n\nForma de tigre potenciada\n\n\"Pei necesita cambiar de forma para maximizar la potencia de sus habilidades, pero en su forma de tigre tiene un alcance mucho menor y debe acercarse mucho a los enemigos. Decidimos aumentar los atributos de la forma de tigre para darle un mayor margen de error\".\n\nPasiva de la forma de tigre: Instintos de Bestia\n\nAumento de ataque físico:\n\nAntes: 20-62\n\nAhora: 35-70\n\nAumento de defensa física y mágica:\n\nAntes: 60-116\n\nAhora: 70-140\n\nHabilidad 2 de la forma de tigre: Postura del Tigre Saltador\n\nEnfriamiento:\n\nAntes: 8s (- 0.6s por nivel de habilidad)\n\nAhora: 7s (- 0.4s por nivel de habilidad)\n\nCosto de energía:\n\nAntes: 50 (+5 por nivel de habilidad)\n\nAhora: 50"
-        }
-      }
-    ],
     "Daji": [
       {
         "patch": {
@@ -9658,22 +10006,6 @@
         }
       }
     ],
-    "Mi Yue": [
-      {
-        "patch": {
-          "id": "f91a9f3ea5e7aa447ca9865ad64f8d721d00",
-          "title": "Anuncio de actualización del servidor-09/04",
-          "title_es": "Anuncio de actualización del servidor-09/04",
-          "pub_timestamp": "1775642400"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Mi Yue",
-          "name": "Mi Yue",
-          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Cadenas Hambrientas\n\nDaño base:\n\nAntes: 25 (+11 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 30 (+12 por nivel de habilidad) (+7% de ataque mágico)"
-        }
-      }
-    ],
     "Liu Shan": [
       {
         "patch": {
@@ -9889,64 +10221,6 @@
           "displayName": "Kaizer",
           "name": "Kaizer",
           "changesText": "Se equilibró la fuerza de las distintas configuraciones.\n\n\"Actualmente, la fuerza en general de Kaizer es demasiado alta, sobre todo cuando compra mucho equipamiento defensivo, ya que dificulta que los oponentes puedan contrarrestarlo. Por lo tanto, redujimos un poco su fuerza cuando se usan configuraciones defensivas y mantuvimos su poder con las configuraciones ofensivas\".\n\nAtributos base:\n\nVelocidad de movimiento base:\n\nAntes: 390\n\nAhora: 385\n\nHabilidad 1 - Marca del Vórtice:\n\nDaño base:\n\nAntes: 280 (+56 por nivel de habilidad) (+55% de ataque físico adicional)\n\nAhora: 260 (+52 por nivel de habilidad) (+65% de ataque físico adicional)\n\nRecuperación de salud continua:\n\nAntes: 350 (+70 por nivel de habilidad) (+7% de salud adicional)\n\nDespués: 350 (+70 por nivel de habilidad) (+5% de salud adicional)\n\nHabilidad 2 - Tempestad de Espadas:\n\nDaño de corte:\n\nAntes: 130 (+26 por nivel de habilidad) (+30% de ataque físico adicional)\n\nAhora: 120 (+24 por nivel de habilidad) (+40% de ataque físico adicional)\n\nDaño adicional del ataque básico mejorado:\n\nAntes: 130 (+26 por nivel de habilidad) (+20% de ataque físico adicional)\n\nAhora: 120 (+24 por nivel de habilidad) (+25% de ataque físico adicional)\n\nAtributos debilitados"
-        }
-      }
-    ],
-    "Ata": [
-      {
-        "patch": {
-          "id": "15bbc3cda94d1a4ed9a94fdaf9d4f9fb2160",
-          "title": "Anuncio de actualización del servidor-11/03",
-          "title_es": "Anuncio de actualización del servidor-11/03",
-          "pub_timestamp": "1773136800"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Ata",
-          "name": "Ata",
-          "changesText": "Atributos potenciados\n\nSalud base: 3602 → 3700"
-        }
-      },
-      {
-        "patch": {
-          "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
-          "title": "Anuncio de actualización del servidor-08/01",
-          "title_es": "Anuncio de actualización del servidor-08/01",
-          "pub_timestamp": "1767780000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Ata",
-          "name": "Ata",
-          "changesText": "Atributos potenciados\n\nEfectos de habilidad mejorados\n\nPasiva: Hijo del Mar\n\nTasa de conversión de salud base (unidades no heroicas):\n\nAntes: 15%\n\nAhora: 20%\n\nHabilidad 1: Caminante de Olas\n\nAntes: 450 (+90 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 460 (+92 por nivel de habilidad) (+13% de salud adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "bf6d6ad0a3c5fa4655aaf32adf98c6b81001",
-          "title": "Anuncio de actualización del servidor-01/08",
-          "title_es": "Anuncio de actualización del servidor-01/08",
-          "pub_timestamp": "1753956000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Ata",
-          "name": "Ata",
-          "changesText": "Atributos potenciados\n\nSe aumentó el daño de la habilidad 1\n\nHabilidad 1: Caminante de Olas\n\nEnfriamiento:\n\nAntes: 8s (- 0.3s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 420 (+84 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 450 (+90 por nivel de habilidad) (+12% de salud adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
-          "title": "Anuncio de actualización del servidor-20 de marzo",
-          "title_es": "Anuncio de actualización del servidor-20 de marzo",
-          "pub_timestamp": "1742378400"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Ata",
-          "name": "Ata",
-          "changesText": "Atributos potenciados\n\nAumento del daño de la habilidad 1\n\nHabilidad 1: Caminante de Olas\n\nDaño base:\n\nAntes: 350 (+70 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+12% de salud adicional)"
         }
       }
     ],
@@ -10746,50 +11020,6 @@
         }
       }
     ],
-    "Wukong": [
-      {
-        "patch": {
-          "id": "bf6d6ad0a3c5fa4655aaf32adf98c6b81001",
-          "title": "Anuncio de actualización del servidor-01/08",
-          "title_es": "Anuncio de actualización del servidor-01/08",
-          "pub_timestamp": "1753956000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Wukong",
-          "name": "Wukong",
-          "changesText": "Atributos potenciados\n\nAumento de escudo de la habilidad 1\n\nHabilidad 1: Manto Protector\n\nEscudo:\n\nAntes: 500 (+100 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)\n\nAhora: 600 (+120 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "c5e77f47acd3fa45c6aa5d3ad7be22059fc6",
-          "title": "Anuncio de actualización del servidor-17 de octubre",
-          "title_es": "Anuncio de actualización del servidor-17 de octubre",
-          "pub_timestamp": "1729008000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Wukong",
-          "name": "Wukong",
-          "changesText": "Potenciadores de atributos\n\nSe redujo el enfriamiento de la definitiva y se aumentó el daño base de la pasiva.\n\n\"Últimamente, el rendimiento de Wukong es bajo. Su ataque básico mejorado, al ser su principal fuente de daño, depende mucho de completar su equipamiento. Aumentamos el crecimiento de su ataque básico mejorado para que vuelva a ser una amenaza incluso cuando está en desventaja\".\n\nAtributos base\n\nDefensa física base:\n\nAntes: 94 (+20.8 por nivel de héroe)\n\nAhora: 150 (+20.8 por nivel de héroe)\n\nPasiva: El Rey Mono\n\nDaño base de ataque básico mejorado:\n\nAntes: 475 (+100% de ataque físico)\n\nAhora: 475 (+10 por nivel de héroe) (+100% de ataque físico)\n\nDefinitiva: Garrote de Oro\n\nEnfriamiento:\n\nAntes: 40s (-5s por nivel de habilidad)\n\nAhora: 35s (-5s por nivel de habilidad)"
-        }
-      },
-      {
-        "patch": {
-          "id": "87081abea2c47a465baa7f3ace606fb0c0a9",
-          "title": "Anuncio de actualización del servidor-11 de julio",
-          "title_es": "Anuncio de actualización del servidor-11 de julio",
-          "pub_timestamp": "1720540800"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Wukong",
-          "name": "Wukong",
-          "changesText": "Aumentamos el daño de la definitiva y el escudo de la habilidad 1, lo que favorece el juego temprano del Rey Mono.\n\nActualmente, Wukong es demasiado débil, por lo que reforzamos el escudo de la habilidad 1 para darle una respuesta más contundente cuando bloquea habilidades. Como la definitiva es una parte importante de sus combos de habilidad, también quisimos mejorar adecuadamente sus atributos en el juego temprano.\n\nHabilidad 1: Manto Protector\n\nEscudo obtenido tras bloqueo exitoso:\n\nAntes: 500 (+100 por nivel de habilidad) (+150% de ataque físico)\n\nAhora: 500 (+100 por nivel de habilidad) (+150% de ataque físico) (+15% de salud adicional)\n\nDefinitiva: Garrote de Oro\n\nDaño de área infligido:\n\nAntes: 150 (+40 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 250 (+125 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAtributos debilitados"
-        }
-      }
-    ],
     "Kui": [
       {
         "patch": {
@@ -10833,36 +11063,6 @@
           "displayName": "Shangguan",
           "name": "Shangguan",
           "changesText": "Se aumentó la velocidad de movimiento base y se redujo el intervalo de acumulación de la habilidad 2.\n\nAtributos base:\n\nVelocidad de movimiento base:\n\nAntes: 350\n\nAhora: 360\n\nHabilidad 2: Manuscrito Inquieto\n\nTiempo de almacenamiento\n\nAntes: 12s (-1s por nivel de habilidad)\n\nAhora: 10s (-0.6s por nivel de habilidad)\n\nDefinitiva: Pincelada Letal\n\nPorcentaje de enfriamiento devuelto según la cantidad de impulsos cuando se interrumpe la habilidad:\n\nAntes: 80/60/40/20/0%\n\nAhora: 80/70/45/20/0%\n\nAtributos potenciados"
-        }
-      }
-    ],
-    "Guiguzi": [
-      {
-        "patch": {
-          "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
-          "title": "Anuncio de actualización del servidor-20 de marzo",
-          "title_es": "Anuncio de actualización del servidor-20 de marzo",
-          "pub_timestamp": "1742378400"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Guiguzi",
-          "name": "Guiguzi",
-          "changesText": "Atributos potenciados\n\nAumento del escudo de la habilidad 2\n\nHabilidad 2: El Animista\n\nEscudo:\n\nAntes: 500 (+100 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 600 (+120 por nivel de habilidad) (+120% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
-          "title": "Anuncio de actualización del servidor-24 de enero",
-          "title_es": "Anuncio de actualización del servidor-24 de enero",
-          "pub_timestamp": "1737648000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Guiguzi",
-          "name": "Guiguzi",
-          "changesText": "Atributos potenciados\n\nSe redujo el enfriamiento de algunas de sus habilidades y se aumentó el daño de su pasiva.\n\nHubo muchas peticiones para potenciar a Guiguzi durante el evento ¡Soy diseñador en HoK! del Campamento de HoK. Los jugadores que usan a Guiguzi quieren demostrar lo bueno que puede llegar a ser, pero no siempre lo logran. Por eso, redujimos algunos de los enfriamientos de sus habilidades para darles más oportunidades de demostrar lo bueno que puede llegar a ser este héroe.\n\nPasiva: Las Leyes de la Naturaleza\n\nDaño base:\n\nAntes: 300-580 (+45% de ataque mágico)\n\nAhora: 300-600 (+55% de ataque mágico)\n\nEfecto de ralentización:\n\nAntes: 50%\n\nAhora: 25%-50%\n\nHabilidad 1: Profecía - Mano Oculta\n\nEnfriamiento:\n\nAntes: 10s\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nHabilidad 2: El Animista\n\nEnfriamiento:\n\nAntes: 10s (-0.2s por nivel de habilidad)\n\nAhora: 10s (-0.4s por nivel de habilidad)"
         }
       }
     ],
