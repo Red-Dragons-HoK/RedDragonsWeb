@@ -1,4 +1,506 @@
 {
+  "Dun": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Mejoras de calidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 350-700 (+120% de ataque físico adicional)\n\nAhora: 220-440 (+55% de ataque físico adicional), con una segunda fase que inflige un 10% de la salud máx. del héroe enemigo como daño de colisión adicional (inflige un 10% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nHabilidad 2: Bendición del Vendaval\n\nReducción de enfriamiento de Espada Rebelde:\n\nAntes: 1s\n\nAhora: 4% (+0.8% por nivel de habilidad)\n\nDefinitiva: Espada Rebelde\n\nEnfriamiento:\n\nAntes: 16s (-1.5s por nivel de habilidad)\n\nAhora: 15s (-1.5s por nivel de habilidad)\n\nDaño base de la fase 1:\n\nAntes: 360-720 (+10% de salud adicional)\n\nAhora: 370-740 (+100% de ataque físico adicional) +7.5% de la salud máx. del héroe enemigo como daño de colisión (inflige un 7.5% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nDaño base de la fase 2:\n\nAntes: 360-720 (+10% de salud adicional)\n\nAhora: 370-740 (+100% de ataque físico adicional) +5% de la salud máx. del héroe enemigo como daño de colisión (inflige un 5% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nDuración del aturdimiento de la fase 1:\n\nAntes: 1s\n\nAhora: 0.75s\n\nLevantamiento de la fase 2 (nuevo): 0.5s\n\nAlcance:\n\nAntes: 800\n\nAhora: 900\n\nAjustes del efecto de la fase 2:\n\nEn la fase 2, Dun puede desplazarse hacia la hoja-cadena o recuperarla con un toque rápido, lo que inflige daño y lanza por los aires a los enemigos dentro del alcance. Cuando Dun se desplace hacia la hoja-cadena, usa la rueda para controlar su movimiento."
+      }
+    },
+    {
+      "patch": {
+        "id": "1902ff13a3745a44cbaaca4a2f5620896ca2",
+        "title": "Anuncio de actualización del servidor-21/10",
+        "title_es": "Anuncio de actualización del servidor-21/10",
+        "pub_timestamp": "1792490400"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 350 (+70 por nivel de habilidad) (+120% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 360 (+180 por nivel de habilidad) (+10% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
+        "title": "30/07: notas del parche de la temporada 15.a",
+        "title_es": "30/07: notas del parche de la temporada 15.a",
+        "pub_timestamp": "1785319200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Atributos ajustados\n\nDaño de habilidad ajustado\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDaño de la fase 2:\n\nAntes: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nDaño de área:\n\nAntes: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "15bbc3cda94d1a4ed9a94fdaf9d4f9fb2160",
+        "title": "Anuncio de actualización del servidor-11/03",
+        "title_es": "Anuncio de actualización del servidor-11/03",
+        "pub_timestamp": "1773136800"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDaño de la fase 2:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nDaño de área:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 420 (+210 por nivel de habilidad) (+10% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
+        "title": "Anuncio de actualización del servidor-08/01",
+        "title_es": "Anuncio de actualización del servidor-08/01",
+        "pub_timestamp": "1767780000"
+      },
+      "category": "nerf",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Atributos debilitados\n\nCosto de maná de la habilidad 2: 40 → 35\n\nCosto de maná de la definitiva: 60 → 50"
+      }
+    },
+    {
+      "patch": {
+        "id": "c581ee4ba8e9aa4492a8ebaa451fa022f4d3",
+        "title": "Anuncio de actualización del servidor-24/06",
+        "title_es": "Anuncio de actualización del servidor-24/06",
+        "pub_timestamp": "1750672800"
+      },
+      "category": "nerf",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Atributos reducidos\n\nReducción de daño\n\nHabilidad 2: Bendición del Vendaval\n\nDaño base:\n\nAntes: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nAhora: 250 (+50 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño adicional del ataque básico mejorado:\n\nAntes: 150 (+30 por nivel de habilidad) (+45% de ataque físico adicional)\n\nAhora: 130 (+26 por nivel de habilidad) (+40% de ataque físico adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "417130c6a7566a4089aa3fba91eee08393d7",
+        "title": "Anuncio de actualización del servidor-9 de enero",
+        "title_es": "Anuncio de actualización del servidor-9 de enero",
+        "pub_timestamp": "1737725106"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Dun",
+        "name": "Dun",
+        "changesText": "Cambios de atributos\n\nSe equilibraron los efectos de distintos preajustes.\n\nDun es un luchador versátil con una excelente capacidad de supervivencia. Modificamos sus bonus de habilidad para que su desempeño sea más parejo al usar distintos equipamientos.\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 240 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nHabilidad 2: Bendición del Vendaval\n\nEnfriamiento:\n\nAntes: 8s (-0.6s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 200 (+25 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nEnfriamiento:\n\nAntes: 15s\n\nAhora: 16s (-1.5s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+125 por nivel de habilidad) (+118% de ataque físico)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)"
+      }
+    }
+  ],
+  "Feyd": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Mejoras de calidad\n\nPasiva: Carro de Jade - Vista Aérea\n\nSe agregó un umbral de ejecución por jadificación para las unidades que no sean héroes, además de una bonificación de velocidad de movimiento al desplazarse por los muros.\n\nUmbral de ejecución de unidades no heroicas:\n\nNuevo: 500-1000 de salud (aumenta con el nivel del héroe)\n\nHabilidad 1: Caza de Jade - Contraataque\n\nRecuperación del ataque básico cuerpo a cuerpo mejorado:\n\nAntes: 155 (+31 por nivel de habilidad) (+1.5% de salud adicional)\n\nAhora: 145 (+29 por nivel de habilidad) (+1.5% de salud adicional)\n\nEnfriamiento\n\nAntes: 6.5s (-0.3s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nDefinitiva: Sello de Jade Reforzado\n\nDaño de barrido:\n\nAntes: 240 (+120 por nivel de habilidad) (+70% de ataque físico adicional)\n\nAhora: 270 (+135 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño por impacto de Corte de Jade Reforzado:\n\nAntes: 140 (+70 por nivel de habilidad) (+45% de ataque físico adicional)\n\nAhora: 160 (+80 por nivel de habilidad) (+50% de ataque físico adicional)\n\nEnfriamiento\n\nAntes: 20s\n\nAhora: 25s (-2.5s por nivel de habilidad)"
+      }
+    },
+    {
+      "patch": {
+        "id": "2b097bbba69e6a4b32a8f41a8531c60c4498",
+        "title": "Anuncio de actualización del servidor-27/08",
+        "title_es": "Anuncio de actualización del servidor-27/08",
+        "pub_timestamp": "1787738400"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Atributos ajustados\n\nAjustes de atributos\n\nHabilidad 2: Pies de Jade\n\nVelocidad al saltar muros:\n\nAntes: 1000\n\nAhora: 900\n\nDefinitiva: Sello de Jade Reforzado\n\nDaño de barrido:\n\nAntes: 270 (+135 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAhora: 240 (+120 por nivel de habilidad) (+70% de ataque físico adicional)\n\nDaño de corte:\n\nAntes: 160 (+80 por nivel de habilidad) (+50% de ataque físico adicional)\n\nAhora: 140 (+70 por nivel de habilidad) (+45% de ataque físico adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "d06254eca9db3a4a6aa9912a5eea66b3ff02",
+        "title": "Anuncio de actualización del servidor-16/07",
+        "title_es": "Anuncio de actualización del servidor-16/07",
+        "pub_timestamp": "1784109600"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Atributos potenciados\n\nSe redujo el enfriamiento de la habilidad\n\nHabilidad 1: Caza de Jade - Contraataque\n\nEnfriamiento\n\nAntes: 7.5s (-0.3s por nivel de habilidad)\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nWang Zhaojun\n\nAtributos ajustados\n\nSe ajustó el enfriamiento de habilidad\n\nDefinitiva: El Invierno Llegó\n\nEnfriamiento:\n\nAntes: 35s (-3.5s por nivel de habilidad)\n\nAhora: 40s (-4s por nivel de habilidad)\n\nLuban N.º 7:\n\nAtributos ajustados\n\nSe ajustó el daño de habilidad\n\nPasiva: Fuego de Supresión\n\nDaño base:\n\nAntes: 70-140 (+4.5% de la salud máx. del objetivo)\n\nAhora: 65-130 (+4% de la salud máx. del objetivo)"
+      }
+    },
+    {
+      "patch": {
+        "id": "83468126a813aa4d48a8c4fa7509ffd99328",
+        "title": "Anuncio de actualización del servidor-17/10",
+        "title_es": "Anuncio de actualización del servidor-17/10",
+        "pub_timestamp": "1760616000"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nHabilidad 1: Caza de Jade - Contraataque\n\nDaño adicional del ataque básico mejorado a distancia:\n\nAntes: 37.5 (+7.5 por nivel de habilidad) (+10% de ataque físico adicional)\n\nAhora: 50 (+10 por nivel de habilidad) (+13% de ataque físico adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "c581ee4ba8e9aa4492a8ebaa451fa022f4d3",
+        "title": "Anuncio de actualización del servidor-24/06",
+        "title_es": "Anuncio de actualización del servidor-24/06",
+        "pub_timestamp": "1750672800"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Mejoras en las mecánicas\n\nMejora del efecto de la definitiva\n\nPasiva: Posición de Jade - Vista Aérea\n\nEfectos eliminados:\n\nSe eliminó la disminución del daño infligido cuando te afecta un control de masas severo mientras estás en una pared.\n\nSe eliminó el aumento del intervalo de ataque básico mientras estás sobre una pared.\n\nSe eliminó el bonus de velocidad de movimiento mientras estás sobre una pared.\n\nNuevo efecto:\n\nSe aumentó en un 25% la duración de los efectos de ralentización y control de masas recibidos. El derribo cuerpo a cuerpo ya no tira a Feyd de las paredes. El derribo de algunas habilidades (dependiendo de la distancia real del derribo) y las habilidades que fuerzan el movimiento aún pueden derribarlo de las paredes.\n\nAlcance sobre paredes:\n\nAntes: 750\n\nAhora: 700\n\nAumento de visión sobre paredes:\n\nAntes: 40%\n\nAhora: 15-30%\n\nHabilidad 1: Caza de Jade - Remolino\n\nNuevo efecto:\n\nSe pueden usar ataques básicos mejorados mientras se está sobre las paredes. Cuando se utilizan desde paredes, los ataques básicos mejorados pueden rebotar en un objetivo. Se redujo el daño adicional del ataque básico mejorado en un 50%.\n\nNuevo efecto:\n\nAumenta el daño contra monstruos en un 50%.\n\nAtaques básicos mejorados obtenidos:\n\nAntes: 2\n\nAhora: 3\n\nDaño base:\n\nAntes: 300 (+60 por nivel) (+100% de ataque físico adicional)\n\nAhora: 360 (+72 por nivel) (+110% de ataque físico adicional)\n\nRecuperación del ataque básico mejorado:\n\nAntes: 110 (+22 por nivel) (+2% de salud adicional)\n\nAhora: 155 (+31 por nivel) (+1.5% de salud adicional)\n\nHabilidad 2: Pies de Jade\n\nNuevo efecto:\n\nCada mejora aumenta en un 4% la distancia desde la que Feyd puede saltar a una pared con Pies de Jade.\n\nCuando Feyd está sobre una pared, la velocidad de carga de Caminata en Pared aumenta en un 10-20%.\n\nEnfriamiento de salto a pared:\n\nAntes: 2s-1s\n\nAhora: 1.0s-0.8s\n\nTiempo de carga:\n\nAntes: 8s-6.5s\n\nAhora: 10s-8s\n\nDefinitiva: Sello de Jade Reforzado\n\nEfectos eliminados:\n\nSe eliminó el efecto de recuperación.\n\nAjuste en los efectos:\n\nAntes: el cuarto corte inflige el doble de daño y derrota instantáneamente a los enemigos con menos del 14% de salud.\n\nAhora: los cuatro ataques infligen la misma cantidad de daño y pueden golpear a un enemigo, sea inalcanzable o no. Si el enemigo tiene menos de 1/8 de salud, se convierte en jade. Los enemigos que se convierten en jade no pueden realizar ninguna acción ni interactuar con otros enemigos. Tras 1 segundo, los enemigos convertidos en jade se hacen añicos y caen derrotados al instante.\n\nDaño de barrido\n\nAntes: 270 (+135 por nivel) (+65% de ataque físico adicional)\n\nAhora: 270 (+135 por nivel) (+80% de ataque físico adicional)\n\nDaño de corte:\n\nAntes: 140 (+70 por nivel) (+35% de ataque físico adicional)\n\nAhora: 160 (+80 por nivel) (+50% de ataque físico adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "ac8d8d11a0ad5a4820aa3d6adb23ba80a43f",
+        "title": "Anuncio de actualización del servidor-5 de marzo",
+        "title_es": "Anuncio de actualización del servidor-5 de marzo",
+        "pub_timestamp": "1741086000"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Feyd",
+        "name": "Feyd",
+        "changesText": "Mejora de mecánicas\n\nZiya\n\nMejora de mecánicas\n\nNuevo efecto de Santificación al merodear\n\nZiya ahora cuenta con un nuevo efecto de Santificación que estará disponible al merodear.\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Santificación\n\nNuevo efecto:\n\nAgregado: si Ziya es un merodeador, los compañeros de equipo a los que santifique ganan un potenciador adicional según su clase:\n\nTanque: 50 de salud por nivel de héroe\n\nMago: 7 de ataque mágico por nivel de héroe\n\nAsesinato: 2 de velocidad de movimiento por nivel de héroe\n\nTirador: 2% de velocidad de ataque por nivel de héroe\n\nLuchador: 25 de salud y 1 de velocidad de movimiento por nivel de héroe\n\nHabilidad 1: Sello Divino\n\nRalentización:\n\nAntes: 35% (+7% por nivel de habilidad)\n\nAhora: 30% (+6% por nivel de habilidad)\n\nDefinitiva: Ley Universal\n\nMejoras en las mecánicas:\n\nOptimizado: se aumentóla velocidad de carga en un 10%. Deja de aumentar a partir del nivel 15.\n\nMayene\n\nMejora de mecánicas\n\nMejoramos la interacción entre distintos combos de habilidad\n\nMayene puede combinar habilidades para crear distintos efectos. Mejoramos su interacción para permitirle ejecutar nuevos y creativos combos.\n\nPasiva: Relájate un Poco\n\nMecánica agregada:\n\nUsar distintos combos de habilidad seguidos mejora los efectos en un 25%.\n\nRecuperación base:\n\nAntes: 80-192 (+20% de ataque físico)\n\nAhora: 110-200 (+2% de salud adicional), aumento de velocidad de recuperación\n\nMayor recuperación de fuerza:\n\nAntes: 25%\n\nAhora: 25-50%\n\nHabilidad 1: Como Quieras (I)\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 8.5s (- 0.3s por nivel de habilidad)\n\nAjuste del efecto de control de masas:\n\nAntes: no lo afectaba la resistencia\n\nAhora: lo afecta la resistencia, y no se puede arrastrar a los objetivos que estén a más de 450 unidades\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nHabilidad 2: Como Quieras (II)\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 8.5s (- 0.3s por nivel de habilidad)\n\nRecuperación de salud:\n\nAntes: 50 (+50 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 200 (+ por nivel de habilidad) (+3% de salud adicional)\n\nDefinitiva: Modo Serio\n\nEnfriamiento:\n\nAntes: 60s (- 5s por nivel de habilidad)\n\nAhora: 60s (- 6s por nivel de habilidad)\n\nMecánica de enfriamiento:\n\nAntes: entra en enfriamiento inmediatamente después de usarse\n\nAhora: entra en enfriamiento cuando la habilidad termina\n\nDaño base:\n\nAntes: 300 (+200 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 360 (+180 por nivel de habilidad) (+100% de ataque físico adicional)\n\nPotenciación de velocidad de movimiento:\n\nAntes: 20%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nCombo de habilidad 1-1: Punto Débil:\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+115% de ataque físico)\n\nAhora: 400 (+80 por nivel de habilidad) (+125% de ataque físico adicional)\n\nDaño adicional:\n\nAntes: 8% (+1% por nivel de habilidad) de la salud máx. del objetivo\n\nAhora: 10% (+2% por nivel de habilidad) de la salud actual del objetivo\n\nReducción de daño:\n\nAntes: 20%\n\nAhora: 20% (+4% por nivel de habilidad)\n\nCombo de habilidad 1-2: Finta de Ataque\n\nMecánica agregada:\n\nAgregado: cuando se usa justo después de otro combo de habilidad, inflige daño adicional 1 vez.\n\nDaño base:\n\nAntes: 150 (+20 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 200 (+40 por nivel de habilidad) (+70% de ataque físico adicional)\n\nDaño del último rodillazo:\n\nAntes: 8% (+1% por nivel de habilidad) de la salud máx. del objetivo\n\nAhora: 200 (+40 por nivel de habilidad) (+70% de ataque físico adicional)\n\nCombo de habilidad 2-1: Defiende Atacando\n\nNuevo efecto:\n\nAgregado: otorga un 100% adicional de recuperación de salud y fuerza al derrotar a un héroe.\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 350 (+70 por nivel de habilidad) (+110% de ataque físico adicional)\n\nDaño adicional:\n\nAntes: 18% de salud perdida\n\nAhora: 15% de salud perdida\n\nRecuperación de salud al derrotar a objetivo:\n\nAntes: 100 (+60 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+4.5% de salud adicional)\n\nCombo de habilidad 2-2: Defiende Atacando\n\nNuevo efecto:\n\nAgregado: otorga un 100% adicional de recuperación de salud y fuerza al derrotar a un héroe.\n\nMejora de jugabilidad:\n\nOptimizado: ahora se pueden usar otras habilidades más rápido justo después\n\nDaño base:\n\nAntes: 250 (+120 por nivel de habilidad) (+200% de ataque físico)\n\nAhora: 500 (+100 por nivel de habilidad) (+150% de ataque físico adicional)\n\nReducción de daño:\n\nAntes: 35% (+7% por nivel de habilidad)\n\nAhora: 25% (+5% por nivel de habilidad)\n\nRecuperación de salud:\n\nAntes: 15% de salud perdida\n\nAhora: 300 (+60 por nivel de habilidad) (+4.5% de salud adicional)\n\nAjustes de atributos base general:\n\nAjustamos los atributos base de todos los héroes para intentar que las especialidades de cada clase destaquen más. Ahora, los atributos deberían ajustarse mejor a la clase correspondiente.\n\nhttps://tl.honorofkings.com/v2/tl/29134_1_Kp7Yowzx4PJ\n\nMejora de ataques básicos de héroes magos\n\nAumentamos el impacto de los ataques básicos de los héroes magos y le agregamos daño mágico adicional (10% del ataque mágico). Este ajuste no afecta a los héroes cuyos ataques básicos ya infligen daño mágico adicional. Si el héroe inflige menos de 10 puntos de daño mágico adicional, no se aplica el daño adicional.\n\nAtaques cuerpo a cuerpo y a distancia\n\nExplicamos mejor las reglas de ataque cuerpo a cuerpo y a distancia para todos los héroes.\n\nEspecificamos que algunos héroes adoptarán la \"forma cuerpo a cuerpo\" o la \"forma a distancia\" tras usar habilidades.\n\nExplicamos mejor los atributos de \"ataque cuerpo a cuerpo\" y \"ataque a distancia\" de algunas habilidades y ataques básicos de héroes.\n\nCuando no se indique explícitamente, los ataques básicos y las habilidades en la \"forma cuerpo a cuerpo\" se deben considerar \"ataques cuerpo a cuerpo\". Los ataques básicos y las habilidades \"a distancia\" son \"ataques a distancia\".\n\nHéroes\n\nSima Yi:\n\nComienza en la forma a distancia\n\nPasiva: tras usar una habilidad, el ataque básico mejorado tras impulsarse detrás de un objetivo por primera vez cuenta como un ataque cuerpo a cuerpo\n\nPasiva: el ataque básico con guadaña tras usarse una habilidad cuenta como un ataque cuerpo a cuerpo\n\nHabilidad 1: el espíritu que pasa a través del objetivo cuenta como un ataque cuerpo a cuerpo\n\nHabilidad 2: cuenta como un ataque cuerpo a cuerpo\n\nDefinitiva: cuenta como un ataque cuerpo a cuerpo\n\nLuna:\n\nComienza en la forma a distancia\n\nPrimer ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; si no lo está, cuenta como un ataque a distancia\n\nSegundo ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; si no lo está, cuenta como un ataque a distancia\n\nTercer ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; la luz de luna cuenta como un ataque a distancia (no se acumula)\n\nLiu Bang:\n\nPasiva: al ataque básico mejorado a distancia con 4 marcas cuenta como ataque a distancia\n\nPei:\n\nForma Humana: cuenta como forma a distancia\n\nForma de Tigre: cuenta como forma cuerpo a cuerpo\n\nLi Xin:\n\nAtaque básico mejorado de la forma dominante: cuenta como ataque a distancia\n\nAgudo:\n\nComienza en la forma a distancia\n\nMientras cabalgas, los ataques básicos de corto alcance cuentan como ataques cuerpo a cuerpo.\n\nYing:\n\nEl ataque básico mejorado con 3 acumulaciones de Voluntad de Lanza cuenta como un ataque a distancia.\n\nHeino:\n\nComienza en la forma a distancia y lanza ataques a distancia.\n\nCambia a la forma cuerpo a cuerpo y lanza ataques cuerpo a cuerpo tras usar la habilidad 2.\n\nEquipamiento\n\nExplicamos mejor los criterios para determinar cuándo algunas piezas de equipamiento producen efectos distintos.\n\nDeterminado por la forma cuerpo a cuerpo y la forma a distancia:\n\nDestino: pasiva - Cortina Oscura\n\nCazador del Sol: pasiva - Precisión; se agregó un efecto de aumento de alcance a activa - Amanecer\n\nEstanque Solar: pasiva - Precisión; se agregaron efectos de aumento de alcance y daño adicional a activa - Amanecer\n\nPerforador de Nubes: pasiva - Desgarrar\n\nRompedías: pasiva - Desgarrar, pasiva - Rompedías\n\nDeterminado por el ataque cuerpo a cuerpo y el ataque a distancia:\n\nSueño Forjado - Perforacielos: activa - efecto de empuje de Perforacielos\n\nAbrazo Escarchado: pasiva - efecto de ralentización de Salvajismo\n\nCuchilla de Escamas: pasiva - efectos de daño y recuperación de Golpe Devastador\n\nIra Dracónica: pasiva - efectos de daño y recuperación de Golpe Devastador; pasiva - efecto de daño de Poder Divino\n\nEquipamiento de caza: pasiva - efecto de daño de Cazador\n\nAjustes del alcance del héroe en la línea de farmeo:\n\nEl alcance de ataque es un atributo esencial para los tiradores. A partir de los cambios en los atributos base, hicimos más ajustes en los atributos de alcance de ataque de los héroes tiradores para mejorar su supervivencia. Para compensar, también les realizamos otros ajustes a algunos héroes.\n\nLady Sun\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nHabilidad 2: Granada de Fragmentación\n\nEnfriamiento:\n\nAntes: 8s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nLuban N.º 7\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nDefinitiva: Apoyo Aéreo\n\nEnfriamiento:\n\nAntes: 35s (- 5s por nivel de habilidad)\n\nAhora 40s (- 10s por nivel de habilidad)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nMarco Polo\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nDi Renjie\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nHabilidad 1: Respeta la Ley\n\nRalentización de ficha azul:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Inmunidad Legal\n\nEnfriamiento:\n\nAntes: 14s (- 0.4s por nivel de habilidad)\n\nAhora: 15s (- 0.6s por nivel de habilidad)\n\nErin\n\nAtaque básico\n\nAjustes de atributos\n\nAlcance de ataque:\n\nAntes: 750\n\nAhora: 775\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño infligido a enemigos en contacto con el anillo:\n\nAntes: 125 (+25 por nivel de habilidad) (+20% de ataque físico) (+30% de ataque mágico)\n\nAhora: 135 (+27 por nivel de habilidad) (+22% de ataque físico) (+32% de ataque mágico)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHou Yi\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Disparo de Castigo\n\nDaño infligido por 3 flechas:\n\nAntes: 130% de ataque físico\n\nAhora: 120% de ataque físico\n\nHabilidad 1: Disparo de Castigo\n\nDaño base:\n\nAntes: 105 (+25 por nivel de habilidad) (+75% de ataque físico)\n\nAhora: 90 (+28 por nivel de habilidad) (+75% de ataque físico)\n\nHabilidad 2: Resplandor Crepuscular\n\nEnfriamiento:\n\nAntes: 8s (- 0.6s por nivel de habilidad)\n\nAhora: 7s (- 0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+50% de ataque físico), 50% de daño adicional en el centro\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico), 50% menos de daño en los bordes\n\nRalentización:\n\nAntes: 30%, 20% adicional en el centro\n\nAhora: 25% (+5% por nivel de habilidad), 50% menos en los bordes\n\nDefinitiva: Flecha del Sol Ardiente\n\nDaño base:\n\nAntes: 700 (+300 por nivel de habilidad) (+90% de ataque físico)\n\nAhora: 700 (+350 por nivel de habilidad) (+90% de ataque físico)\n\nEfecto de ralentización por salpicadura:\n\nAntes: 90%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nFang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nHabilidad 2: ¡A Rodar!\n\nEnfriamiento:\n\nAntes: 11s (- 0.8s por nivel de habilidad)\n\nAhora: 10s (- 0.4s por nivel de habilidad)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nConsorte Yu\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Bendición de las Dríadas\n\nRalentización:\n\nAntes: 15%, hasta 3 acumulaciones\n\nAhora: 10-20%, hasta 2 acumulaciones\n\nHabilidad 1: Proyectil de Roble\n\nEnfriamiento:\n\nAntes: 6s (- 0.2s por nivel de habilidad)\n\nAhora: 6.5s (- 0.3s por nivel de habilidad)\n\nHabilidad 2: Vientos Protectores\n\nEnfriamiento:\n\nAntes: 12s (- 0.4s por nivel de habilidad)\n\nAhora: 12.5s (- 0.5 por nivel de habilidad)\n\nAumento de velocidad de ataque de pasiva:\n\nAntes: 15% (+3% por nivel de habilidad)\n\nAhora: 12.5% (+2.5% por nivel de habilidad)\n\nMecánica agregada:\n\nAgregado: después de usar la habilidad 2, se duplica la velocidad de ataque adicional de la pasiva.\n\nHuang Zhong\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Espíritu de Artillero\n\nAumento de ataque físico del ataque básico:\n\nAntes: 6-13\n\nAhora: 6-12\n\nHabilidad 1: Libera Tu Potencial\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nAjustes en la mecánica de enfriamiento:\n\nAntes: entra en enfriamiento tras usar la habilidad\n\nAhora: entra en enfriamiento cuando el efecto termina\n\nNuevo efecto:\n\nAgregado: cuando se usa la habilidad 1, se duplica el ataque adicional de la pasiva.\n\nAumento de ataque físico de pasiva:\n\nAntes: 30 (+6 por nivel de habilidad)\n\nAhora: 20 (+4 por nivel de habilidad)\n\nHabilidad 2: Campo de Minas\n\nEscudo:\n\nAntes: 200 (+40 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 320 (+64 por nivel de habilidad) (+4.5% de salud adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Saquemos la Artillería\n\nAtaques:\n\nAntes: 5 (+1 por nivel de habilidad)\n\nAhora: 5 (+2 por nivel de habilidad)\n\nShouyue\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Precisión\n\nTiempo por acumulación:\n\nAntes: 1-2s (aumenta con la velocidad de ataque)\n\nAhora: 1.5s\n\nDaño adicional por acumulación:\n\nAntes: 40-80, puede ser un golpe crítico\n\nAhora: 70-140 (+15% de ataque físico adicional), no puede ser un golpe crítico\n\nDefinitiva: Huida\n\nRalentización:\n\nAntes: 25% (+12.5% por nivel de habilidad)\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nArli\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nPasiva: Hojas que Caen\n\nDaño con 4 marcas:\n\nAntes: 120-540 (+35% de ataque físico)\n\nAhora: 200-400 (+35% de ataque físico)\n\nDaño de ataque básico adicional:\n\nAntes: 30% de ataque físico\n\nAhora: 20-40 (+35% de ataque físico)\n\nAumento de velocidad de movimiento sin el parasol:\n\nAntes: 50\n\nAhora: 30-60\n\nHabilidad 1: Paso Ágil\n\nEnfriamiento:\n\nAntes: 7.5s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nGaro\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nHabilidad 1: Flechas Encantadas\n\nAumento de alcance tras usarse:\n\nAntes: 150\n\nAhora: 125\n\nLoong\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 750\n\nAhora: 775\n\nHabilidad 2: Aguacero\n\nRecuperación de salud:\n\nAntes: 90 (+30 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 150 (+50 por nivel de habilidad) (+2.5% de salud adicional)\n\nDefinitiva: Amplitud Infinita\n\nMecánica agregada:\n\nAgregado: la verdadera forma de dragón blanco de Loong ya no anula la definitiva de Yaria. Yaria puede subirse sobre Loong, pero no puede usar habilidades mientras lo hace.\n\nVelocidad de movimiento del dragón blanco:\n\nAntes: velocidad de movimiento fija\n\nAhora: aumenta con el nivel de habilidad\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nMeng Ya\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nAlessio\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 825\n\nAhora: 850\n\nHabilidad 1: Proyectil Mejorado\n\nDaño adicional del ataque básico mejorado:\n\nAntes: 200 (+16 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 150 (+30 por nivel de habilidad) (+23% de ataque físico)\n\nDefinitiva: Pirotecnia del Atardecer\n\nDaño de proyectil:\n\nAntes: 400 (+100 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 300 (+150 por nivel de habilidad) (+50% de ataque físico)\n\nDaño de proyectil adicional:\n\nAntes: 8 (+2% por nivel de habilidad) de la salud perdida del objetivo\n\nAhora: 6 (+3% por nivel de habilidad) de la salud perdida del objetivo\n\nLuara\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nAjustes de alcance de héroe en línea central:\n\nAl igual que los héroes de la línea de farmeo, la mayoría de los héroes de la línea central se especializan en el combate de medio a largo alcance, por lo que estandarizamos el alcance de ataque de algunos héroes y realizamos ajustes adicionales en función de su alcance de ataque y sus atributos base.\n\nXiao Qiao\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDefinitiva: Tormenta de Meteoritos\n\nEnfriamiento:\n\nAntes: 42s (- 7s por nivel de habilidad)\n\nAhora 35s (- 3.5s por nivel de habilidad)\n\nMozi\n\nAjustes de atributos\n\nAtaque básico\n\nAjuste de rendimiento:\n\nAntes: realiza un corte desde cerca.\n\nAhora: realiza un corte y lanza una onda de cuchilla hacia delante.\n\nAlcance de ataque:\n\nAntes: 280\n\nAhora: 500\n\nIntervalo de ataque:\n\nAntes: 0.8s\n\nAhora: 1s\n\nAlcance de ataque básico mejorado:\n\nAntes: 450\n\nAhora: 500\n\nLady Zhen\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDiaochan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Explosión de Fragancia\n\nDaño verdadero al activar marca:\n\nAntes: 180-264 (+43% de ataque mágico)\n\nAhora: 130-260 (+40% de ataque mágico)\n\nHabilidad 1: Lluvia de Lotos\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 180 (+40 por nivel de habilidad) (+57% de ataque mágico)\n\nAhora: 280 (+56 por nivel de habilidad) (+56% de ataque mágico)\n\nAngela\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Conjuro de Llama\n\nDaño adicional por acumulación de quemadura:\n\nAntes: 8-22 (+2% de ataque mágico)\n\nAhora: 10-20 (+2% de ataque mágico)\n\nHabilidad 2: Cenizas del Caos\n\nDaño base:\n\nAntes: 130 (+15 por nivel de habilidad) (+17% de ataque mágico)\n\nAhora: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nPrincesa Frost\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Corazón Congelado\n\nEscudo:\n\nAntes: 480-900 (+58% de ataque mágico)\n\nAhora: 450-900 (+58% de ataque mágico)\n\nDaño al romperse el escudo:\n\nAntes: 420-840 (+65% de ataque mágico)\n\nAhora: 400-800 (+75% de ataque mágico)\n\nRalentización por congelación:\n\nAntes: 50%\n\nAhora: 25-50%\n\nReducción de velocidad de ataque por congelación:\n\nAntes: 35-63%\n\nAhora: 25-50%\n\nHabilidad 2: Prisión Helada\n\nDaño base:\n\nAntes: 250 (+30 por nivel de habilidad) (+47% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño adicional a objetivos congelados:\n\nAntes: 150 (+25 por nivel de habilidad) (+22% de ataque mágico)\n\nAhora: 150 (+30 por nivel de habilidad) (+20% de ataque mágico)\n\nLiang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Palabra de Poder - Barrera\n\nDaño base:\n\nAntes: 400 (+50 por nivel de habilidad) (+75% de ataque mágico)\n\nAhora: 360 (+72 por nivel de habilidad) (+75% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Palabra de Poder - Destino\n\nDaño base:\n\nAntes: 120 (+24 por nivel de habilidad) (+17% de ataque mágico)\n\nAhora: 110 (+22 por nivel de habilidad) (+24% de ataque mágico)\n\nDefinitiva: Palabra de Poder - Control\n\nDaño base:\n\nAntes: 120 (+30 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 100 (+50 por nivel de habilidad) (+18% de ataque mágico)\n\nYuhuan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Melodías Conmovedoras\n\nDaño al usar habilidades durante Guerra:\n\nAntes: 100-212 (+20% de ataque mágico)\n\nAhora: 90-180 (+15% de ataque mágico)\n\nRecuperación al usar habilidades durante Paz:\n\nAntes: recupera 52-164 (+11% de ataque mágico) (+0.8% de salud adicional) de salud; restaura un 50% menos a los compañeros de equipo al alcance\n\nAhora: restaura 35-70 (+6% de ataque mágico) de salud a los compañeros de equipo; recupera (5% de salud adicional) de salud adicional\n\nHabilidad 1: Belleza Trágica\n\nDaño base:\n\nAntes: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+42% de ataque mágico)\n\nDaño base a súbditos y monstruos:\n\nAntes: 320 (+64 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 300 (+60 por nivel de habilidad) (+30% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nHabilidad 2: Tempo Lúgubre\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 225 (+45 por nivel de habilidad) (+45% de ataque mágico)\n\nKongming\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nYixing\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Piedras Deslizantes\n\nDaño de camino cuando la formación de weiqi arrastra piedras de weiqi:\n\nAntes: 180 (+38 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 180 (+36 por nivel de habilidad) (+36% de ataque mágico)\n\nRalentización de camino:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nMilady\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Superioridad Aérea\n\nDaño base:\n\nAntes: 70 (+10 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+10% de ataque mágico)\n\nDaño adicional tras 2 ataques de aeronave:\n\nAntes: 140 (+20 por nivel de habilidad) (+14% de ataque mágico)\n\nAhora: 140 (+28 por nivel de habilidad) (+20% de ataque mágico)\n\nDaño de 2 aeronaves pequeñas:\n\nAntes: 80 (+12 por nivel de habilidad) (+6% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+10% de ataque mágico)\n\nRalentización tras impacto simultáneo de 2 aeronaves:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Invasión Forzada\n\nIntervalo de acumulación:\n\nAntes: 16s (-0.8s por nivel de habilidad)\n\nAhora: 15s (-0.6s por nivel de habilidad)\n\nDefinitiva: Campo del Caos\n\nEnfriamiento:\n\nAntes: 35s (-5s por nivel de habilidad)\n\nAhora: 30s (-3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nShangguan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 2: Manuscrito Inquieto\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Pincelada Letal\n\nDaño de impulso:\n\nAntes: 300 (+85 por nivel de habilidad) (+24% de ataque mágico)\n\nAhora: 250 (+125 por nivel de habilidad) (+32% de ataque mágico)\n\nDaño infligido en el aire:\n\nAntes: 600 (+200 por nivel de habilidad) (+45% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+50% de ataque mágico)\n\nHeino\n\nAjustes de atributos\n\nForma a distancia: ataque básico\n\nAlcance de ataque:\n\nAntes: 650\n\nAhora: 600\n\nHabilidad 1 de la forma a distancia: Cetro del Destino\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+55% de ataque mágico)\n\nAhora: 400 (+80 por nivel de habilidad) (+70% de ataque mágico)\n\nHabilidad 1 de la forma cuerpo a cuerpo: Cetro del Destino: golpe giratorio\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+45% de ataque mágico)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Regreso del Destino\n\nRecuperación de salud:\n\nAntes: 300 (+150 por nivel de habilidad) (+6% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+6% de salud adicional)\n\nReducción de daño:\n\nAntes: 10% (+5% por nivel de habilidad)\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nAjustes de alcance de héroe merodeador:\n\nTambién estandarizamos el alcance de los merodeadores de medio y largo alcance, e hicimos ajustes adicionales en función de su alcance de ataque y sus atributos base.\n\nSun Bin\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Bomba de Tiempo\n\nEnfriamiento:\n\nAntes: 8s (-0.3s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 40%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDolia\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Oda\n\nRalentización de 3 primeras ondas de sonido:\n\nAntes: 10%\n\nAhora: 7.5% (+1.5% por nivel de habilidad)\n\nRalentización de cuarta onda de sonido:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nCai Yan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: No Puedes Tocar Esto\n\nPotenciación de velocidad de movimiento:\n\nAntes: 70%\n\nAhora 35-70%\n\nHabilidad 2: Melodía Pegadiza\n\nEnfriamiento:\n\nAntes: 9s\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+48 por nivel de habilidad) (+48% de ataque mágico)\n\nAhora: 270 (+54 por nivel de habilidad) (+48% de ataque mágico)\n\nDefinitiva: Melodía de la Tranquilidad\n\nRecuperación:\n\nAntes: 90 (+45 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 90 (+45 por nivel de habilidad) (+45% de ataque mágico)\n\nAumento de defensa física y mágica:\n\nAntes: 250 (+125 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 200 (+100 por nivel de habilidad) (+30% de ataque mágico)\n\nDonghuang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Eclipse\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.1s por nivel de habilidad)\n\nHabilidad 2: Impacto Oscuro\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nGuiguzi\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDa Qiao\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Ley del Infinito\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25-50%\n\nDefinitiva: Ojo del Remolino\n\nNuevo efecto:\n\nAgregado: otorga un escudo adicional que anula daño equivalente a (+7% de la salud adicional).\n\nDaño base:\n\nAntes: 600 (+170 por nivel de habilidad) (+72% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+90% de ataque mágico)\n\nYaria\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Ciervo Espiritual\n\nEfecto de ralentización en Forma de Ciervo:\n\nAntes: 30%\n\nAhora: 15-30%\n\nAjustes del aumento de velocidad de movimiento y ralentización de los héroes:\n\nLos efectos de control de masas son una parte muy importante de la experiencia de combate en el Valle de los Héroes. Tomamos en cuenta sus comentarios sobre los efectos de control de masas y unificamos y estandarizamos tanto estos efectos como la progresión de nivel para los héroes de todas las líneas. Además, realizamos otros ajustes a partir de lo que describimos anteriormente.\n\nLínea de choque:\n\nLian Po\n\nAjustes de atributos\n\nHabilidad 2: Impacto Magmático\n\nDaño base:\n\nAntes: 300 (+60 por nivel de habilidad) (+120% de ataque físico adicional)\n\nAhora: 330 (+66 por nivel de habilidad) (+110% de ataque físico adicional)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Golpe Sísmico\n\nRalentización de primer golpe:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nRalentización de segundo golpe:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nWuyan\n\nAjustes de atributos\n\nHabilidad 1: Tormenta y Estrés\n\nRalentización de ataque básico mejorado:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Martillo de Huracán\n\nDaño base:\n\nAntes: 150 (+75 por nivel de habilidad) (+80% de ataque físico), 40% de daño en el borde\n\nAhora 300 (+150 por nivel de habilidad) (+100% de ataque físico adicional), 50% de daño en el borde\n\nAjustes a mecánica de efecto pasivo:\n\nAntes: el efecto pasivo se activa tras desbloquearse la definitiva\n\nAhora: el efecto pasivo siempre está activo\n\nMi Yue\n\nAjustes de atributos\n\nHabilidad 2: Cadenas Hambrientas\n\nRalentización durante enlace con objetivo:\n\nAntes: 2.5%\n\nAhora: 1.25% (+0.25% por nivel de habilidad)\n\nDefinitiva: Luna Umbría\n\nDaño base:\n\nAntes: 400 (+160 por nivel de habilidad) (+53% de ataque mágico)\n\nAhora: 380 (+190 por nivel de habilidad) (+70% de ataque mágico)\n\nLu Bu\n\nAjustes de atributos\n\nHabilidad 2: Comealmas\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDun\n\nAjustes de atributos\n\nPasiva: Poder Inquebrantable\n\nMecánica de enfriamiento:\n\nAntes: entra en enfriamiento tras activarse\n\nAhora: entra en enfriamiento después de que termina el efecto\n\nEnfriamiento:\n\nAntes: 30s\n\nAhora: 20-25s\n\nHabilidad 1: Corte de Viento\n\nEnfriamiento:\n\nAntes: 7s\n\nAhora: 8s (-0.3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Bendición del Vendaval\n\nEscudo:\n\nAntes: 12% de salud máx.\n\nAhora: 500 (+100 por nivel de habilidad) (+12% de salud adicional)\n\nDharma\n\nAjustes de atributos\n\nPasiva: Mantra del Meridiano del Corazón\n\nAumento de defensa física y mágica al usarse habilidades:\n\nAntes: 30-58\n\nAhora: 32-64\n\nRalentización de ataque básico mejorado:\n\nAntes: 30%\n\nAhora: 15-30%\n\nHabilidad 1: Mantra Amorfo\n\nEnfriamiento por uso repetido:\n\nAntes: 1.5s\n\nAhora: 2s (-0.1s por nivel de habilidad)\n\nDaño adicional de patada voladora:\n\nAntes: 20% de salud perdida\n\nAhora: 15% de salud perdida\n\nHabilidad 2: Mantra de Iluminación\n\nRecuperación:\n\nAntes: 50 (+10 por nivel de habilidad) (+3% de salud adicional)\n\nAhora: 70 (+14 por nivel de habilidad) (+3% de salud adicional)\n\nFuzi\n\nAjustes de atributos\n\nPasiva: Sabiduría Antigua\n\nDaño verdadero adicional de ataque básico con 5 acumulaciones de Admonición:\n\nAntes: 75-285\n\nAhora: 100-200 (+30% de ataque físico adicional)\n\nHabilidad 1: Castigo Corporal\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 320 (+64 por nivel de habilidad) (+100% de ataque físico adicional)\n\nHabilidad 2: Intuición\n\nRalentización al recibir daño:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Castigo Corporal\n\nAntes: 400 (+200 por nivel de habilidad) (+120% de ataque físico)\n\nAhora: 600 (+300 por nivel de habilidad) (+200% de ataque físico adicional)\n\nMulan\n\nAjustes de atributos\n\nHabilidad 2 de las espadas gemelas: Vals de la Daga\n\nDaño de camino:\n\nAntes: 200 (+25 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 360 (+72 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 110 (+12 por nivel de habilidad) (+40% de ataque físico)\n\nAhora: 160 (+32 por nivel de habilidad) (+50% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2 de la espada pesada: Ráfaga de Cuchillas\n\nDaño base:\n\nAntes: 130 (+20 por nivel de habilidad) (+68% de ataque físico)\n\nAhora: 280 (+56 por nivel de habilidad) (+75% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nYang Jian\n\nAjustes de atributos\n\nHabilidad 2: Desilusión Vana\n\nDaño verdadero adicional de ataque básico tras impacto:\n\nAntes: 80 (+40 por nivel de habilidad) (+35% de ataque físico)\n\nAhora: 185 (+37 por nivel de habilidad) (+60% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Vista de Origen\n\nEnfriamiento:\n\nAntes: 22s (-3s por nivel de habilidad)\n\nAhora: 20s (-2s por nivel de habilidad)\n\nKaizer\n\nAjustes de atributos\n\nHabilidad 1: Marca del Vórtice\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nRalentización de primer objetivo:\n\nAntes: 80%\n\nAhora: ralentización extrema\n\nHabilidad 2: Tempestad de Espadas\n\nDaño de impulso adicional:\n\nAntes: 125 (+25 por nivel de habilidad) (+25% de ataque físico adicional)\n\nAhora: 125 (+25 por nivel de habilidad) (+32% de ataque físico adicional)\n\nDefinitiva: Guerrero Invencible\n\nDaño prolongado:\n\nAntes: 50 (+25 por nivel de habilidad) (+13% de ataque físico adicional)\n\nAhora: 50 (+25 por nivel de habilidad) (+16% de ataque físico adicional)\n\nBiron\n\nAjustes de atributos\n\nPasiva: Carroza Intrépida\n\nDaño de ataque básico adicional con 30 o más de energía:\n\nAntes: 50-106\n\nAhora: 40-80 (+12% de ataque físico adicional)\n\nRecuperación de energía de ataque básico:\n\nAntes: 7\n\nAhora: 5-10\n\nRecuperación de energía de habilidad:\n\nAntes: 10\n\nAhora: 8-16\n\nHabilidad 1: Carga Electrizante\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 80 (+30 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 260 (+52 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño mejorado:\n\nAntes: 120 (+45 por nivel de habilidad) (+150% de ataque físico)\n\nAhora: 290 (+78 por nivel de habilidad) (+150% de ataque físico adicional)\n\nRecuperación:\n\nAntes: 30 (+6 por nivel de habilidad) (+16% de ataque físico)\n\nAhora: 80 (+16 por nivel de habilidad) (+1% de salud adicional)\n\nRecuperación mejorada:\n\nAntes: 60 (+12 por nivel de habilidad) (+32% de ataque físico)\n\nAhora: 160 (+32 por nivel de habilidad) (+2% de salud adicional)\n\nHabilidad 2: Golpe de Tormenta\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Supresión de Campos de Fuerza\n\nDaño base:\n\nAntes: 250 (+125 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 450 (+210 por nivel de habilidad) (+110% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nDaño mejorado:\n\nAntes: 325 (+160 por nivel de habilidad) (+140% de ataque físico)\n\nAhora: 600 (+300 por nivel de habilidad) (+150% de ataque físico adicional)\n\nDaño de ondas eléctricas:\n\nAntes: 70 (+35 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 200 (+100 por nivel de habilidad) (+70% de ataque físico adicional)\n\nRobo de velocidad de movimiento:\n\nAntes: 20 (+15 por nivel de habilidad)\n\nAhora: 25 (+12.5 por nivel de habilidad)\n\nLi Xin\n\nAjustes de atributos\n\nHabilidad 1 de la forma normal: Impulso Relámpago\n\nEnfriamiento:\n\nAntes: 8s (-1s por nivel de habilidad)\n\nAhora: 7s (-0.8s por nivel de habilidad)\n\nHabilidad 2 de la forma normal: Ola del Caos\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 1 de la forma vengativa: Fervor Justo\n\nRecuperación de salud durante carga:\n\nAntes: 50 (+20 por nivel de habilidad)\n\nAhora: 65 (+13 por nivel de habilidad) (+1% de salud adicional)\n\nHabilidad 2 de la forma vengativa: Grieta Abismal\n\nEnfriamiento:\n\nAntes: 8s (-0.6s por nivel de habilidad)\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nSalud recuperada con ataques básicos a héroes con corte:\n\nAntes: 55 (+10 por nivel de habilidad)\n\nAhora: 55 (+10 por nivel de habilidad) (+0.75% de salud adicional)\n\nHabilidad 2 de la forma dominante: Ráfaga de Cuchillas\n\nRecuperación:\n\nAntes: 30 (+5 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 120 (+24 por nivel de habilidad) (+1.5% de salud adicional)\n\nSun Ce\n\nAjustes de atributos\n\nPasiva: Marea Embravecida\n\nAumento de defensa física por acumulación de impasible:\n\nAntes: 20-48\n\nAhora: 16-32\n\nHabilidad 2: Tifón\n\nMecánica eliminada:\n\nEliminado: daño adicional a monstruos.\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nAllain\n\nAjustes de atributos\n\nHabilidad 2: Destello Lunar\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nCharlotte\n\nAjustes de atributos\n\nPasiva: SPLASH GRADATION\n\nReducción de daño:\n\nAntes: 35%\n\nAhora: 21-35%\n\nRalentización:\n\nAntes: 20%\n\nAhora: 10-20%\n\nHabilidad 2: SPLASH FOUNT\n\nRecuperación de salud:\n\nAntes: 27 (+5 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 27 (+5 por nivel de habilidad) (+1% de salud adicional)\n\nDefinitiva: POWER GRADATION\n\nDaño base:\n\nAntes: 150 (+100 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 320 (+160 por nivel de habilidad) (+75% de ataque físico adicional)\n\nReducción de daño durante el uso:\n\nAntes: 35%\n\nAhora: 21-35% (aumenta con el nivel de héroe)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nAta\n\nAjustes de atributos\n\nHabilidad 2: Ancla Marina\n\nRalentización:\n\nAntes: 60%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nLínea central:\n\nZhou Yu\n\nAjustes de atributos\n\nPasiva: Resplandor\n\nRalentización de objetivo de Resplandor:\n\nAntes: 30%\n\nAhora: 15-30%\n\nHabilidad 1: Fuego Imparable\n\nAumento de velocidad de movimiento para compañeros de equipo enárea de viento:\n\nAntes: 10%\n\nAhora: 5% (+1% por nivel de habilidad), el doble para Zhou Yu\n\nRalentización de enemigos en el área de viento:\n\nAntes: 20%\n\nAhora: 10% (+2% por nivel de habilidad)\n\nHabilidad 2: Rayo Abrasador\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+34% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nShi\n\nAjustes de atributos\n\nHabilidad 1: Huella de Seda\n\nDaño base:\n\nAntes: 120 (+24 por nivel de habilidad) (+18% de ataque mágico)\n\nAhora: 120 (+24 por nivel de habilidad) (+24% de ataque mágico)\n\nHabilidad 2: Belleza de Seda\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nCazadores:\n\nArke\n\nAjustes de atributos\n\nHabilidad 2: Intocable\n\nDaño base:\n\nAntes: 270 (+36 por nivel de habilidad) (+90% de ataque físico adicional)\n\nAhora: 270 (+54 por nivel de habilidad) (+85% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDian Wei\n\nAjustes de atributos\n\nHabilidad 2: Frenesí\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Salto de Furia\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nMusashi\n\nAjustes de atributos\n\nPasiva: Niten Ichiryuu\n\nDaño adicional con 1 de vigor a objetivos con más del 50% de salud:\n\nAntes: 50-134 (+35% de ataque físico)\n\nAhora: 120-240 (+35% de ataque físico adicional)\n\nDaño adicional con 1 de vigor a objetivos con menos del 50% de salud:\n\nAntes: 40-80 (+12% de ataque físico adicional) (+6% de salud perdida)\n\nAhora: 45-90 (+15% de ataque físico adicional) (+6% de la salud perdida)\n\nHabilidad 1: Corte Iluminador\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Velocidad Extrema\n\nEnfriamiento:\n\nAntes: 9s (-0.4s por nivel de habilidad)\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nSima Yi\n\nAjustes de atributos\n\nHabilidad 1: Punzada Sombría\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Tierras Baldías\n\nEnfriamiento\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nDuración del efecto de silencio\n\nAntes: 1s\n\nAhora: 0.75s\n\nDaño base\n\nAntes: 300 (+40 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+35% de ataque mágico)\n\nTasa de conversión de daño del efecto pasivo\n\nAntes: 50%\n\nAhora: 60%\n\nDefinitiva: La Muerte Desciende\n\nDaño base\n\nAntes: 700 (+175 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 600 (+300 por nivel de habilidad) (+120% de ataque mágico)\n\nLuna\n\nAjustes de atributos\n\nHabilidad 1: Tajo de Media Luna\n\nDaño base:\n\nAntes: 400 (+90 por nivel de habilidad) (+60% de ataque mágico)\n\nAhora: 450 (+90 por nivel de habilidad) (+70% de ataque mágico)\n\nHabilidad 2: Puñalada Abrasadora\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nNakoruru\n\nAjustes de atributos\n\nHabilidad 1: AMUBE YATORO\n\nDaño base:\n\nAntes: 350 (+50 por nivel de habilidad) (+155% de ataque físico adicional)\n\nAhora: 360 (+72 por nivel de habilidad) (+140% de ataque físico adicional)\n\nHabilidad 2: RERA MUTSUBE\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDefinitiva: KAMUI MUTSUBE\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nUkyo Tachibana\n\nAjustes de atributos\n\nHabilidad 1: CONCEALED SABRE SWALLOW SWIPE\n\nEnfriamiento:\n\nAntes: 7s (-0.2s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nHabilidad 2: CONCEALED SABRE HEAVENLY HACK\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+180% de ataque físico)\n\nAhora: 580 (+116 por nivel de habilidad) (+190% de ataque físico adicional)\n\nDefinitiva: CONCEALED SABRE SNOWFALL SLASH\n\nEnfriamiento:\n\nAntes: 12s (-0.5s por nivel de habilidad)\n\nAhora: 12.5s (-1.25s por nivel de habilidad)\n\nDaño base:\n\nAntes: 150 (+60 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 210 (+105 por nivel de habilidad) (+65% de ataque físico adicional)\n\nRecuperación de salud:\n\nAntes: 120 (+80 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 300 (+150 por nivel de habilidad) (+4.5% de salud adicional)\n\nPei\n\nAjustes de atributos\n\nHabilidad 1 de la forma humana: Postura de Golpeo\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva de Forma Humana: Forma de Tigre\n\nAumento de velocidad de movimiento al adoptar forma de tigre:\n\nAntes: 30%\n\nAhora: 15% (+5% por nivel de habilidad)\n\nDefinitiva de Forma de Tigre: Forma Humana\n\nAumento de velocidad de movimiento al cambiar a la forma humana.\n\nAntes: 30%\n\nAhora: 15% (+5% por nivel de habilidad)\n\nCirrus\n\nAjustes de atributos\n\nHabilidad 2: Viento Cortante\n\nRalentización:\n\nAntes: 20% (+4% por nivel de habilidad)\n\nAhora: 12.5% (+2.5% por nivel de habilidad)\n\nAugran\n\nPasiva: Resonancia de Almas\n\nDaño físico de Resonancia de Almas:\n\nAntes: 45%\n\nAhora: 50%\n\nHabilidad 1: Vía de Paso\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+100% de ataque físico adicional)\n\nAhora: 280 (+56 por nivel de habilidad) (+95% de ataque físico adicional)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Precipicio de la Muerte\n\nDaño base:\n\nAntes: 225 (+45 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAhora: 200 (+40 por nivel de habilidad) (+60% de ataque físico adicional)\n\nDaño al tocar la Barrera de Vida y Muerte:\n\nAntes: 160 (+32 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 140 (+28 por nivel de habilidad) (+45% de ataque físico adicional)\n\nYao\n\nAjustes de atributos\n\nHabilidad 2: Ráfaga Estelar\n\nEnfriamiento:\n\nAntes: 7s (-0.2s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 180 (+36 por nivel de habilidad) (+70% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 1 mejorada: Brillo: Corte de Luz Estelar\n\nAumento de velocidad de ataque:\n\nAntes: 30% (+10% por nivel de habilidad)\n\nAhora: 40% (+8% por nivel de habilidad)\n\nHabilidad 2 mejorada: Brillo: Ráfaga Estelar\n\nAjuste: igual que Ráfaga Estelar\n\nDefinitiva mejorada: Brillo: Regresa al Polvo\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nLam\n\nAjustes de atributos\n\nPasiva: Cazador\n\nTasa de daño verdadero adicional:\n\nAntes: 15%\n\nAhora: 7.5-15%\n\nHabilidad 1: Rompeolas\n\nAumento de velocidad de movimiento durante sumersión:\n\nAntes: 60\n\nAhora: 40 (+8 por nivel de habilidad)\n\nRalentización de objetivo al usarse sumersión por segunda vez:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: División Espacial\n\nEnfriamiento:\n\nAntes: 6.5s (-0.3s por nivel de habilidad)\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nReducción de enfriamiento de habilidad 2 de ataque básico mejorado:\n\nAntes: 20%\n\nAhora: 10% (+2% por nivel de habilidad)\n\nReducción de enfriamiento de habilidad 1 al usarla durante sumersión:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Muerte Desde lo Profundo\n\nDaño base:\n\nAntes: 550 (+275 por nivel de habilidad) (+170% de ataque físico adicional)\n\nAhora: 520 (+260 por nivel de habilidad) (+180% de ataque físico adicional)\n\nMerodeadores:\n\nZhuangzi\n\nAjustes de atributos\n\nAtributos base\n\nRecuperación/5s:\n\nAntes: 52 (+3.94 por nivel de héroe)\n\nAhora: 78 (+4.51 por nivel de héroe)\n\nHabilidad 1: Caleidoscopio\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nZhang Fei\n\nAjustes de atributos\n\nPasiva: Potencial Oscuro\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25-50%\n\nHabilidad 1: Dominio Prohibido\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nHabilidad 1 tras la transformación: Masacre Frenética\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nKui\n\nAjustes de atributos\n\nAtributos base\n\nRecuperación/5s:\n\nAntes: 53 (+3.14 por nivel de héroe)\n\nAhora: 79 (+4.59 por nivel de héroe)\n\nHabilidad 1: ¡Mortales!\n\nRalentización:\n\nAntes: 30% durante 2s\n\nAhora: 15% (+3% por nivel de habilidad) durante 1.5s\n\nRalentización adicional de círculo interno:\n\nAntes: 30% durante 1s\n\nAhora: 15% (+3% por nivel de habilidad) durante 1.5s\n\nDefinitiva: Al Vacío\n\nEscudo:\n\nAntes: 60 (+11 por nivel de habilidad) (+6.75% de ataque mágico)\n\nAhora: 450 (+90 por nivel de habilidad) (+1% de salud adicional)\n\nDyadia\n\nAjustes de atributos\n\nPasiva: Ataque Melódico\n\nCambios de calidad de vida:\n\nOptimizado: el efecto especial ahora muestra el golpe del enemigo. Si el objetivo estáfuera del alcance de ataque, Dyadia deja de moverse de inmediato.\n\nHabilidad 2: Adiós Amargo\n\nRalentización cuando los objetivos se acercan entre ellos:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDuración de la inmovilización:\n\nAntes: 1s\n\nAhora: 0.75s\n\nOptimización de descripción de habilidad de héroe:\n\n\"90% de ralentización\" se actualizó a \"ralentización extrema\".\n\nLam: definitiva\n\nLady Sun: habilidad 2\n\nConsorte Yu: definitiva\n\nShouyue: habilidad 2\n\nKongming: habilidad 2\n\nPríncipe de Lanling: habilidad 2\n\nLi Bai: habilidad 2\n\nKaizer: habilidad 1\n\nSun Bin: definitiva\n\nDonghuang: habilidad 2\n\nMai Shiranui: habilidad 2\n\nMulan: Pasiva\n\nPei: ataque básico mejorado de forma de tigre\n\nAjustes de ralentización de equipamiento:\n\nGolpeador del Sol\n\nEliminado: pasiva - Despedazar\n\nAtaque físico:\n\nAntes: 20\n\nAhora: 25\n\nHacha del Tormento\n\nEliminado: pasiva - Despedazar\n\nPerforación física de pasiva - Cercenar:\n\nAntes: 68-180\n\nAhora: 90-180\n\nCielo Puro\n\nRalentización de pasiva - Despedazar:\n\nAntes: 30%\n\nAhora: 15-30%\n\nDomo Celestial\n\nRalentización de pasiva - Despedazar:\n\nAntes: 30%\n\nAhora: 15-30%\n\nAliento Congelado\n\nRalentización de pasiva - Criogenia:\n\nAntes: 20%\n\nAhora: 15-30%\n\nDuración de la ralentización de pasiva - Criogenia:\n\nAntes: 2s\n\nAhora: 1.5s\n\nDaño mágico de pasiva - Congelación:\n\nAntes: 120-400\n\nAhora: 100–200 (+20% de ataque mágico)\n\nCarga Gélida\n\nRalentización de activa - Impacto:\n\nAntes: 50%\n\nAhora: 25-50%\n\nDaño de área de activa - Impacto:\n\nAntes: 60-200\n\nAhora: 100-200\n\nInvierno\n\nOptimización de descripción de efecto de ralentización de activa - Impacto:\n\nAntes: 90%\n\nAhora: ralentización extrema\n\nDaño de área de activa - Impacto:\n\nAntes: 60-200\n\nAhora: 100-200\n\nPremonición Siniestra\n\nPrecio:\n\nAntes: 2180\n\nAhora: 2150\n\nRalentización de pasiva de pasiva- Acero Frío:\n\nAntes: 10%\n\nAhora: 7.5-15%\n\nEscudo Glacial\n\nRalentización de pasiva - Impacto de Escarcha:\n\nAntes: 30%\n\nAhora: 15-30%\n\nDaño de área de pasiva - Impacto de Escarcha:\n\nAntes: 100-240\n\nAhora: 130-260\n\nAbrazo Escarchado\n\nRalentización de pasiva - Salvajismo:\n\nAntes: 30%, 20% en forma a distancia\n\nAhora: 15-30%, 50% menos en forma a distancia\n\nDaño adicional de pasiva - Salvajismo:\n\nAntes: 140-420\n\nAhora: 210-420\n\nSombra Carmesí: Resplandor\n\nSalud máxima:\n\nAntes: 1200\n\nAhora: 1000\n\nAumento de salud máx. de pasiva - Recompensa:\n\nAntes: 300-600\n\nAhora: 400-800\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 32-60\n\nAhora: 25-50\n\nEnfriamiento de activa - Dimensión de Espejos:\n\nAntes: 60s\n\nAhora: 75s\n\nGuardián: Resplandor\n\nMismos ajustes que a Sombra Carmesí: Resplandor\n\nOtros ajustes de equipamiento:\n\nRompedías\n\nVelocidad de ataque:\n\nAntes: 35%\n\nAhora: 30%\n\nSombra Carmesí\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 20-40\n\nAhora: 15-30\n\nGuardián\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 20-40\n\nAhora: 15-30\n\nSombra Carmesí: Redención\n\nSalud máxima:\n\nAntes: 1200\n\nAhora: 1000\n\nAumento de salud máx. de pasiva - Recompensa:\n\nAntes: 300-600\n\nAhora: 400-800\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 32-60\n\nAhora: 25-50\n\nSombra Carmesí: Manantial Estelar\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nSombra Carmesí: Aullido\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Redención\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Manantial Estelar\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Aullido\n\nMismos ajustes que a Sombra Carmesí: Redención"
+      }
+    }
+  ],
+  "Zhuangzi": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Zhuangzi",
+        "name": "Zhuangzi",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Caleidoscopio\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+72% de ataque mágico)\n\nAhora: 415 (+83 por nivel de habilidad) (+73% de ataque mágico)\n\nHabilidad 2: A Dormir\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño de acumulación:\n\nAntes: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)\n\nAhora: 130 (+26 por nivel de habilidad) (+25% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
+        "title": "30/07: notas del parche de la temporada 15.a",
+        "title_es": "30/07: notas del parche de la temporada 15.a",
+        "pub_timestamp": "1785319200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Zhuangzi",
+        "name": "Zhuangzi",
+        "changesText": "Atributos ajustados\n\nSe ajustó el efecto de habilidad\n\nDefinitiva: Efecto Mariposa\n\nDuración de la inmunidad al control de masas y del escudo:\n\nAntes: 2s\n\nAhora: 1.5s\n\nEscudo:\n\nAntes: 700 (+350 por nivel de habilidad) (+13% de salud adicional)\n\nAhora: 600 (+300 por nivel de habilidad) (+12% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "13cd3064a8b22a4007a8eb8aec9171473035",
+        "title": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
+        "title_es": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
+        "pub_timestamp": "1781604000"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Zhuangzi",
+        "name": "Zhuangzi",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nPasiva: Voluntad de la Naturaleza\n\nNuevo efecto:\n\nCada 6 segundos, entra automáticamente a un Mundo Onírico y obtiene una recuperación de salud adicional de 40-80 (+0.6% de salud adicional).\n\nHabilidad 2: A Dormir\n\nEnfriamiento\n\nAntes: 5s (-0.4s por nivel de habilidad)\n\nAhora: 4.5s (-0.18s por nivel de habilidad)\n\nDaño base\n\nAntes: 250 (+70 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nDaño de acumulación:\n\nAntes: 125 (+35 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "3ff56618a3579a4518aa57fa3fce28cae6cb",
+        "title": "Anuncio de actualización del servidor-15/05",
+        "title_es": "Anuncio de actualización del servidor-15/05",
+        "pub_timestamp": "1747216800"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Zhuangzi",
+        "name": "Zhuangzi",
+        "changesText": "Mejoras en los atributos\n\nMejoramos el escudo de la definitiva\n\nDefinitiva: Efecto Mariposa\n\nEscudo:\n\nAntes: 500 (+250 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 700 (+350 por nivel de habilidad) (+13% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "3bc85e39aa49aa4821a9a0eac925eb154b61",
+        "title": "Anuncio de actualización del servidor-25 de julio",
+        "title_es": "Anuncio de actualización del servidor-25 de julio",
+        "pub_timestamp": "1721836800"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Zhuangzi",
+        "name": "Zhuangzi",
+        "changesText": "Se redujo el enfriamiento de su definitiva y se potenció su escudo.\n\nEl intervalo entre cada uso de la definitiva de Zhuangzi era demasiado largo. Sin mencionar que, a menudo, sus compañeros de equipo pasaban por alto su escudo. Al potenciar el escudo, buscamos que Zhuangzi fuese útil aunque no pudiese purificar los controles de masas de sus compañeros de equipo.\n\nHabilidad 2: A Dormir\n\nLa pasiva de la habilidad 2 se activa:\n\nAntes: justo después de aprender la habilidad 2.\n\nAhora: junto con su pasiva, Voluntad de la Naturaleza.\n\nEnfriamiento:\n\nAntes: 6s (-0.6s por nivel de habilidad)\n\nAhora: 5s (-0.4s por nivel de habilidad)\n\nDefinitiva: Efecto Mariposa\n\nEnfriamiento:\n\nAntes: 70s (-5s por nivel de habilidad)\n\nAhora: 60s (-5s por nivel de habilidad)\n\nEscudos otorgados a los compañeros de equipo:\n\nAntes: 450 (+350 por nivel de habilidad)\n\nAhora: 500 (+250 por nivel de habilidad) (+12% de la salud adicional de Zhuangzi)\n\nAtributos potenciados"
+      }
+    }
+  ],
+  "Liu Bei": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Liu Bei",
+        "name": "Liu Bei",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nAntes: 110 (+22 por nivel de habilidad) (+22% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+30% de ataque físico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "4f810c6fabb8ba4b52aa579ad633f8996b0d",
+        "title": "Anuncio de actualización del servidor-02/07",
+        "title_es": "Anuncio de actualización del servidor-02/07",
+        "pub_timestamp": "1782900000"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Liu Bei",
+        "name": "Liu Bei",
+        "changesText": "Atributos ajustados\n\nSe ajustó el efecto de habilidad\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nAntes: 130 (+26 por nivel de habilidad) (+25% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+22% de ataque físico)\n\nDefinitiva: Corazones y Mentes\n\nEscudo\n\nAntes: 1000 (+500 por nivel de habilidad) (+18% de salud adicional)\n\nAhora: 1000 (+500 por nivel de habilidad) (+15% de salud adicional)"
+      }
+    },
+    {
+      "patch": {
+        "id": "8d0c7695abe57a4eb0aa4a5aa9b014c48f93",
+        "title": "Anuncio de actualización del servidor-30/10",
+        "title_es": "Anuncio de actualización del servidor-30/10",
+        "pub_timestamp": "1761732000"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Liu Bei",
+        "name": "Liu Bei",
+        "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nPasiva: Proyectiles Reforzados\n\nPerforación física:\n\nAntes: 3-11\n\nAhora: 5-10\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nSebelum: 120 (+24 setiap level skill) (+25% Serangan Fizikal)\n\nAhora: 130 (+26 por nivel de habilidad) (+25% de ataque físico)\n\nHabilidad 2: Líder de la Carga\n\nEnfriamiento:\n\nAntes: 9s (-0.4s por nivel de habilidad)\n\nAhora: 8s (-0.3s por nivel de habilidad)"
+      }
+    },
+    {
+      "patch": {
+        "id": "cec6be85a5c0fa46e7a9e17a400119102519",
+        "title": "Anuncio de actualización del servidor-12 de diciembre",
+        "title_es": "Anuncio de actualización del servidor-12 de diciembre",
+        "pub_timestamp": "1733846400"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Liu Bei",
+        "name": "Liu Bei",
+        "changesText": "Mejoras en los atributos\n\nSe aumentó el alcance de AB. Se redujo el ENF de la habilidad 1 en el juego temprano.\n\nLa escopeta de Liu Bei es más eficaz a corta distancia, y la habilidad 1 es su principal fuente de daño y movilidad. Por lo tanto, redujimos su enfriamiento en el juego temprano para que pueda subir de nivel con más eficacia. También aumentamos el alcance de su escopeta para que tenga mejor cobertura a media distancia.\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 570\n\nAhora: 600\n\nHabilidad 1: Disparo Doble\n\nEnfriamiento:\n\nAntes: 8s (-0.4s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nNueva mecánica de ataque básico mejorado:\n\nProtección contra interrupciones (evita perder daño a causa de efectos de control de masas breves)\n\nAlcance de ataque básico mejorado:\n\nAntes: 570\n\nAhora: 600"
+      }
+    },
+    {
+      "patch": {
+        "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
+        "title": "Anuncio de actualización del servidor-5 de septiembre",
+        "title_es": "Anuncio de actualización del servidor-5 de septiembre",
+        "pub_timestamp": "1725379200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Liu Bei",
+        "name": "Liu Bei",
+        "changesText": "Se aumentaron el ataque y el escudo de la definitiva.\n\nEvita hacer el mal, sin importar cuán pequeño sea, y no dejes de hacer el bien, por mínimo que parezca.\n\nDefinitiva: Corazones y Mentes\n\nEscudo:\n\nAntes: 1000 (+500 por nivel de habilidad)\n\nAhora: 1000 (+500 por nivel de habilidad) (+18% de salud adicional)\n\nAumento de ataque:\n\nAntes: 70 (+35 por nivel de habilidad)\n\nAhora: 100 (+50 por nivel de habilidad)\n\nAtributos potenciados"
+      }
+    }
+  ],
+  "Sima Yi": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 275 (+55 por nivel de habilidad) (+55% de ataque mágico)\n\nAhora: 240 (+48 por nivel de habilidad) (+45% de ataque mágico)\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 530 (+265 por nivel de habilidad) (+110% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "2b097bbba69e6a4b32a8f41a8531c60c4498",
+        "title": "Anuncio de actualización del servidor-27/08",
+        "title_es": "Anuncio de actualización del servidor-27/08",
+        "pub_timestamp": "1787738400"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 275 (+55 por nivel de habilidad) (+55% de ataque mágico)\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 530 (+265 por nivel de habilidad) (+110% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "a8a70caaa806da4dfbaae72a0275bab01e79",
+        "title": "Anuncio de actualización del servidor-27/11",
+        "title_es": "Anuncio de actualización del servidor-27/11",
+        "pub_timestamp": "1764151200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Ajustes de atributos\n\nDaño de habilidad ajustado\n\nPasiva: Susurros Silenciosos\n\nDaño base:\n\nAntes: 250-390 (+40% de ataque mágico)\n\nAhora: 230-370 (+40% de ataque mágico)\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 260 (+52 por nivel de habilidad) (+35% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+35% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "3a797401af4dba4023abb7daaf1fac1d7933",
+        "title": "Anuncio de actualización del servidor-12/06",
+        "title_es": "Anuncio de actualización del servidor-12/06",
+        "pub_timestamp": "1749636000"
+      },
+      "category": "nerf",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Atributos debilitados\n\nMejora de efecto de la pasiva\n\nHabilidad 2: Tierras Baldías\n\nRecuperación de salud de la pasiva:\n\nAntes: 60%\n\nAhora: 50%"
+      }
+    },
+    {
+      "patch": {
+        "id": "97f7ddacaa700a464caafe7a6d0c1de69b0f",
+        "title": "Anuncio de actualización del servidor-29/05",
+        "title_es": "Anuncio de actualización del servidor-29/05",
+        "pub_timestamp": "1748426400"
+      },
+      "category": "nerf",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Atributos reducidos\n\nReducción del daño de la definitiva\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 600 (+300 por nivel de habilidad) (+120% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
+        "title": "Anuncio de actualización del servidor-20 de marzo",
+        "title_es": "Anuncio de actualización del servidor-20 de marzo",
+        "pub_timestamp": "1742378400"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Sima Yi",
+        "name": "Sima Yi",
+        "changesText": "Atributos ajustados\n\nPasiva: Susurros Silenciosos\n\nDaño base:\n\nAntes: 400 (+20 por nivel de héroe) (+65% de ataque mágico)\n\nAhora: 330-660 (+70% de ataque mágico)"
+      }
+    }
+  ],
+  "Angela": [
+    {
+      "patch": {
+        "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+        "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+        "pub_timestamp": "1797847200"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Andanada Abrasadora\n\nDaño base:\n\nAntes: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+25% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "78abe309a9c08a41c4a972fa9bf86d1ecda5",
+        "title": "Anuncio de actualización del servidor-29/04",
+        "title_es": "Anuncio de actualización del servidor-29/04",
+        "pub_timestamp": "1777370400"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Andanada Abrasadora\n\nDaño base:\n\nAntes: 270 (+40 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)"
+      }
+    },
+    {
+      "patch": {
+        "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
+        "title": "Anuncio de actualización del servidor-08/01",
+        "title_es": "Anuncio de actualización del servidor-08/01",
+        "pub_timestamp": "1767780000"
+      },
+      "category": "nerf",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Atributos debilitados\n\nCosto de maná de la definitiva: 100 → 90"
+      }
+    },
+    {
+      "patch": {
+        "id": "a8a70caaa806da4dfbaae72a0275bab01e79",
+        "title": "Anuncio de actualización del servidor-27/11",
+        "title_es": "Anuncio de actualización del servidor-27/11",
+        "pub_timestamp": "1764151200"
+      },
+      "category": "buff",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Atributos potenciados\n\nReducción del enfriamiento de las habilidades\n\nHabilidad 1: Andanada Abrasadora\n\nEnfriamiento:\n\nAntes: 6s (-0.2s por nivel de habilidad)\n\nAhora: 5s (-0.2s por nivel de habilidad)"
+      }
+    },
+    {
+      "patch": {
+        "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
+        "title": "Anuncio de actualización del servidor-24 de enero",
+        "title_es": "Anuncio de actualización del servidor-24 de enero",
+        "pub_timestamp": "1737648000"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Cambios de calidad de vida\n\nSe mejoró el indicador de la habilidad 1.\n\nHabilidad 1: Andanada Abrasadora\n\nIndicador optimizado:\n\nEl indicador ahora muestra las trayectorias de vuelo y las intersecciones de cada bola de fuego."
+      }
+    },
+    {
+      "patch": {
+        "id": "162be502a8019a4f67a86b5a9dd505d0c940",
+        "title": "Anuncio de actualización del servidor-22 de agosto",
+        "title_es": "Anuncio de actualización del servidor-22 de agosto",
+        "pub_timestamp": "1724169600"
+      },
+      "category": "adjusted",
+      "hero": {
+        "displayName": "Angela",
+        "name": "Angela",
+        "changesText": "Se aumentó el enfriamiento de la definitiva en el juego temprano y medio.\n\n\"Angela tiene un daño de ráfaga poderoso, y los enfriamientos de sus habilidades son relativamente cortos. Esto le permite usar combos de habilidad para aniquilar a sus oponentes con frecuencia. Aumentamos el tiempo de enfriamiento de su definitiva en el juego temprano y medio para disminuir un poco su ritmo durante estas etapas\".\n\nDefinitiva - Brillo Resplandeciente:\n\nEnfriamiento:\n\nAntes: 20s\n\nAhora: 25s (-2.5s por nivel de habilidad)\n\nAtributos debilitados"
+      }
+    }
+  ],
   "Wukong": [
     {
       "patch": {
@@ -1515,92 +2017,6 @@
       }
     }
   ],
-  "Dun": [
-    {
-      "patch": {
-        "id": "1902ff13a3745a44cbaaca4a2f5620896ca2",
-        "title": "Anuncio de actualización del servidor-21/10",
-        "title_es": "Anuncio de actualización del servidor-21/10",
-        "pub_timestamp": "1792490400"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 350 (+70 por nivel de habilidad) (+120% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 360 (+180 por nivel de habilidad) (+10% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
-        "title": "30/07: notas del parche de la temporada 15.a",
-        "title_es": "30/07: notas del parche de la temporada 15.a",
-        "pub_timestamp": "1785319200"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Atributos ajustados\n\nDaño de habilidad ajustado\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDaño de la fase 2:\n\nAntes: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nDaño de área:\n\nAntes: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "15bbc3cda94d1a4ed9a94fdaf9d4f9fb2160",
-        "title": "Anuncio de actualización del servidor-11/03",
-        "title_es": "Anuncio de actualización del servidor-11/03",
-        "pub_timestamp": "1773136800"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDaño de la fase 2:\n\nAntes: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nAhora: 420 (+84 por nivel de habilidad) (+130% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nDaño base:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 420 (+210 por nivel de habilidad) (+10% de salud adicional)\n\nDaño de área:\n\nAntes: 400 (+200 por nivel de habilidad) (+10% de salud adicional)\n\nAhora: 420 (+210 por nivel de habilidad) (+10% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
-        "title": "Anuncio de actualización del servidor-08/01",
-        "title_es": "Anuncio de actualización del servidor-08/01",
-        "pub_timestamp": "1767780000"
-      },
-      "category": "nerf",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Atributos debilitados\n\nCosto de maná de la habilidad 2: 40 → 35\n\nCosto de maná de la definitiva: 60 → 50"
-      }
-    },
-    {
-      "patch": {
-        "id": "c581ee4ba8e9aa4492a8ebaa451fa022f4d3",
-        "title": "Anuncio de actualización del servidor-24/06",
-        "title_es": "Anuncio de actualización del servidor-24/06",
-        "pub_timestamp": "1750672800"
-      },
-      "category": "nerf",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Atributos reducidos\n\nReducción de daño\n\nHabilidad 2: Bendición del Vendaval\n\nDaño base:\n\nAntes: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nAhora: 250 (+50 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño adicional del ataque básico mejorado:\n\nAntes: 150 (+30 por nivel de habilidad) (+45% de ataque físico adicional)\n\nAhora: 130 (+26 por nivel de habilidad) (+40% de ataque físico adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "417130c6a7566a4089aa3fba91eee08393d7",
-        "title": "Anuncio de actualización del servidor-9 de enero",
-        "title_es": "Anuncio de actualización del servidor-9 de enero",
-        "pub_timestamp": "1737725106"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Dun",
-        "name": "Dun",
-        "changesText": "Cambios de atributos\n\nSe equilibraron los efectos de distintos preajustes.\n\nDun es un luchador versátil con una excelente capacidad de supervivencia. Modificamos sus bonus de habilidad para que su desempeño sea más parejo al usar distintos equipamientos.\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 240 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 400 (+80 por nivel de habilidad) (+130% de ataque físico adicional)\n\nHabilidad 2: Bendición del Vendaval\n\nEnfriamiento:\n\nAntes: 8s (-0.6s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 200 (+25 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDefinitiva: Espada Rebelde\n\nEnfriamiento:\n\nAntes: 15s\n\nAhora: 16s (-1.5s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+125 por nivel de habilidad) (+118% de ataque físico)\n\nAhora: 400 (+200 por nivel de habilidad) (+10% de salud adicional)"
-      }
-    }
-  ],
   "Umbrosa": [
     {
       "patch": {
@@ -2243,78 +2659,6 @@
       }
     }
   ],
-  "Sima Yi": [
-    {
-      "patch": {
-        "id": "2b097bbba69e6a4b32a8f41a8531c60c4498",
-        "title": "Anuncio de actualización del servidor-27/08",
-        "title_es": "Anuncio de actualización del servidor-27/08",
-        "pub_timestamp": "1787738400"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Sima Yi",
-        "name": "Sima Yi",
-        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 275 (+55 por nivel de habilidad) (+55% de ataque mágico)\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 530 (+265 por nivel de habilidad) (+110% de ataque mágico)"
-      }
-    },
-    {
-      "patch": {
-        "id": "a8a70caaa806da4dfbaae72a0275bab01e79",
-        "title": "Anuncio de actualización del servidor-27/11",
-        "title_es": "Anuncio de actualización del servidor-27/11",
-        "pub_timestamp": "1764151200"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Sima Yi",
-        "name": "Sima Yi",
-        "changesText": "Ajustes de atributos\n\nDaño de habilidad ajustado\n\nPasiva: Susurros Silenciosos\n\nDaño base:\n\nAntes: 250-390 (+40% de ataque mágico)\n\nAhora: 230-370 (+40% de ataque mágico)\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 260 (+52 por nivel de habilidad) (+35% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+35% de ataque mágico)"
-      }
-    },
-    {
-      "patch": {
-        "id": "3a797401af4dba4023abb7daaf1fac1d7933",
-        "title": "Anuncio de actualización del servidor-12/06",
-        "title_es": "Anuncio de actualización del servidor-12/06",
-        "pub_timestamp": "1749636000"
-      },
-      "category": "nerf",
-      "hero": {
-        "displayName": "Sima Yi",
-        "name": "Sima Yi",
-        "changesText": "Atributos debilitados\n\nMejora de efecto de la pasiva\n\nHabilidad 2: Tierras Baldías\n\nRecuperación de salud de la pasiva:\n\nAntes: 60%\n\nAhora: 50%"
-      }
-    },
-    {
-      "patch": {
-        "id": "97f7ddacaa700a464caafe7a6d0c1de69b0f",
-        "title": "Anuncio de actualización del servidor-29/05",
-        "title_es": "Anuncio de actualización del servidor-29/05",
-        "pub_timestamp": "1748426400"
-      },
-      "category": "nerf",
-      "hero": {
-        "displayName": "Sima Yi",
-        "name": "Sima Yi",
-        "changesText": "Atributos reducidos\n\nReducción del daño de la definitiva\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 600 (+300 por nivel de habilidad) (+120% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)"
-      }
-    },
-    {
-      "patch": {
-        "id": "01c3b79dadbe8a46e6a9a48aa3a91af8ff63",
-        "title": "Anuncio de actualización del servidor-20 de marzo",
-        "title_es": "Anuncio de actualización del servidor-20 de marzo",
-        "pub_timestamp": "1742378400"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Sima Yi",
-        "name": "Sima Yi",
-        "changesText": "Atributos ajustados\n\nPasiva: Susurros Silenciosos\n\nDaño base:\n\nAntes: 400 (+20 por nivel de héroe) (+65% de ataque mágico)\n\nAhora: 330-660 (+70% de ataque mágico)"
-      }
-    }
-  ],
   "Li Xin": [
     {
       "patch": {
@@ -2356,78 +2700,6 @@
         "displayName": "Li Xin",
         "name": "Li Xin",
         "changesText": "Se aumentó la velocidad de movimiento y los atributos base en el juego temprano. Se redujo la movilidad de la forma vengativa.\n\nEn este momento, Li Xin es algo débil, pero su forma vengativa es muy difícil de contrarrestar. Decidimos potenciar sus atributos de ambas formas, sobre todo, en el juego temprano, pero redujimos la movilidad de la forma vengativa para que los oponentes puedan perseguirlo más fácil.\n\nAtributos base:\n\nVelocidad de movimiento base:\n\nAntes: 370\n\nAhora: 375\n\nSalud base:\n\nAntes: 3470 (+274.5 por nivel de héroe)\n\nAhora: 3512 (+274.4 por nivel de héroe)\n\nDefensa física base:\n\nAntes: 106 (+21.4 por nivel de héroe)\n\nAhora: 150 (+18.5 por nivel de héroe)\n\nHabilidad 1 de la forma vengativa - Asalto Despiadado:\n\nBonus de velocidad de movimiento por cargar:\n\nAntes: 150\n\nAhora: 100 (+10 por nivel de habilidad)\n\nAtributos potenciados"
-      }
-    }
-  ],
-  "Feyd": [
-    {
-      "patch": {
-        "id": "2b097bbba69e6a4b32a8f41a8531c60c4498",
-        "title": "Anuncio de actualización del servidor-27/08",
-        "title_es": "Anuncio de actualización del servidor-27/08",
-        "pub_timestamp": "1787738400"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Feyd",
-        "name": "Feyd",
-        "changesText": "Atributos ajustados\n\nAjustes de atributos\n\nHabilidad 2: Pies de Jade\n\nVelocidad al saltar muros:\n\nAntes: 1000\n\nAhora: 900\n\nDefinitiva: Sello de Jade Reforzado\n\nDaño de barrido:\n\nAntes: 270 (+135 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAhora: 240 (+120 por nivel de habilidad) (+70% de ataque físico adicional)\n\nDaño de corte:\n\nAntes: 160 (+80 por nivel de habilidad) (+50% de ataque físico adicional)\n\nAhora: 140 (+70 por nivel de habilidad) (+45% de ataque físico adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "d06254eca9db3a4a6aa9912a5eea66b3ff02",
-        "title": "Anuncio de actualización del servidor-16/07",
-        "title_es": "Anuncio de actualización del servidor-16/07",
-        "pub_timestamp": "1784109600"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Feyd",
-        "name": "Feyd",
-        "changesText": "Atributos potenciados\n\nSe redujo el enfriamiento de la habilidad\n\nHabilidad 1: Caza de Jade - Contraataque\n\nEnfriamiento\n\nAntes: 7.5s (-0.3s por nivel de habilidad)\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nWang Zhaojun\n\nAtributos ajustados\n\nSe ajustó el enfriamiento de habilidad\n\nDefinitiva: El Invierno Llegó\n\nEnfriamiento:\n\nAntes: 35s (-3.5s por nivel de habilidad)\n\nAhora: 40s (-4s por nivel de habilidad)\n\nLuban N.º 7:\n\nAtributos ajustados\n\nSe ajustó el daño de habilidad\n\nPasiva: Fuego de Supresión\n\nDaño base:\n\nAntes: 70-140 (+4.5% de la salud máx. del objetivo)\n\nAhora: 65-130 (+4% de la salud máx. del objetivo)"
-      }
-    },
-    {
-      "patch": {
-        "id": "83468126a813aa4d48a8c4fa7509ffd99328",
-        "title": "Anuncio de actualización del servidor-17/10",
-        "title_es": "Anuncio de actualización del servidor-17/10",
-        "pub_timestamp": "1760616000"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Feyd",
-        "name": "Feyd",
-        "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nHabilidad 1: Caza de Jade - Contraataque\n\nDaño adicional del ataque básico mejorado a distancia:\n\nAntes: 37.5 (+7.5 por nivel de habilidad) (+10% de ataque físico adicional)\n\nAhora: 50 (+10 por nivel de habilidad) (+13% de ataque físico adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "c581ee4ba8e9aa4492a8ebaa451fa022f4d3",
-        "title": "Anuncio de actualización del servidor-24/06",
-        "title_es": "Anuncio de actualización del servidor-24/06",
-        "pub_timestamp": "1750672800"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Feyd",
-        "name": "Feyd",
-        "changesText": "Mejoras en las mecánicas\n\nMejora del efecto de la definitiva\n\nPasiva: Posición de Jade - Vista Aérea\n\nEfectos eliminados:\n\nSe eliminó la disminución del daño infligido cuando te afecta un control de masas severo mientras estás en una pared.\n\nSe eliminó el aumento del intervalo de ataque básico mientras estás sobre una pared.\n\nSe eliminó el bonus de velocidad de movimiento mientras estás sobre una pared.\n\nNuevo efecto:\n\nSe aumentó en un 25% la duración de los efectos de ralentización y control de masas recibidos. El derribo cuerpo a cuerpo ya no tira a Feyd de las paredes. El derribo de algunas habilidades (dependiendo de la distancia real del derribo) y las habilidades que fuerzan el movimiento aún pueden derribarlo de las paredes.\n\nAlcance sobre paredes:\n\nAntes: 750\n\nAhora: 700\n\nAumento de visión sobre paredes:\n\nAntes: 40%\n\nAhora: 15-30%\n\nHabilidad 1: Caza de Jade - Remolino\n\nNuevo efecto:\n\nSe pueden usar ataques básicos mejorados mientras se está sobre las paredes. Cuando se utilizan desde paredes, los ataques básicos mejorados pueden rebotar en un objetivo. Se redujo el daño adicional del ataque básico mejorado en un 50%.\n\nNuevo efecto:\n\nAumenta el daño contra monstruos en un 50%.\n\nAtaques básicos mejorados obtenidos:\n\nAntes: 2\n\nAhora: 3\n\nDaño base:\n\nAntes: 300 (+60 por nivel) (+100% de ataque físico adicional)\n\nAhora: 360 (+72 por nivel) (+110% de ataque físico adicional)\n\nRecuperación del ataque básico mejorado:\n\nAntes: 110 (+22 por nivel) (+2% de salud adicional)\n\nAhora: 155 (+31 por nivel) (+1.5% de salud adicional)\n\nHabilidad 2: Pies de Jade\n\nNuevo efecto:\n\nCada mejora aumenta en un 4% la distancia desde la que Feyd puede saltar a una pared con Pies de Jade.\n\nCuando Feyd está sobre una pared, la velocidad de carga de Caminata en Pared aumenta en un 10-20%.\n\nEnfriamiento de salto a pared:\n\nAntes: 2s-1s\n\nAhora: 1.0s-0.8s\n\nTiempo de carga:\n\nAntes: 8s-6.5s\n\nAhora: 10s-8s\n\nDefinitiva: Sello de Jade Reforzado\n\nEfectos eliminados:\n\nSe eliminó el efecto de recuperación.\n\nAjuste en los efectos:\n\nAntes: el cuarto corte inflige el doble de daño y derrota instantáneamente a los enemigos con menos del 14% de salud.\n\nAhora: los cuatro ataques infligen la misma cantidad de daño y pueden golpear a un enemigo, sea inalcanzable o no. Si el enemigo tiene menos de 1/8 de salud, se convierte en jade. Los enemigos que se convierten en jade no pueden realizar ninguna acción ni interactuar con otros enemigos. Tras 1 segundo, los enemigos convertidos en jade se hacen añicos y caen derrotados al instante.\n\nDaño de barrido\n\nAntes: 270 (+135 por nivel) (+65% de ataque físico adicional)\n\nAhora: 270 (+135 por nivel) (+80% de ataque físico adicional)\n\nDaño de corte:\n\nAntes: 140 (+70 por nivel) (+35% de ataque físico adicional)\n\nAhora: 160 (+80 por nivel) (+50% de ataque físico adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "ac8d8d11a0ad5a4820aa3d6adb23ba80a43f",
-        "title": "Anuncio de actualización del servidor-5 de marzo",
-        "title_es": "Anuncio de actualización del servidor-5 de marzo",
-        "pub_timestamp": "1741086000"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Feyd",
-        "name": "Feyd",
-        "changesText": "Mejora de mecánicas\n\nZiya\n\nMejora de mecánicas\n\nNuevo efecto de Santificación al merodear\n\nZiya ahora cuenta con un nuevo efecto de Santificación que estará disponible al merodear.\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Santificación\n\nNuevo efecto:\n\nAgregado: si Ziya es un merodeador, los compañeros de equipo a los que santifique ganan un potenciador adicional según su clase:\n\nTanque: 50 de salud por nivel de héroe\n\nMago: 7 de ataque mágico por nivel de héroe\n\nAsesinato: 2 de velocidad de movimiento por nivel de héroe\n\nTirador: 2% de velocidad de ataque por nivel de héroe\n\nLuchador: 25 de salud y 1 de velocidad de movimiento por nivel de héroe\n\nHabilidad 1: Sello Divino\n\nRalentización:\n\nAntes: 35% (+7% por nivel de habilidad)\n\nAhora: 30% (+6% por nivel de habilidad)\n\nDefinitiva: Ley Universal\n\nMejoras en las mecánicas:\n\nOptimizado: se aumentóla velocidad de carga en un 10%. Deja de aumentar a partir del nivel 15.\n\nMayene\n\nMejora de mecánicas\n\nMejoramos la interacción entre distintos combos de habilidad\n\nMayene puede combinar habilidades para crear distintos efectos. Mejoramos su interacción para permitirle ejecutar nuevos y creativos combos.\n\nPasiva: Relájate un Poco\n\nMecánica agregada:\n\nUsar distintos combos de habilidad seguidos mejora los efectos en un 25%.\n\nRecuperación base:\n\nAntes: 80-192 (+20% de ataque físico)\n\nAhora: 110-200 (+2% de salud adicional), aumento de velocidad de recuperación\n\nMayor recuperación de fuerza:\n\nAntes: 25%\n\nAhora: 25-50%\n\nHabilidad 1: Como Quieras (I)\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 8.5s (- 0.3s por nivel de habilidad)\n\nAjuste del efecto de control de masas:\n\nAntes: no lo afectaba la resistencia\n\nAhora: lo afecta la resistencia, y no se puede arrastrar a los objetivos que estén a más de 450 unidades\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico adicional)\n\nHabilidad 2: Como Quieras (II)\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 8.5s (- 0.3s por nivel de habilidad)\n\nRecuperación de salud:\n\nAntes: 50 (+50 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 200 (+ por nivel de habilidad) (+3% de salud adicional)\n\nDefinitiva: Modo Serio\n\nEnfriamiento:\n\nAntes: 60s (- 5s por nivel de habilidad)\n\nAhora: 60s (- 6s por nivel de habilidad)\n\nMecánica de enfriamiento:\n\nAntes: entra en enfriamiento inmediatamente después de usarse\n\nAhora: entra en enfriamiento cuando la habilidad termina\n\nDaño base:\n\nAntes: 300 (+200 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 360 (+180 por nivel de habilidad) (+100% de ataque físico adicional)\n\nPotenciación de velocidad de movimiento:\n\nAntes: 20%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nCombo de habilidad 1-1: Punto Débil:\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+115% de ataque físico)\n\nAhora: 400 (+80 por nivel de habilidad) (+125% de ataque físico adicional)\n\nDaño adicional:\n\nAntes: 8% (+1% por nivel de habilidad) de la salud máx. del objetivo\n\nAhora: 10% (+2% por nivel de habilidad) de la salud actual del objetivo\n\nReducción de daño:\n\nAntes: 20%\n\nAhora: 20% (+4% por nivel de habilidad)\n\nCombo de habilidad 1-2: Finta de Ataque\n\nMecánica agregada:\n\nAgregado: cuando se usa justo después de otro combo de habilidad, inflige daño adicional 1 vez.\n\nDaño base:\n\nAntes: 150 (+20 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 200 (+40 por nivel de habilidad) (+70% de ataque físico adicional)\n\nDaño del último rodillazo:\n\nAntes: 8% (+1% por nivel de habilidad) de la salud máx. del objetivo\n\nAhora: 200 (+40 por nivel de habilidad) (+70% de ataque físico adicional)\n\nCombo de habilidad 2-1: Defiende Atacando\n\nNuevo efecto:\n\nAgregado: otorga un 100% adicional de recuperación de salud y fuerza al derrotar a un héroe.\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 350 (+70 por nivel de habilidad) (+110% de ataque físico adicional)\n\nDaño adicional:\n\nAntes: 18% de salud perdida\n\nAhora: 15% de salud perdida\n\nRecuperación de salud al derrotar a objetivo:\n\nAntes: 100 (+60 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+4.5% de salud adicional)\n\nCombo de habilidad 2-2: Defiende Atacando\n\nNuevo efecto:\n\nAgregado: otorga un 100% adicional de recuperación de salud y fuerza al derrotar a un héroe.\n\nMejora de jugabilidad:\n\nOptimizado: ahora se pueden usar otras habilidades más rápido justo después\n\nDaño base:\n\nAntes: 250 (+120 por nivel de habilidad) (+200% de ataque físico)\n\nAhora: 500 (+100 por nivel de habilidad) (+150% de ataque físico adicional)\n\nReducción de daño:\n\nAntes: 35% (+7% por nivel de habilidad)\n\nAhora: 25% (+5% por nivel de habilidad)\n\nRecuperación de salud:\n\nAntes: 15% de salud perdida\n\nAhora: 300 (+60 por nivel de habilidad) (+4.5% de salud adicional)\n\nAjustes de atributos base general:\n\nAjustamos los atributos base de todos los héroes para intentar que las especialidades de cada clase destaquen más. Ahora, los atributos deberían ajustarse mejor a la clase correspondiente.\n\nhttps://tl.honorofkings.com/v2/tl/29134_1_Kp7Yowzx4PJ\n\nMejora de ataques básicos de héroes magos\n\nAumentamos el impacto de los ataques básicos de los héroes magos y le agregamos daño mágico adicional (10% del ataque mágico). Este ajuste no afecta a los héroes cuyos ataques básicos ya infligen daño mágico adicional. Si el héroe inflige menos de 10 puntos de daño mágico adicional, no se aplica el daño adicional.\n\nAtaques cuerpo a cuerpo y a distancia\n\nExplicamos mejor las reglas de ataque cuerpo a cuerpo y a distancia para todos los héroes.\n\nEspecificamos que algunos héroes adoptarán la \"forma cuerpo a cuerpo\" o la \"forma a distancia\" tras usar habilidades.\n\nExplicamos mejor los atributos de \"ataque cuerpo a cuerpo\" y \"ataque a distancia\" de algunas habilidades y ataques básicos de héroes.\n\nCuando no se indique explícitamente, los ataques básicos y las habilidades en la \"forma cuerpo a cuerpo\" se deben considerar \"ataques cuerpo a cuerpo\". Los ataques básicos y las habilidades \"a distancia\" son \"ataques a distancia\".\n\nHéroes\n\nSima Yi:\n\nComienza en la forma a distancia\n\nPasiva: tras usar una habilidad, el ataque básico mejorado tras impulsarse detrás de un objetivo por primera vez cuenta como un ataque cuerpo a cuerpo\n\nPasiva: el ataque básico con guadaña tras usarse una habilidad cuenta como un ataque cuerpo a cuerpo\n\nHabilidad 1: el espíritu que pasa a través del objetivo cuenta como un ataque cuerpo a cuerpo\n\nHabilidad 2: cuenta como un ataque cuerpo a cuerpo\n\nDefinitiva: cuenta como un ataque cuerpo a cuerpo\n\nLuna:\n\nComienza en la forma a distancia\n\nPrimer ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; si no lo está, cuenta como un ataque a distancia\n\nSegundo ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; si no lo está, cuenta como un ataque a distancia\n\nTercer ataque básico: si estádentro del alcance cuerpo a cuerpo, cuenta como un ataque de este tipo; la luz de luna cuenta como un ataque a distancia (no se acumula)\n\nLiu Bang:\n\nPasiva: al ataque básico mejorado a distancia con 4 marcas cuenta como ataque a distancia\n\nPei:\n\nForma Humana: cuenta como forma a distancia\n\nForma de Tigre: cuenta como forma cuerpo a cuerpo\n\nLi Xin:\n\nAtaque básico mejorado de la forma dominante: cuenta como ataque a distancia\n\nAgudo:\n\nComienza en la forma a distancia\n\nMientras cabalgas, los ataques básicos de corto alcance cuentan como ataques cuerpo a cuerpo.\n\nYing:\n\nEl ataque básico mejorado con 3 acumulaciones de Voluntad de Lanza cuenta como un ataque a distancia.\n\nHeino:\n\nComienza en la forma a distancia y lanza ataques a distancia.\n\nCambia a la forma cuerpo a cuerpo y lanza ataques cuerpo a cuerpo tras usar la habilidad 2.\n\nEquipamiento\n\nExplicamos mejor los criterios para determinar cuándo algunas piezas de equipamiento producen efectos distintos.\n\nDeterminado por la forma cuerpo a cuerpo y la forma a distancia:\n\nDestino: pasiva - Cortina Oscura\n\nCazador del Sol: pasiva - Precisión; se agregó un efecto de aumento de alcance a activa - Amanecer\n\nEstanque Solar: pasiva - Precisión; se agregaron efectos de aumento de alcance y daño adicional a activa - Amanecer\n\nPerforador de Nubes: pasiva - Desgarrar\n\nRompedías: pasiva - Desgarrar, pasiva - Rompedías\n\nDeterminado por el ataque cuerpo a cuerpo y el ataque a distancia:\n\nSueño Forjado - Perforacielos: activa - efecto de empuje de Perforacielos\n\nAbrazo Escarchado: pasiva - efecto de ralentización de Salvajismo\n\nCuchilla de Escamas: pasiva - efectos de daño y recuperación de Golpe Devastador\n\nIra Dracónica: pasiva - efectos de daño y recuperación de Golpe Devastador; pasiva - efecto de daño de Poder Divino\n\nEquipamiento de caza: pasiva - efecto de daño de Cazador\n\nAjustes del alcance del héroe en la línea de farmeo:\n\nEl alcance de ataque es un atributo esencial para los tiradores. A partir de los cambios en los atributos base, hicimos más ajustes en los atributos de alcance de ataque de los héroes tiradores para mejorar su supervivencia. Para compensar, también les realizamos otros ajustes a algunos héroes.\n\nLady Sun\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nHabilidad 2: Granada de Fragmentación\n\nEnfriamiento:\n\nAntes: 8s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nLuban N.º 7\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nDefinitiva: Apoyo Aéreo\n\nEnfriamiento:\n\nAntes: 35s (- 5s por nivel de habilidad)\n\nAhora 40s (- 10s por nivel de habilidad)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nMarco Polo\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nDi Renjie\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nHabilidad 1: Respeta la Ley\n\nRalentización de ficha azul:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Inmunidad Legal\n\nEnfriamiento:\n\nAntes: 14s (- 0.4s por nivel de habilidad)\n\nAhora: 15s (- 0.6s por nivel de habilidad)\n\nErin\n\nAtaque básico\n\nAjustes de atributos\n\nAlcance de ataque:\n\nAntes: 750\n\nAhora: 775\n\nHabilidad 1: Baile - Saludo de la Hoja\n\nDaño infligido a enemigos en contacto con el anillo:\n\nAntes: 125 (+25 por nivel de habilidad) (+20% de ataque físico) (+30% de ataque mágico)\n\nAhora: 135 (+27 por nivel de habilidad) (+22% de ataque físico) (+32% de ataque mágico)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHou Yi\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Disparo de Castigo\n\nDaño infligido por 3 flechas:\n\nAntes: 130% de ataque físico\n\nAhora: 120% de ataque físico\n\nHabilidad 1: Disparo de Castigo\n\nDaño base:\n\nAntes: 105 (+25 por nivel de habilidad) (+75% de ataque físico)\n\nAhora: 90 (+28 por nivel de habilidad) (+75% de ataque físico)\n\nHabilidad 2: Resplandor Crepuscular\n\nEnfriamiento:\n\nAntes: 8s (- 0.6s por nivel de habilidad)\n\nAhora: 7s (- 0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+50% de ataque físico), 50% de daño adicional en el centro\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico), 50% menos de daño en los bordes\n\nRalentización:\n\nAntes: 30%, 20% adicional en el centro\n\nAhora: 25% (+5% por nivel de habilidad), 50% menos en los bordes\n\nDefinitiva: Flecha del Sol Ardiente\n\nDaño base:\n\nAntes: 700 (+300 por nivel de habilidad) (+90% de ataque físico)\n\nAhora: 700 (+350 por nivel de habilidad) (+90% de ataque físico)\n\nEfecto de ralentización por salpicadura:\n\nAntes: 90%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nFang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nHabilidad 2: ¡A Rodar!\n\nEnfriamiento:\n\nAntes: 11s (- 0.8s por nivel de habilidad)\n\nAhora: 10s (- 0.4s por nivel de habilidad)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nConsorte Yu\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Bendición de las Dríadas\n\nRalentización:\n\nAntes: 15%, hasta 3 acumulaciones\n\nAhora: 10-20%, hasta 2 acumulaciones\n\nHabilidad 1: Proyectil de Roble\n\nEnfriamiento:\n\nAntes: 6s (- 0.2s por nivel de habilidad)\n\nAhora: 6.5s (- 0.3s por nivel de habilidad)\n\nHabilidad 2: Vientos Protectores\n\nEnfriamiento:\n\nAntes: 12s (- 0.4s por nivel de habilidad)\n\nAhora: 12.5s (- 0.5 por nivel de habilidad)\n\nAumento de velocidad de ataque de pasiva:\n\nAntes: 15% (+3% por nivel de habilidad)\n\nAhora: 12.5% (+2.5% por nivel de habilidad)\n\nMecánica agregada:\n\nAgregado: después de usar la habilidad 2, se duplica la velocidad de ataque adicional de la pasiva.\n\nHuang Zhong\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Espíritu de Artillero\n\nAumento de ataque físico del ataque básico:\n\nAntes: 6-13\n\nAhora: 6-12\n\nHabilidad 1: Libera Tu Potencial\n\nEnfriamiento:\n\nAntes: 9s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nAjustes en la mecánica de enfriamiento:\n\nAntes: entra en enfriamiento tras usar la habilidad\n\nAhora: entra en enfriamiento cuando el efecto termina\n\nNuevo efecto:\n\nAgregado: cuando se usa la habilidad 1, se duplica el ataque adicional de la pasiva.\n\nAumento de ataque físico de pasiva:\n\nAntes: 30 (+6 por nivel de habilidad)\n\nAhora: 20 (+4 por nivel de habilidad)\n\nHabilidad 2: Campo de Minas\n\nEscudo:\n\nAntes: 200 (+40 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 320 (+64 por nivel de habilidad) (+4.5% de salud adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Saquemos la Artillería\n\nAtaques:\n\nAntes: 5 (+1 por nivel de habilidad)\n\nAhora: 5 (+2 por nivel de habilidad)\n\nShouyue\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nPasiva: Precisión\n\nTiempo por acumulación:\n\nAntes: 1-2s (aumenta con la velocidad de ataque)\n\nAhora: 1.5s\n\nDaño adicional por acumulación:\n\nAntes: 40-80, puede ser un golpe crítico\n\nAhora: 70-140 (+15% de ataque físico adicional), no puede ser un golpe crítico\n\nDefinitiva: Huida\n\nRalentización:\n\nAntes: 25% (+12.5% por nivel de habilidad)\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nArli\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 700\n\nAhora: 725\n\nPasiva: Hojas que Caen\n\nDaño con 4 marcas:\n\nAntes: 120-540 (+35% de ataque físico)\n\nAhora: 200-400 (+35% de ataque físico)\n\nDaño de ataque básico adicional:\n\nAntes: 30% de ataque físico\n\nAhora: 20-40 (+35% de ataque físico)\n\nAumento de velocidad de movimiento sin el parasol:\n\nAntes: 50\n\nAhora: 30-60\n\nHabilidad 1: Paso Ágil\n\nEnfriamiento:\n\nAntes: 7.5s (- 0.4s por nivel de habilidad)\n\nAhora: 7.5s (- 0.3s por nivel de habilidad)\n\nGaro\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nHabilidad 1: Flechas Encantadas\n\nAumento de alcance tras usarse:\n\nAntes: 150\n\nAhora: 125\n\nLoong\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 750\n\nAhora: 775\n\nHabilidad 2: Aguacero\n\nRecuperación de salud:\n\nAntes: 90 (+30 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 150 (+50 por nivel de habilidad) (+2.5% de salud adicional)\n\nDefinitiva: Amplitud Infinita\n\nMecánica agregada:\n\nAgregado: la verdadera forma de dragón blanco de Loong ya no anula la definitiva de Yaria. Yaria puede subirse sobre Loong, pero no puede usar habilidades mientras lo hace.\n\nVelocidad de movimiento del dragón blanco:\n\nAntes: velocidad de movimiento fija\n\nAhora: aumenta con el nivel de habilidad\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nMeng Ya\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nAlessio\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 825\n\nAhora: 850\n\nHabilidad 1: Proyectil Mejorado\n\nDaño adicional del ataque básico mejorado:\n\nAntes: 200 (+16 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 150 (+30 por nivel de habilidad) (+23% de ataque físico)\n\nDefinitiva: Pirotecnia del Atardecer\n\nDaño de proyectil:\n\nAntes: 400 (+100 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 300 (+150 por nivel de habilidad) (+50% de ataque físico)\n\nDaño de proyectil adicional:\n\nAntes: 8 (+2% por nivel de habilidad) de la salud perdida del objetivo\n\nAhora: 6 (+3% por nivel de habilidad) de la salud perdida del objetivo\n\nLuara\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 800\n\nAhora: 825\n\nAjustes de alcance de héroe en línea central:\n\nAl igual que los héroes de la línea de farmeo, la mayoría de los héroes de la línea central se especializan en el combate de medio a largo alcance, por lo que estandarizamos el alcance de ataque de algunos héroes y realizamos ajustes adicionales en función de su alcance de ataque y sus atributos base.\n\nXiao Qiao\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDefinitiva: Tormenta de Meteoritos\n\nEnfriamiento:\n\nAntes: 42s (- 7s por nivel de habilidad)\n\nAhora 35s (- 3.5s por nivel de habilidad)\n\nMozi\n\nAjustes de atributos\n\nAtaque básico\n\nAjuste de rendimiento:\n\nAntes: realiza un corte desde cerca.\n\nAhora: realiza un corte y lanza una onda de cuchilla hacia delante.\n\nAlcance de ataque:\n\nAntes: 280\n\nAhora: 500\n\nIntervalo de ataque:\n\nAntes: 0.8s\n\nAhora: 1s\n\nAlcance de ataque básico mejorado:\n\nAntes: 450\n\nAhora: 500\n\nLady Zhen\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDiaochan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Explosión de Fragancia\n\nDaño verdadero al activar marca:\n\nAntes: 180-264 (+43% de ataque mágico)\n\nAhora: 130-260 (+40% de ataque mágico)\n\nHabilidad 1: Lluvia de Lotos\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 180 (+40 por nivel de habilidad) (+57% de ataque mágico)\n\nAhora: 280 (+56 por nivel de habilidad) (+56% de ataque mágico)\n\nAngela\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Conjuro de Llama\n\nDaño adicional por acumulación de quemadura:\n\nAntes: 8-22 (+2% de ataque mágico)\n\nAhora: 10-20 (+2% de ataque mágico)\n\nHabilidad 2: Cenizas del Caos\n\nDaño base:\n\nAntes: 130 (+15 por nivel de habilidad) (+17% de ataque mágico)\n\nAhora: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nPrincesa Frost\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Corazón Congelado\n\nEscudo:\n\nAntes: 480-900 (+58% de ataque mágico)\n\nAhora: 450-900 (+58% de ataque mágico)\n\nDaño al romperse el escudo:\n\nAntes: 420-840 (+65% de ataque mágico)\n\nAhora: 400-800 (+75% de ataque mágico)\n\nRalentización por congelación:\n\nAntes: 50%\n\nAhora: 25-50%\n\nReducción de velocidad de ataque por congelación:\n\nAntes: 35-63%\n\nAhora: 25-50%\n\nHabilidad 2: Prisión Helada\n\nDaño base:\n\nAntes: 250 (+30 por nivel de habilidad) (+47% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño adicional a objetivos congelados:\n\nAntes: 150 (+25 por nivel de habilidad) (+22% de ataque mágico)\n\nAhora: 150 (+30 por nivel de habilidad) (+20% de ataque mágico)\n\nLiang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Palabra de Poder - Barrera\n\nDaño base:\n\nAntes: 400 (+50 por nivel de habilidad) (+75% de ataque mágico)\n\nAhora: 360 (+72 por nivel de habilidad) (+75% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Palabra de Poder - Destino\n\nDaño base:\n\nAntes: 120 (+24 por nivel de habilidad) (+17% de ataque mágico)\n\nAhora: 110 (+22 por nivel de habilidad) (+24% de ataque mágico)\n\nDefinitiva: Palabra de Poder - Control\n\nDaño base:\n\nAntes: 120 (+30 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 100 (+50 por nivel de habilidad) (+18% de ataque mágico)\n\nYuhuan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Melodías Conmovedoras\n\nDaño al usar habilidades durante Guerra:\n\nAntes: 100-212 (+20% de ataque mágico)\n\nAhora: 90-180 (+15% de ataque mágico)\n\nRecuperación al usar habilidades durante Paz:\n\nAntes: recupera 52-164 (+11% de ataque mágico) (+0.8% de salud adicional) de salud; restaura un 50% menos a los compañeros de equipo al alcance\n\nAhora: restaura 35-70 (+6% de ataque mágico) de salud a los compañeros de equipo; recupera (5% de salud adicional) de salud adicional\n\nHabilidad 1: Belleza Trágica\n\nDaño base:\n\nAntes: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+42% de ataque mágico)\n\nDaño base a súbditos y monstruos:\n\nAntes: 320 (+64 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 300 (+60 por nivel de habilidad) (+30% de ataque mágico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nHabilidad 2: Tempo Lúgubre\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 225 (+45 por nivel de habilidad) (+45% de ataque mágico)\n\nKongming\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nYixing\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Piedras Deslizantes\n\nDaño de camino cuando la formación de weiqi arrastra piedras de weiqi:\n\nAntes: 180 (+38 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 180 (+36 por nivel de habilidad) (+36% de ataque mágico)\n\nRalentización de camino:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nMilady\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Superioridad Aérea\n\nDaño base:\n\nAntes: 70 (+10 por nivel de habilidad) (+7% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+10% de ataque mágico)\n\nDaño adicional tras 2 ataques de aeronave:\n\nAntes: 140 (+20 por nivel de habilidad) (+14% de ataque mágico)\n\nAhora: 140 (+28 por nivel de habilidad) (+20% de ataque mágico)\n\nDaño de 2 aeronaves pequeñas:\n\nAntes: 80 (+12 por nivel de habilidad) (+6% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+10% de ataque mágico)\n\nRalentización tras impacto simultáneo de 2 aeronaves:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Invasión Forzada\n\nIntervalo de acumulación:\n\nAntes: 16s (-0.8s por nivel de habilidad)\n\nAhora: 15s (-0.6s por nivel de habilidad)\n\nDefinitiva: Campo del Caos\n\nEnfriamiento:\n\nAntes: 35s (-5s por nivel de habilidad)\n\nAhora: 30s (-3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nShangguan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 2: Manuscrito Inquieto\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Pincelada Letal\n\nDaño de impulso:\n\nAntes: 300 (+85 por nivel de habilidad) (+24% de ataque mágico)\n\nAhora: 250 (+125 por nivel de habilidad) (+32% de ataque mágico)\n\nDaño infligido en el aire:\n\nAntes: 600 (+200 por nivel de habilidad) (+45% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+50% de ataque mágico)\n\nHeino\n\nAjustes de atributos\n\nForma a distancia: ataque básico\n\nAlcance de ataque:\n\nAntes: 650\n\nAhora: 600\n\nHabilidad 1 de la forma a distancia: Cetro del Destino\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+55% de ataque mágico)\n\nAhora: 400 (+80 por nivel de habilidad) (+70% de ataque mágico)\n\nHabilidad 1 de la forma cuerpo a cuerpo: Cetro del Destino: golpe giratorio\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+45% de ataque mágico)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Regreso del Destino\n\nRecuperación de salud:\n\nAntes: 300 (+150 por nivel de habilidad) (+6% de salud adicional)\n\nAhora: 400 (+200 por nivel de habilidad) (+6% de salud adicional)\n\nReducción de daño:\n\nAntes: 10% (+5% por nivel de habilidad)\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nAjustes de alcance de héroe merodeador:\n\nTambién estandarizamos el alcance de los merodeadores de medio y largo alcance, e hicimos ajustes adicionales en función de su alcance de ataque y sus atributos base.\n\nSun Bin\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Bomba de Tiempo\n\nEnfriamiento:\n\nAntes: 8s (-0.3s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 40%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDolia\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Oda\n\nRalentización de 3 primeras ondas de sonido:\n\nAntes: 10%\n\nAhora: 7.5% (+1.5% por nivel de habilidad)\n\nRalentización de cuarta onda de sonido:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nCai Yan\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: No Puedes Tocar Esto\n\nPotenciación de velocidad de movimiento:\n\nAntes: 70%\n\nAhora 35-70%\n\nHabilidad 2: Melodía Pegadiza\n\nEnfriamiento:\n\nAntes: 9s\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+48 por nivel de habilidad) (+48% de ataque mágico)\n\nAhora: 270 (+54 por nivel de habilidad) (+48% de ataque mágico)\n\nDefinitiva: Melodía de la Tranquilidad\n\nRecuperación:\n\nAntes: 90 (+45 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 90 (+45 por nivel de habilidad) (+45% de ataque mágico)\n\nAumento de defensa física y mágica:\n\nAntes: 250 (+125 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 200 (+100 por nivel de habilidad) (+30% de ataque mágico)\n\nDonghuang\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nHabilidad 1: Eclipse\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.1s por nivel de habilidad)\n\nHabilidad 2: Impacto Oscuro\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nGuiguzi\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nDa Qiao\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Ley del Infinito\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25-50%\n\nDefinitiva: Ojo del Remolino\n\nNuevo efecto:\n\nAgregado: otorga un escudo adicional que anula daño equivalente a (+7% de la salud adicional).\n\nDaño base:\n\nAntes: 600 (+170 por nivel de habilidad) (+72% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+90% de ataque mágico)\n\nYaria\n\nAjustes de atributos\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 600\n\nAhora: 650\n\nPasiva: Ciervo Espiritual\n\nEfecto de ralentización en Forma de Ciervo:\n\nAntes: 30%\n\nAhora: 15-30%\n\nAjustes del aumento de velocidad de movimiento y ralentización de los héroes:\n\nLos efectos de control de masas son una parte muy importante de la experiencia de combate en el Valle de los Héroes. Tomamos en cuenta sus comentarios sobre los efectos de control de masas y unificamos y estandarizamos tanto estos efectos como la progresión de nivel para los héroes de todas las líneas. Además, realizamos otros ajustes a partir de lo que describimos anteriormente.\n\nLínea de choque:\n\nLian Po\n\nAjustes de atributos\n\nHabilidad 2: Impacto Magmático\n\nDaño base:\n\nAntes: 300 (+60 por nivel de habilidad) (+120% de ataque físico adicional)\n\nAhora: 330 (+66 por nivel de habilidad) (+110% de ataque físico adicional)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Golpe Sísmico\n\nRalentización de primer golpe:\n\nAntes: 30%\n\nAhora: 15% (+7.5% por nivel de habilidad)\n\nRalentización de segundo golpe:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nWuyan\n\nAjustes de atributos\n\nHabilidad 1: Tormenta y Estrés\n\nRalentización de ataque básico mejorado:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Martillo de Huracán\n\nDaño base:\n\nAntes: 150 (+75 por nivel de habilidad) (+80% de ataque físico), 40% de daño en el borde\n\nAhora 300 (+150 por nivel de habilidad) (+100% de ataque físico adicional), 50% de daño en el borde\n\nAjustes a mecánica de efecto pasivo:\n\nAntes: el efecto pasivo se activa tras desbloquearse la definitiva\n\nAhora: el efecto pasivo siempre está activo\n\nMi Yue\n\nAjustes de atributos\n\nHabilidad 2: Cadenas Hambrientas\n\nRalentización durante enlace con objetivo:\n\nAntes: 2.5%\n\nAhora: 1.25% (+0.25% por nivel de habilidad)\n\nDefinitiva: Luna Umbría\n\nDaño base:\n\nAntes: 400 (+160 por nivel de habilidad) (+53% de ataque mágico)\n\nAhora: 380 (+190 por nivel de habilidad) (+70% de ataque mágico)\n\nLu Bu\n\nAjustes de atributos\n\nHabilidad 2: Comealmas\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDun\n\nAjustes de atributos\n\nPasiva: Poder Inquebrantable\n\nMecánica de enfriamiento:\n\nAntes: entra en enfriamiento tras activarse\n\nAhora: entra en enfriamiento después de que termina el efecto\n\nEnfriamiento:\n\nAntes: 30s\n\nAhora: 20-25s\n\nHabilidad 1: Corte de Viento\n\nEnfriamiento:\n\nAntes: 7s\n\nAhora: 8s (-0.3s por nivel de habilidad)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Bendición del Vendaval\n\nEscudo:\n\nAntes: 12% de salud máx.\n\nAhora: 500 (+100 por nivel de habilidad) (+12% de salud adicional)\n\nDharma\n\nAjustes de atributos\n\nPasiva: Mantra del Meridiano del Corazón\n\nAumento de defensa física y mágica al usarse habilidades:\n\nAntes: 30-58\n\nAhora: 32-64\n\nRalentización de ataque básico mejorado:\n\nAntes: 30%\n\nAhora: 15-30%\n\nHabilidad 1: Mantra Amorfo\n\nEnfriamiento por uso repetido:\n\nAntes: 1.5s\n\nAhora: 2s (-0.1s por nivel de habilidad)\n\nDaño adicional de patada voladora:\n\nAntes: 20% de salud perdida\n\nAhora: 15% de salud perdida\n\nHabilidad 2: Mantra de Iluminación\n\nRecuperación:\n\nAntes: 50 (+10 por nivel de habilidad) (+3% de salud adicional)\n\nAhora: 70 (+14 por nivel de habilidad) (+3% de salud adicional)\n\nFuzi\n\nAjustes de atributos\n\nPasiva: Sabiduría Antigua\n\nDaño verdadero adicional de ataque básico con 5 acumulaciones de Admonición:\n\nAntes: 75-285\n\nAhora: 100-200 (+30% de ataque físico adicional)\n\nHabilidad 1: Castigo Corporal\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+80% de ataque físico)\n\nAhora: 320 (+64 por nivel de habilidad) (+100% de ataque físico adicional)\n\nHabilidad 2: Intuición\n\nRalentización al recibir daño:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nDefinitiva: Castigo Corporal\n\nAntes: 400 (+200 por nivel de habilidad) (+120% de ataque físico)\n\nAhora: 600 (+300 por nivel de habilidad) (+200% de ataque físico adicional)\n\nMulan\n\nAjustes de atributos\n\nHabilidad 2 de las espadas gemelas: Vals de la Daga\n\nDaño de camino:\n\nAntes: 200 (+25 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 360 (+72 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 110 (+12 por nivel de habilidad) (+40% de ataque físico)\n\nAhora: 160 (+32 por nivel de habilidad) (+50% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2 de la espada pesada: Ráfaga de Cuchillas\n\nDaño base:\n\nAntes: 130 (+20 por nivel de habilidad) (+68% de ataque físico)\n\nAhora: 280 (+56 por nivel de habilidad) (+75% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nYang Jian\n\nAjustes de atributos\n\nHabilidad 2: Desilusión Vana\n\nDaño verdadero adicional de ataque básico tras impacto:\n\nAntes: 80 (+40 por nivel de habilidad) (+35% de ataque físico)\n\nAhora: 185 (+37 por nivel de habilidad) (+60% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Vista de Origen\n\nEnfriamiento:\n\nAntes: 22s (-3s por nivel de habilidad)\n\nAhora: 20s (-2s por nivel de habilidad)\n\nKaizer\n\nAjustes de atributos\n\nHabilidad 1: Marca del Vórtice\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nRalentización de primer objetivo:\n\nAntes: 80%\n\nAhora: ralentización extrema\n\nHabilidad 2: Tempestad de Espadas\n\nDaño de impulso adicional:\n\nAntes: 125 (+25 por nivel de habilidad) (+25% de ataque físico adicional)\n\nAhora: 125 (+25 por nivel de habilidad) (+32% de ataque físico adicional)\n\nDefinitiva: Guerrero Invencible\n\nDaño prolongado:\n\nAntes: 50 (+25 por nivel de habilidad) (+13% de ataque físico adicional)\n\nAhora: 50 (+25 por nivel de habilidad) (+16% de ataque físico adicional)\n\nBiron\n\nAjustes de atributos\n\nPasiva: Carroza Intrépida\n\nDaño de ataque básico adicional con 30 o más de energía:\n\nAntes: 50-106\n\nAhora: 40-80 (+12% de ataque físico adicional)\n\nRecuperación de energía de ataque básico:\n\nAntes: 7\n\nAhora: 5-10\n\nRecuperación de energía de habilidad:\n\nAntes: 10\n\nAhora: 8-16\n\nHabilidad 1: Carga Electrizante\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 80 (+30 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 260 (+52 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño mejorado:\n\nAntes: 120 (+45 por nivel de habilidad) (+150% de ataque físico)\n\nAhora: 290 (+78 por nivel de habilidad) (+150% de ataque físico adicional)\n\nRecuperación:\n\nAntes: 30 (+6 por nivel de habilidad) (+16% de ataque físico)\n\nAhora: 80 (+16 por nivel de habilidad) (+1% de salud adicional)\n\nRecuperación mejorada:\n\nAntes: 60 (+12 por nivel de habilidad) (+32% de ataque físico)\n\nAhora: 160 (+32 por nivel de habilidad) (+2% de salud adicional)\n\nHabilidad 2: Golpe de Tormenta\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Supresión de Campos de Fuerza\n\nDaño base:\n\nAntes: 250 (+125 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 450 (+210 por nivel de habilidad) (+110% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nDaño mejorado:\n\nAntes: 325 (+160 por nivel de habilidad) (+140% de ataque físico)\n\nAhora: 600 (+300 por nivel de habilidad) (+150% de ataque físico adicional)\n\nDaño de ondas eléctricas:\n\nAntes: 70 (+35 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 200 (+100 por nivel de habilidad) (+70% de ataque físico adicional)\n\nRobo de velocidad de movimiento:\n\nAntes: 20 (+15 por nivel de habilidad)\n\nAhora: 25 (+12.5 por nivel de habilidad)\n\nLi Xin\n\nAjustes de atributos\n\nHabilidad 1 de la forma normal: Impulso Relámpago\n\nEnfriamiento:\n\nAntes: 8s (-1s por nivel de habilidad)\n\nAhora: 7s (-0.8s por nivel de habilidad)\n\nHabilidad 2 de la forma normal: Ola del Caos\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+100% de ataque físico)\n\nAhora: 300 (+60 por nivel de habilidad) (+100% de ataque físico)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 1 de la forma vengativa: Fervor Justo\n\nRecuperación de salud durante carga:\n\nAntes: 50 (+20 por nivel de habilidad)\n\nAhora: 65 (+13 por nivel de habilidad) (+1% de salud adicional)\n\nHabilidad 2 de la forma vengativa: Grieta Abismal\n\nEnfriamiento:\n\nAntes: 8s (-0.6s por nivel de habilidad)\n\nAhora: 6.5s (-0.3s por nivel de habilidad)\n\nSalud recuperada con ataques básicos a héroes con corte:\n\nAntes: 55 (+10 por nivel de habilidad)\n\nAhora: 55 (+10 por nivel de habilidad) (+0.75% de salud adicional)\n\nHabilidad 2 de la forma dominante: Ráfaga de Cuchillas\n\nRecuperación:\n\nAntes: 30 (+5 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 120 (+24 por nivel de habilidad) (+1.5% de salud adicional)\n\nSun Ce\n\nAjustes de atributos\n\nPasiva: Marea Embravecida\n\nAumento de defensa física por acumulación de impasible:\n\nAntes: 20-48\n\nAhora: 16-32\n\nHabilidad 2: Tifón\n\nMecánica eliminada:\n\nEliminado: daño adicional a monstruos.\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nAllain\n\nAjustes de atributos\n\nHabilidad 2: Destello Lunar\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nCharlotte\n\nAjustes de atributos\n\nPasiva: SPLASH GRADATION\n\nReducción de daño:\n\nAntes: 35%\n\nAhora: 21-35%\n\nRalentización:\n\nAntes: 20%\n\nAhora: 10-20%\n\nHabilidad 2: SPLASH FOUNT\n\nRecuperación de salud:\n\nAntes: 27 (+5 por nivel de habilidad) (+15% de ataque físico)\n\nAhora: 27 (+5 por nivel de habilidad) (+1% de salud adicional)\n\nDefinitiva: POWER GRADATION\n\nDaño base:\n\nAntes: 150 (+100 por nivel de habilidad) (+70% de ataque físico)\n\nAhora: 320 (+160 por nivel de habilidad) (+75% de ataque físico adicional)\n\nReducción de daño durante el uso:\n\nAntes: 35%\n\nAhora: 21-35% (aumenta con el nivel de héroe)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nAta\n\nAjustes de atributos\n\nHabilidad 2: Ancla Marina\n\nRalentización:\n\nAntes: 60%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nLínea central:\n\nZhou Yu\n\nAjustes de atributos\n\nPasiva: Resplandor\n\nRalentización de objetivo de Resplandor:\n\nAntes: 30%\n\nAhora: 15-30%\n\nHabilidad 1: Fuego Imparable\n\nAumento de velocidad de movimiento para compañeros de equipo enárea de viento:\n\nAntes: 10%\n\nAhora: 5% (+1% por nivel de habilidad), el doble para Zhou Yu\n\nRalentización de enemigos en el área de viento:\n\nAntes: 20%\n\nAhora: 10% (+2% por nivel de habilidad)\n\nHabilidad 2: Rayo Abrasador\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+34% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nShi\n\nAjustes de atributos\n\nHabilidad 1: Huella de Seda\n\nDaño base:\n\nAntes: 120 (+24 por nivel de habilidad) (+18% de ataque mágico)\n\nAhora: 120 (+24 por nivel de habilidad) (+24% de ataque mágico)\n\nHabilidad 2: Belleza de Seda\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nCazadores:\n\nArke\n\nAjustes de atributos\n\nHabilidad 2: Intocable\n\nDaño base:\n\nAntes: 270 (+36 por nivel de habilidad) (+90% de ataque físico adicional)\n\nAhora: 270 (+54 por nivel de habilidad) (+85% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDian Wei\n\nAjustes de atributos\n\nHabilidad 2: Frenesí\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Salto de Furia\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+15% por nivel de habilidad)\n\nMusashi\n\nAjustes de atributos\n\nPasiva: Niten Ichiryuu\n\nDaño adicional con 1 de vigor a objetivos con más del 50% de salud:\n\nAntes: 50-134 (+35% de ataque físico)\n\nAhora: 120-240 (+35% de ataque físico adicional)\n\nDaño adicional con 1 de vigor a objetivos con menos del 50% de salud:\n\nAntes: 40-80 (+12% de ataque físico adicional) (+6% de salud perdida)\n\nAhora: 45-90 (+15% de ataque físico adicional) (+6% de la salud perdida)\n\nHabilidad 1: Corte Iluminador\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: Velocidad Extrema\n\nEnfriamiento:\n\nAntes: 9s (-0.4s por nivel de habilidad)\n\nAhora: 10s (-0.4s por nivel de habilidad)\n\nSima Yi\n\nAjustes de atributos\n\nHabilidad 1: Punzada Sombría\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Tierras Baldías\n\nEnfriamiento\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nDuración del efecto de silencio\n\nAntes: 1s\n\nAhora: 0.75s\n\nDaño base\n\nAntes: 300 (+40 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+35% de ataque mágico)\n\nTasa de conversión de daño del efecto pasivo\n\nAntes: 50%\n\nAhora: 60%\n\nDefinitiva: La Muerte Desciende\n\nDaño base\n\nAntes: 700 (+175 por nivel de habilidad) (+100% de ataque mágico)\n\nAhora: 600 (+300 por nivel de habilidad) (+120% de ataque mágico)\n\nLuna\n\nAjustes de atributos\n\nHabilidad 1: Tajo de Media Luna\n\nDaño base:\n\nAntes: 400 (+90 por nivel de habilidad) (+60% de ataque mágico)\n\nAhora: 450 (+90 por nivel de habilidad) (+70% de ataque mágico)\n\nHabilidad 2: Puñalada Abrasadora\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nNakoruru\n\nAjustes de atributos\n\nHabilidad 1: AMUBE YATORO\n\nDaño base:\n\nAntes: 350 (+50 por nivel de habilidad) (+155% de ataque físico adicional)\n\nAhora: 360 (+72 por nivel de habilidad) (+140% de ataque físico adicional)\n\nHabilidad 2: RERA MUTSUBE\n\nEnfriamiento:\n\nAntes: 5s\n\nAhora: 5s (-0.2s por nivel de habilidad)\n\nDefinitiva: KAMUI MUTSUBE\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nUkyo Tachibana\n\nAjustes de atributos\n\nHabilidad 1: CONCEALED SABRE SWALLOW SWIPE\n\nEnfriamiento:\n\nAntes: 7s (-0.2s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nHabilidad 2: CONCEALED SABRE HEAVENLY HACK\n\nDaño base:\n\nAntes: 300 (+50 por nivel de habilidad) (+180% de ataque físico)\n\nAhora: 580 (+116 por nivel de habilidad) (+190% de ataque físico adicional)\n\nDefinitiva: CONCEALED SABRE SNOWFALL SLASH\n\nEnfriamiento:\n\nAntes: 12s (-0.5s por nivel de habilidad)\n\nAhora: 12.5s (-1.25s por nivel de habilidad)\n\nDaño base:\n\nAntes: 150 (+60 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 210 (+105 por nivel de habilidad) (+65% de ataque físico adicional)\n\nRecuperación de salud:\n\nAntes: 120 (+80 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 300 (+150 por nivel de habilidad) (+4.5% de salud adicional)\n\nPei\n\nAjustes de atributos\n\nHabilidad 1 de la forma humana: Postura de Golpeo\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva de Forma Humana: Forma de Tigre\n\nAumento de velocidad de movimiento al adoptar forma de tigre:\n\nAntes: 30%\n\nAhora: 15% (+5% por nivel de habilidad)\n\nDefinitiva de Forma de Tigre: Forma Humana\n\nAumento de velocidad de movimiento al cambiar a la forma humana.\n\nAntes: 30%\n\nAhora: 15% (+5% por nivel de habilidad)\n\nCirrus\n\nAjustes de atributos\n\nHabilidad 2: Viento Cortante\n\nRalentización:\n\nAntes: 20% (+4% por nivel de habilidad)\n\nAhora: 12.5% (+2.5% por nivel de habilidad)\n\nAugran\n\nPasiva: Resonancia de Almas\n\nDaño físico de Resonancia de Almas:\n\nAntes: 45%\n\nAhora: 50%\n\nHabilidad 1: Vía de Paso\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+100% de ataque físico adicional)\n\nAhora: 280 (+56 por nivel de habilidad) (+95% de ataque físico adicional)\n\nRalentización:\n\nAntes: 30%\n\nAhora: 15% (+3% por nivel de habilidad)\n\nHabilidad 2: Precipicio de la Muerte\n\nDaño base:\n\nAntes: 225 (+45 por nivel de habilidad) (+80% de ataque físico adicional)\n\nAhora: 200 (+40 por nivel de habilidad) (+60% de ataque físico adicional)\n\nDaño al tocar la Barrera de Vida y Muerte:\n\nAntes: 160 (+32 por nivel de habilidad) (+60% de ataque físico adicional)\n\nAhora: 140 (+28 por nivel de habilidad) (+45% de ataque físico adicional)\n\nYao\n\nAjustes de atributos\n\nHabilidad 2: Ráfaga Estelar\n\nEnfriamiento:\n\nAntes: 7s (-0.2s por nivel de habilidad)\n\nAhora: 7s (-0.3s por nivel de habilidad)\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 180 (+36 por nivel de habilidad) (+70% de ataque físico adicional)\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 1 mejorada: Brillo: Corte de Luz Estelar\n\nAumento de velocidad de ataque:\n\nAntes: 30% (+10% por nivel de habilidad)\n\nAhora: 40% (+8% por nivel de habilidad)\n\nHabilidad 2 mejorada: Brillo: Ráfaga Estelar\n\nAjuste: igual que Ráfaga Estelar\n\nDefinitiva mejorada: Brillo: Regresa al Polvo\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25% (+12.5% por nivel de habilidad)\n\nLam\n\nAjustes de atributos\n\nPasiva: Cazador\n\nTasa de daño verdadero adicional:\n\nAntes: 15%\n\nAhora: 7.5-15%\n\nHabilidad 1: Rompeolas\n\nAumento de velocidad de movimiento durante sumersión:\n\nAntes: 60\n\nAhora: 40 (+8 por nivel de habilidad)\n\nRalentización de objetivo al usarse sumersión por segunda vez:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nHabilidad 2: División Espacial\n\nEnfriamiento:\n\nAntes: 6.5s (-0.3s por nivel de habilidad)\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nReducción de enfriamiento de habilidad 2 de ataque básico mejorado:\n\nAntes: 20%\n\nAhora: 10% (+2% por nivel de habilidad)\n\nReducción de enfriamiento de habilidad 1 al usarla durante sumersión:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDefinitiva: Muerte Desde lo Profundo\n\nDaño base:\n\nAntes: 550 (+275 por nivel de habilidad) (+170% de ataque físico adicional)\n\nAhora: 520 (+260 por nivel de habilidad) (+180% de ataque físico adicional)\n\nMerodeadores:\n\nZhuangzi\n\nAjustes de atributos\n\nAtributos base\n\nRecuperación/5s:\n\nAntes: 52 (+3.94 por nivel de héroe)\n\nAhora: 78 (+4.51 por nivel de héroe)\n\nHabilidad 1: Caleidoscopio\n\nRalentización:\n\nAntes: 50%\n\nAhora: 30% (+6% por nivel de habilidad)\n\nZhang Fei\n\nAjustes de atributos\n\nPasiva: Potencial Oscuro\n\nRalentización:\n\nAntes: 50%\n\nAhora: 25-50%\n\nHabilidad 1: Dominio Prohibido\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nHabilidad 1 tras la transformación: Masacre Frenética\n\nEnfriamiento:\n\nAntes: 6s\n\nAhora: 6s (-0.2s por nivel de habilidad)\n\nKui\n\nAjustes de atributos\n\nAtributos base\n\nRecuperación/5s:\n\nAntes: 53 (+3.14 por nivel de héroe)\n\nAhora: 79 (+4.59 por nivel de héroe)\n\nHabilidad 1: ¡Mortales!\n\nRalentización:\n\nAntes: 30% durante 2s\n\nAhora: 15% (+3% por nivel de habilidad) durante 1.5s\n\nRalentización adicional de círculo interno:\n\nAntes: 30% durante 1s\n\nAhora: 15% (+3% por nivel de habilidad) durante 1.5s\n\nDefinitiva: Al Vacío\n\nEscudo:\n\nAntes: 60 (+11 por nivel de habilidad) (+6.75% de ataque mágico)\n\nAhora: 450 (+90 por nivel de habilidad) (+1% de salud adicional)\n\nDyadia\n\nAjustes de atributos\n\nPasiva: Ataque Melódico\n\nCambios de calidad de vida:\n\nOptimizado: el efecto especial ahora muestra el golpe del enemigo. Si el objetivo estáfuera del alcance de ataque, Dyadia deja de moverse de inmediato.\n\nHabilidad 2: Adiós Amargo\n\nRalentización cuando los objetivos se acercan entre ellos:\n\nAntes: 50%\n\nAhora: 25% (+5% por nivel de habilidad)\n\nDuración de la inmovilización:\n\nAntes: 1s\n\nAhora: 0.75s\n\nOptimización de descripción de habilidad de héroe:\n\n\"90% de ralentización\" se actualizó a \"ralentización extrema\".\n\nLam: definitiva\n\nLady Sun: habilidad 2\n\nConsorte Yu: definitiva\n\nShouyue: habilidad 2\n\nKongming: habilidad 2\n\nPríncipe de Lanling: habilidad 2\n\nLi Bai: habilidad 2\n\nKaizer: habilidad 1\n\nSun Bin: definitiva\n\nDonghuang: habilidad 2\n\nMai Shiranui: habilidad 2\n\nMulan: Pasiva\n\nPei: ataque básico mejorado de forma de tigre\n\nAjustes de ralentización de equipamiento:\n\nGolpeador del Sol\n\nEliminado: pasiva - Despedazar\n\nAtaque físico:\n\nAntes: 20\n\nAhora: 25\n\nHacha del Tormento\n\nEliminado: pasiva - Despedazar\n\nPerforación física de pasiva - Cercenar:\n\nAntes: 68-180\n\nAhora: 90-180\n\nCielo Puro\n\nRalentización de pasiva - Despedazar:\n\nAntes: 30%\n\nAhora: 15-30%\n\nDomo Celestial\n\nRalentización de pasiva - Despedazar:\n\nAntes: 30%\n\nAhora: 15-30%\n\nAliento Congelado\n\nRalentización de pasiva - Criogenia:\n\nAntes: 20%\n\nAhora: 15-30%\n\nDuración de la ralentización de pasiva - Criogenia:\n\nAntes: 2s\n\nAhora: 1.5s\n\nDaño mágico de pasiva - Congelación:\n\nAntes: 120-400\n\nAhora: 100–200 (+20% de ataque mágico)\n\nCarga Gélida\n\nRalentización de activa - Impacto:\n\nAntes: 50%\n\nAhora: 25-50%\n\nDaño de área de activa - Impacto:\n\nAntes: 60-200\n\nAhora: 100-200\n\nInvierno\n\nOptimización de descripción de efecto de ralentización de activa - Impacto:\n\nAntes: 90%\n\nAhora: ralentización extrema\n\nDaño de área de activa - Impacto:\n\nAntes: 60-200\n\nAhora: 100-200\n\nPremonición Siniestra\n\nPrecio:\n\nAntes: 2180\n\nAhora: 2150\n\nRalentización de pasiva de pasiva- Acero Frío:\n\nAntes: 10%\n\nAhora: 7.5-15%\n\nEscudo Glacial\n\nRalentización de pasiva - Impacto de Escarcha:\n\nAntes: 30%\n\nAhora: 15-30%\n\nDaño de área de pasiva - Impacto de Escarcha:\n\nAntes: 100-240\n\nAhora: 130-260\n\nAbrazo Escarchado\n\nRalentización de pasiva - Salvajismo:\n\nAntes: 30%, 20% en forma a distancia\n\nAhora: 15-30%, 50% menos en forma a distancia\n\nDaño adicional de pasiva - Salvajismo:\n\nAntes: 140-420\n\nAhora: 210-420\n\nSombra Carmesí: Resplandor\n\nSalud máxima:\n\nAntes: 1200\n\nAhora: 1000\n\nAumento de salud máx. de pasiva - Recompensa:\n\nAntes: 300-600\n\nAhora: 400-800\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 32-60\n\nAhora: 25-50\n\nEnfriamiento de activa - Dimensión de Espejos:\n\nAntes: 60s\n\nAhora: 75s\n\nGuardián: Resplandor\n\nMismos ajustes que a Sombra Carmesí: Resplandor\n\nOtros ajustes de equipamiento:\n\nRompedías\n\nVelocidad de ataque:\n\nAntes: 35%\n\nAhora: 30%\n\nSombra Carmesí\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 20-40\n\nAhora: 15-30\n\nGuardián\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 20-40\n\nAhora: 15-30\n\nSombra Carmesí: Redención\n\nSalud máxima:\n\nAntes: 1200\n\nAhora: 1000\n\nAumento de salud máx. de pasiva - Recompensa:\n\nAntes: 300-600\n\nAhora: 400-800\n\nAumento del atributo de ataque principal de pasiva - Recompensa:\n\nAntes: 32-60\n\nAhora: 25-50\n\nSombra Carmesí: Manantial Estelar\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nSombra Carmesí: Aullido\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Redención\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Manantial Estelar\n\nMismos ajustes que a Sombra Carmesí: Redención\n\nGuardián: Aullido\n\nMismos ajustes que a Sombra Carmesí: Redención"
       }
     }
   ],
@@ -3057,64 +3329,6 @@
       }
     }
   ],
-  "Zhuangzi": [
-    {
-      "patch": {
-        "id": "b7d27861a56f0a4100aa8d4a7dccfeafa32c",
-        "title": "30/07: notas del parche de la temporada 15.a",
-        "title_es": "30/07: notas del parche de la temporada 15.a",
-        "pub_timestamp": "1785319200"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Zhuangzi",
-        "name": "Zhuangzi",
-        "changesText": "Atributos ajustados\n\nSe ajustó el efecto de habilidad\n\nDefinitiva: Efecto Mariposa\n\nDuración de la inmunidad al control de masas y del escudo:\n\nAntes: 2s\n\nAhora: 1.5s\n\nEscudo:\n\nAntes: 700 (+350 por nivel de habilidad) (+13% de salud adicional)\n\nAhora: 600 (+300 por nivel de habilidad) (+12% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "13cd3064a8b22a4007a8eb8aec9171473035",
-        "title": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
-        "title_es": "17/06: Anuncio de actualización de la T15: ¡Fortuna y Aventuras!",
-        "pub_timestamp": "1781604000"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Zhuangzi",
-        "name": "Zhuangzi",
-        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nPasiva: Voluntad de la Naturaleza\n\nNuevo efecto:\n\nCada 6 segundos, entra automáticamente a un Mundo Onírico y obtiene una recuperación de salud adicional de 40-80 (+0.6% de salud adicional).\n\nHabilidad 2: A Dormir\n\nEnfriamiento\n\nAntes: 5s (-0.4s por nivel de habilidad)\n\nAhora: 4.5s (-0.18s por nivel de habilidad)\n\nDaño base\n\nAntes: 250 (+70 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nDaño de acumulación:\n\nAntes: 125 (+35 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)"
-      }
-    },
-    {
-      "patch": {
-        "id": "3ff56618a3579a4518aa57fa3fce28cae6cb",
-        "title": "Anuncio de actualización del servidor-15/05",
-        "title_es": "Anuncio de actualización del servidor-15/05",
-        "pub_timestamp": "1747216800"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Zhuangzi",
-        "name": "Zhuangzi",
-        "changesText": "Mejoras en los atributos\n\nMejoramos el escudo de la definitiva\n\nDefinitiva: Efecto Mariposa\n\nEscudo:\n\nAntes: 500 (+250 por nivel de habilidad) (+12% de salud adicional)\n\nAhora: 700 (+350 por nivel de habilidad) (+13% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "3bc85e39aa49aa4821a9a0eac925eb154b61",
-        "title": "Anuncio de actualización del servidor-25 de julio",
-        "title_es": "Anuncio de actualización del servidor-25 de julio",
-        "pub_timestamp": "1721836800"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Zhuangzi",
-        "name": "Zhuangzi",
-        "changesText": "Se redujo el enfriamiento de su definitiva y se potenció su escudo.\n\nEl intervalo entre cada uso de la definitiva de Zhuangzi era demasiado largo. Sin mencionar que, a menudo, sus compañeros de equipo pasaban por alto su escudo. Al potenciar el escudo, buscamos que Zhuangzi fuese útil aunque no pudiese purificar los controles de masas de sus compañeros de equipo.\n\nHabilidad 2: A Dormir\n\nLa pasiva de la habilidad 2 se activa:\n\nAntes: justo después de aprender la habilidad 2.\n\nAhora: junto con su pasiva, Voluntad de la Naturaleza.\n\nEnfriamiento:\n\nAntes: 6s (-0.6s por nivel de habilidad)\n\nAhora: 5s (-0.4s por nivel de habilidad)\n\nDefinitiva: Efecto Mariposa\n\nEnfriamiento:\n\nAntes: 70s (-5s por nivel de habilidad)\n\nAhora: 60s (-5s por nivel de habilidad)\n\nEscudos otorgados a los compañeros de equipo:\n\nAntes: 450 (+350 por nivel de habilidad)\n\nAhora: 500 (+250 por nivel de habilidad) (+12% de la salud adicional de Zhuangzi)\n\nAtributos potenciados"
-      }
-    }
-  ],
   "Devara": [
     {
       "patch": {
@@ -3522,64 +3736,6 @@
         "displayName": "Sun Bin",
         "name": "Sun Bin",
         "changesText": "Aumentamos la velocidad de su movimiento base.\n\nAtributos base:\n\nVelocidad de movimiento base:\n\nAntes: 350\n\nAhora: 360\n\nAtributos potenciados"
-      }
-    }
-  ],
-  "Liu Bei": [
-    {
-      "patch": {
-        "id": "4f810c6fabb8ba4b52aa579ad633f8996b0d",
-        "title": "Anuncio de actualización del servidor-02/07",
-        "title_es": "Anuncio de actualización del servidor-02/07",
-        "pub_timestamp": "1782900000"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Liu Bei",
-        "name": "Liu Bei",
-        "changesText": "Atributos ajustados\n\nSe ajustó el efecto de habilidad\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nAntes: 130 (+26 por nivel de habilidad) (+25% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+22% de ataque físico)\n\nDefinitiva: Corazones y Mentes\n\nEscudo\n\nAntes: 1000 (+500 por nivel de habilidad) (+18% de salud adicional)\n\nAhora: 1000 (+500 por nivel de habilidad) (+15% de salud adicional)"
-      }
-    },
-    {
-      "patch": {
-        "id": "8d0c7695abe57a4eb0aa4a5aa9b014c48f93",
-        "title": "Anuncio de actualización del servidor-30/10",
-        "title_es": "Anuncio de actualización del servidor-30/10",
-        "pub_timestamp": "1761732000"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Liu Bei",
-        "name": "Liu Bei",
-        "changesText": "Atributos potenciados\n\nAumento del daño de habilidad\n\nPasiva: Proyectiles Reforzados\n\nPerforación física:\n\nAntes: 3-11\n\nAhora: 5-10\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nSebelum: 120 (+24 setiap level skill) (+25% Serangan Fizikal)\n\nAhora: 130 (+26 por nivel de habilidad) (+25% de ataque físico)\n\nHabilidad 2: Líder de la Carga\n\nEnfriamiento:\n\nAntes: 9s (-0.4s por nivel de habilidad)\n\nAhora: 8s (-0.3s por nivel de habilidad)"
-      }
-    },
-    {
-      "patch": {
-        "id": "cec6be85a5c0fa46e7a9e17a400119102519",
-        "title": "Anuncio de actualización del servidor-12 de diciembre",
-        "title_es": "Anuncio de actualización del servidor-12 de diciembre",
-        "pub_timestamp": "1733846400"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Liu Bei",
-        "name": "Liu Bei",
-        "changesText": "Mejoras en los atributos\n\nSe aumentó el alcance de AB. Se redujo el ENF de la habilidad 1 en el juego temprano.\n\nLa escopeta de Liu Bei es más eficaz a corta distancia, y la habilidad 1 es su principal fuente de daño y movilidad. Por lo tanto, redujimos su enfriamiento en el juego temprano para que pueda subir de nivel con más eficacia. También aumentamos el alcance de su escopeta para que tenga mejor cobertura a media distancia.\n\nAtaque básico\n\nAlcance de ataque:\n\nAntes: 570\n\nAhora: 600\n\nHabilidad 1: Disparo Doble\n\nEnfriamiento:\n\nAntes: 8s (-0.4s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nNueva mecánica de ataque básico mejorado:\n\nProtección contra interrupciones (evita perder daño a causa de efectos de control de masas breves)\n\nAlcance de ataque básico mejorado:\n\nAntes: 570\n\nAhora: 600"
-      }
-    },
-    {
-      "patch": {
-        "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
-        "title": "Anuncio de actualización del servidor-5 de septiembre",
-        "title_es": "Anuncio de actualización del servidor-5 de septiembre",
-        "pub_timestamp": "1725379200"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Liu Bei",
-        "name": "Liu Bei",
-        "changesText": "Se aumentaron el ataque y el escudo de la definitiva.\n\nEvita hacer el mal, sin importar cuán pequeño sea, y no dejes de hacer el bien, por mínimo que parezca.\n\nDefinitiva: Corazones y Mentes\n\nEscudo:\n\nAntes: 1000 (+500 por nivel de habilidad)\n\nAhora: 1000 (+500 por nivel de habilidad) (+18% de salud adicional)\n\nAumento de ataque:\n\nAntes: 70 (+35 por nivel de habilidad)\n\nAhora: 100 (+50 por nivel de habilidad)\n\nAtributos potenciados"
       }
     }
   ],
@@ -4060,78 +4216,6 @@
         "displayName": "Allain",
         "name": "Allain",
         "changesText": "Se aumentó el intervalo de los ataques básicos y se redujo el efecto de escudo de la definitiva.\n\nEl ataque básico continuo de Allain y su capacidad de contraatacar con la definitiva lo han convertido en un rival poderoso en la línea de choque y en las peleas en equipo. Atenuamos sus atributos ligeramente para que otros héroes tengan más oportunidad contra él.\n\nAtaque básico\n\nIntervalo de ataque:\n\nAntes: 0.6s\n\nAhora: 0.7s\n\nHabilidad 1: Eliminación Meteórica\n\nMejoras de jugabilidad:\n\nSe mejoró el efecto de sacudida de la habilidad 1 y la compatibilidad con la acción de corte ascendente.\n\nDefinitiva: Muerte al Atardecer\n\nEscudo base otorgado a Allain y a los compañeros de equipo:\n\nAntes: 540 (+270 por nivel de habilidad) (+120% de ataque físico)\n\nAhora: 450 (+225 por nivel de habilidad) (+100% de ataque físico)\n\nAtributos potenciados"
-      }
-    }
-  ],
-  "Angela": [
-    {
-      "patch": {
-        "id": "78abe309a9c08a41c4a972fa9bf86d1ecda5",
-        "title": "Anuncio de actualización del servidor-29/04",
-        "title_es": "Anuncio de actualización del servidor-29/04",
-        "pub_timestamp": "1777370400"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Angela",
-        "name": "Angela",
-        "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Andanada Abrasadora\n\nDaño base:\n\nAntes: 270 (+40 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)"
-      }
-    },
-    {
-      "patch": {
-        "id": "fb5d7a07ac8c0a4ed4a9891a1e44769e6511",
-        "title": "Anuncio de actualización del servidor-08/01",
-        "title_es": "Anuncio de actualización del servidor-08/01",
-        "pub_timestamp": "1767780000"
-      },
-      "category": "nerf",
-      "hero": {
-        "displayName": "Angela",
-        "name": "Angela",
-        "changesText": "Atributos debilitados\n\nCosto de maná de la definitiva: 100 → 90"
-      }
-    },
-    {
-      "patch": {
-        "id": "a8a70caaa806da4dfbaae72a0275bab01e79",
-        "title": "Anuncio de actualización del servidor-27/11",
-        "title_es": "Anuncio de actualización del servidor-27/11",
-        "pub_timestamp": "1764151200"
-      },
-      "category": "buff",
-      "hero": {
-        "displayName": "Angela",
-        "name": "Angela",
-        "changesText": "Atributos potenciados\n\nReducción del enfriamiento de las habilidades\n\nHabilidad 1: Andanada Abrasadora\n\nEnfriamiento:\n\nAntes: 6s (-0.2s por nivel de habilidad)\n\nAhora: 5s (-0.2s por nivel de habilidad)"
-      }
-    },
-    {
-      "patch": {
-        "id": "7d4b2d97aa635a40eaaa8f5a6c072f5906e0",
-        "title": "Anuncio de actualización del servidor-24 de enero",
-        "title_es": "Anuncio de actualización del servidor-24 de enero",
-        "pub_timestamp": "1737648000"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Angela",
-        "name": "Angela",
-        "changesText": "Cambios de calidad de vida\n\nSe mejoró el indicador de la habilidad 1.\n\nHabilidad 1: Andanada Abrasadora\n\nIndicador optimizado:\n\nEl indicador ahora muestra las trayectorias de vuelo y las intersecciones de cada bola de fuego."
-      }
-    },
-    {
-      "patch": {
-        "id": "162be502a8019a4f67a86b5a9dd505d0c940",
-        "title": "Anuncio de actualización del servidor-22 de agosto",
-        "title_es": "Anuncio de actualización del servidor-22 de agosto",
-        "pub_timestamp": "1724169600"
-      },
-      "category": "adjusted",
-      "hero": {
-        "displayName": "Angela",
-        "name": "Angela",
-        "changesText": "Se aumentó el enfriamiento de la definitiva en el juego temprano y medio.\n\n\"Angela tiene un daño de ráfaga poderoso, y los enfriamientos de sus habilidades son relativamente cortos. Esto le permite usar combos de habilidad para aniquilar a sus oponentes con frecuencia. Aumentamos el tiempo de enfriamiento de su definitiva en el juego temprano y medio para disminuir un poco su ritmo durante estas etapas\".\n\nDefinitiva - Brillo Resplandeciente:\n\nEnfriamiento:\n\nAntes: 20s\n\nAhora: 25s (-2.5s por nivel de habilidad)\n\nAtributos debilitados"
       }
     }
   ],

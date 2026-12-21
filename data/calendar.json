@@ -1,6 +1,51 @@
 {
   "patches": [
     {
+      "id": "860101f4aad85a4d1da9dceab509e4ec8953",
+      "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+      "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
+      "pub_timestamp": "1797847200",
+      "category": "new_patch",
+      "heroChanges": [
+        {
+          "displayName": "Dun",
+          "name": "Dun",
+          "changesText": "Mejoras de calidad\n\nHabilidad 1: Corte de Viento\n\nDaño base:\n\nAntes: 350-700 (+120% de ataque físico adicional)\n\nAhora: 220-440 (+55% de ataque físico adicional), con una segunda fase que inflige un 10% de la salud máx. del héroe enemigo como daño de colisión adicional (inflige un 10% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nHabilidad 2: Bendición del Vendaval\n\nReducción de enfriamiento de Espada Rebelde:\n\nAntes: 1s\n\nAhora: 4% (+0.8% por nivel de habilidad)\n\nDefinitiva: Espada Rebelde\n\nEnfriamiento:\n\nAntes: 16s (-1.5s por nivel de habilidad)\n\nAhora: 15s (-1.5s por nivel de habilidad)\n\nDaño base de la fase 1:\n\nAntes: 360-720 (+10% de salud adicional)\n\nAhora: 370-740 (+100% de ataque físico adicional) +7.5% de la salud máx. del héroe enemigo como daño de colisión (inflige un 7.5% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nDaño base de la fase 2:\n\nAntes: 360-720 (+10% de salud adicional)\n\nAhora: 370-740 (+100% de ataque físico adicional) +5% de la salud máx. del héroe enemigo como daño de colisión (inflige un 5% de su propia salud máx. como daño de colisión a las unidades que no sean héroes)\n\nDuración del aturdimiento de la fase 1:\n\nAntes: 1s\n\nAhora: 0.75s\n\nLevantamiento de la fase 2 (nuevo): 0.5s\n\nAlcance:\n\nAntes: 800\n\nAhora: 900\n\nAjustes del efecto de la fase 2:\n\nEn la fase 2, Dun puede desplazarse hacia la hoja-cadena o recuperarla con un toque rápido, lo que inflige daño y lanza por los aires a los enemigos dentro del alcance. Cuando Dun se desplace hacia la hoja-cadena, usa la rueda para controlar su movimiento.",
+          "lane": null
+        },
+        {
+          "displayName": "Feyd",
+          "name": "Feyd",
+          "changesText": "Mejoras de calidad\n\nPasiva: Carro de Jade - Vista Aérea\n\nSe agregó un umbral de ejecución por jadificación para las unidades que no sean héroes, además de una bonificación de velocidad de movimiento al desplazarse por los muros.\n\nUmbral de ejecución de unidades no heroicas:\n\nNuevo: 500-1000 de salud (aumenta con el nivel del héroe)\n\nHabilidad 1: Caza de Jade - Contraataque\n\nRecuperación del ataque básico cuerpo a cuerpo mejorado:\n\nAntes: 155 (+31 por nivel de habilidad) (+1.5% de salud adicional)\n\nAhora: 145 (+29 por nivel de habilidad) (+1.5% de salud adicional)\n\nEnfriamiento\n\nAntes: 6.5s (-0.3s por nivel de habilidad)\n\nAhora: 7.5s (-0.3s por nivel de habilidad)\n\nDefinitiva: Sello de Jade Reforzado\n\nDaño de barrido:\n\nAntes: 240 (+120 por nivel de habilidad) (+70% de ataque físico adicional)\n\nAhora: 270 (+135 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño por impacto de Corte de Jade Reforzado:\n\nAntes: 140 (+70 por nivel de habilidad) (+45% de ataque físico adicional)\n\nAhora: 160 (+80 por nivel de habilidad) (+50% de ataque físico adicional)\n\nEnfriamiento\n\nAntes: 20s\n\nAhora: 25s (-2.5s por nivel de habilidad)",
+          "lane": null
+        },
+        {
+          "displayName": "Zhuangzi",
+          "name": "Zhuangzi",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Caleidoscopio\n\nDaño base:\n\nAntes: 400 (+80 por nivel de habilidad) (+72% de ataque mágico)\n\nAhora: 415 (+83 por nivel de habilidad) (+73% de ataque mágico)\n\nHabilidad 2: A Dormir\n\nDaño base:\n\nAntes: 250 (+50 por nivel de habilidad) (+40% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño de acumulación:\n\nAntes: 125 (+25 por nivel de habilidad) (+20% de ataque mágico)\n\nAhora: 130 (+26 por nivel de habilidad) (+25% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Liu Bei",
+          "name": "Liu Bei",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 1: Disparo Doble\n\nDaño base:\n\nAntes: 110 (+22 por nivel de habilidad) (+22% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+30% de ataque físico)",
+          "lane": null
+        },
+        {
+          "displayName": "Sima Yi",
+          "name": "Sima Yi",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Tierras Baldías\n\nDaño base:\n\nAntes: 275 (+55 por nivel de habilidad) (+55% de ataque mágico)\n\nAhora: 240 (+48 por nivel de habilidad) (+45% de ataque mágico)\n\nDefinitiva: La Muerte Desciende\n\nDaño base:\n\nAntes: 530 (+265 por nivel de habilidad) (+110% de ataque mágico)\n\nAhora: 500 (+250 por nivel de habilidad) (+100% de ataque mágico)",
+          "lane": null
+        },
+        {
+          "displayName": "Angela",
+          "name": "Angela",
+          "changesText": "Atributos ajustados\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Andanada Abrasadora\n\nDaño base:\n\nAntes: 280 (+56 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 260 (+52 por nivel de habilidad) (+25% de ataque mágico)",
+          "lane": null
+        }
+      ]
+    },
+    {
       "id": "41d15390a2fe4a4cf1abda9a89f41679d0b3",
       "title": "Anuncio de actualización del servidor-03/12",
       "title_es": "Anuncio de actualización del servidor-03/12",

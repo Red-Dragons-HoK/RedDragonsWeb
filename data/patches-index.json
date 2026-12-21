@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "date": "2026-12-21",
+      "title": "22/12: notas del parche de la temporada 17, Sin Límites",
+      "count": 1,
+      "firstPatchId": "860101f4aad85a4d1da9dceab509e4ec8953",
+      "lastPatchId": "860101f4aad85a4d1da9dceab509e4ec8953"
+    },
+    {
       "date": "2026-12-02",
       "title": "Anuncio de actualización del servidor-03/12",
       "count": 1,
