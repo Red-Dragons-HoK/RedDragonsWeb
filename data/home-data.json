@@ -2691,6 +2691,14 @@
   ],
   "announcements": [
     {
+      "id": "471ab6fcacd02a47e9a8a6fa449f9e2053b2",
+      "title": "Medidas antitrampa",
+      "title_es": "Medidas antitrampa",
+      "pub_timestamp": "1798444800",
+      "category": "anti_cheat",
+      "heroChanges": []
+    },
+    {
       "id": "860101f4aad85a4d1da9dceab509e4ec8953",
       "title": "22/12: notas del parche de la temporada 17, Sin Límites",
       "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
