@@ -1,6 +1,27 @@
 {
   "patches": [
     {
+      "id": "f6e3afc7a926ea42efaa701af9f24f1ac887",
+      "title": "Anuncio de actualización del servidor-30/12",
+      "title_es": "Anuncio de actualización del servidor-30/12",
+      "pub_timestamp": "1798538400",
+      "category": "server_update",
+      "heroChanges": [
+        {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Mejoras de calidad\n\nSe mejoraron las mecánicas, los efectos de las habilidades y la experiencia de juego en general.\n\nVelocidad de ataque base del héroe\n\nAntes: 1000\n\nAhora: 1200\n\nHabilidad 1\n\nAumento de vel. de movimiento:\n\nAntes: +70% de velocidad de movimiento, disminuye progresivamente durante 2s\n\nAhora: +30% (+6% por nivel de habilidad) de velocidad de movimiento, disminuye gradualmente durante 3.5s\n\nHabilidad 2\n\nCambios en las mecánicas de habilidades:\n\nLa mina ahora explota al instantesi impacta contra un héroe enemigotras el lanzamiento.El primer héroe alcanzado es repelidoy lanzado por los aires durante 0.33 sen dirección opuesta a Huang Zhong.Cuanto más cerca esté el héroe,mayor será la distancia de repulsión.\n\nRevela a los objetivos alcanzados por la explosión.\n\nRalentización + Desgarro:\n\nAntes: solo se aplica a héroes\n\nAhora: se aplica a todos los enemigos\n\nDefinitiva\n\nDisparos de cañón:\n\nAntes: 5/7/9\n\nAhora: 6/7/8\n\nDaño adicional:\n\nAntes: 350 (+175 por nivel de habilidad)\n\nAhora: 300 (+150 por nivel de habilidad)",
+          "lane": null
+        },
+        {
+          "displayName": "Shi",
+          "name": "Shi",
+          "changesText": "Mejoras de calidad\n\nDefinitiva:\n\nNuevo efecto: usar la habilidad definitivadurante la atracción de la habilidad 1ahora también permite una segunda atracción.\n\nAjuste en los efectos: reinicia el enfriamiento de la habilidad 2 → otorga un uso adicional de la habilidad",
+          "lane": null
+        }
+      ]
+    },
+    {
       "id": "860101f4aad85a4d1da9dceab509e4ec8953",
       "title": "22/12: notas del parche de la temporada 17, Sin Límites",
       "title_es": "22/12: notas del parche de la temporada 17, Sin Límites",
@@ -2690,6 +2711,27 @@
     }
   ],
   "announcements": [
+    {
+      "id": "f6e3afc7a926ea42efaa701af9f24f1ac887",
+      "title": "Anuncio de actualización del servidor-30/12",
+      "title_es": "Anuncio de actualización del servidor-30/12",
+      "pub_timestamp": "1798538400",
+      "category": "server_update",
+      "heroChanges": [
+        {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Mejoras de calidad\n\nSe mejoraron las mecánicas, los efectos de las habilidades y la experiencia de juego en general.\n\nVelocidad de ataque base del héroe\n\nAntes: 1000\n\nAhora: 1200\n\nHabilidad 1\n\nAumento de vel. de movimiento:\n\nAntes: +70% de velocidad de movimiento, disminuye progresivamente durante 2s\n\nAhora: +30% (+6% por nivel de habilidad) de velocidad de movimiento, disminuye gradualmente durante 3.5s\n\nHabilidad 2\n\nCambios en las mecánicas de habilidades:\n\nLa mina ahora explota al instantesi impacta contra un héroe enemigotras el lanzamiento.El primer héroe alcanzado es repelidoy lanzado por los aires durante 0.33 sen dirección opuesta a Huang Zhong.Cuanto más cerca esté el héroe,mayor será la distancia de repulsión.\n\nRevela a los objetivos alcanzados por la explosión.\n\nRalentización + Desgarro:\n\nAntes: solo se aplica a héroes\n\nAhora: se aplica a todos los enemigos\n\nDefinitiva\n\nDisparos de cañón:\n\nAntes: 5/7/9\n\nAhora: 6/7/8\n\nDaño adicional:\n\nAntes: 350 (+175 por nivel de habilidad)\n\nAhora: 300 (+150 por nivel de habilidad)",
+          "lane": null
+        },
+        {
+          "displayName": "Shi",
+          "name": "Shi",
+          "changesText": "Mejoras de calidad\n\nDefinitiva:\n\nNuevo efecto: usar la habilidad definitivadurante la atracción de la habilidad 1ahora también permite una segunda atracción.\n\nAjuste en los efectos: reinicia el enfriamiento de la habilidad 2 → otorga un uso adicional de la habilidad",
+          "lane": null
+        }
+      ]
+    },
     {
       "id": "471ab6fcacd02a47e9a8a6fa449f9e2053b2",
       "title": "Medidas antitrampa",
@@ -5932,6 +5974,108 @@
     }
   ],
   "heroSearchIndex": {
+    "Huang Zhong": [
+      {
+        "patch": {
+          "id": "f6e3afc7a926ea42efaa701af9f24f1ac887",
+          "title": "Anuncio de actualización del servidor-30/12",
+          "title_es": "Anuncio de actualización del servidor-30/12",
+          "pub_timestamp": "1798538400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Mejoras de calidad\n\nSe mejoraron las mecánicas, los efectos de las habilidades y la experiencia de juego en general.\n\nVelocidad de ataque base del héroe\n\nAntes: 1000\n\nAhora: 1200\n\nHabilidad 1\n\nAumento de vel. de movimiento:\n\nAntes: +70% de velocidad de movimiento, disminuye progresivamente durante 2s\n\nAhora: +30% (+6% por nivel de habilidad) de velocidad de movimiento, disminuye gradualmente durante 3.5s\n\nHabilidad 2\n\nCambios en las mecánicas de habilidades:\n\nLa mina ahora explota al instantesi impacta contra un héroe enemigotras el lanzamiento.El primer héroe alcanzado es repelidoy lanzado por los aires durante 0.33 sen dirección opuesta a Huang Zhong.Cuanto más cerca esté el héroe,mayor será la distancia de repulsión.\n\nRevela a los objetivos alcanzados por la explosión.\n\nRalentización + Desgarro:\n\nAntes: solo se aplica a héroes\n\nAhora: se aplica a todos los enemigos\n\nDefinitiva\n\nDisparos de cañón:\n\nAntes: 5/7/9\n\nAhora: 6/7/8\n\nDaño adicional:\n\nAntes: 350 (+175 por nivel de habilidad)\n\nAhora: 300 (+150 por nivel de habilidad)"
+        }
+      },
+      {
+        "patch": {
+          "id": "22df629fa9c47a4577a9d11a256a3d89073b",
+          "title": "Anuncio de actualización del servidor-16/12",
+          "title_es": "Anuncio de actualización del servidor-16/12",
+          "pub_timestamp": "1765794600"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Ajustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Campo de Minas\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 360 (+72 por nivel de habilidad) (+80% de ataque físico adicional)\n\nColmillo\n\nAjustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Objetivo Avistado\n\nDaño base:\n\nAntes: 90 (+18 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 220 (+44 por nivel de habilidad) (+70% de ataque físico adicional)\n\nHabilidad 2: ¡A Rodar!\n\nDaño base:\n\nAntes: 150 (+30 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 260 (+52 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 70 (+14 por nivel de habilidad) (+20% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+30% de ataque físico adicional)\n\nDefinitiva: Tormenta de Espadas\n\nDaño base:\n\nAntes: 160 (+80 por nivel de habilidad) (+85% de ataque físico)\n\nAhora: 320 (+160 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 60 (+30 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 140 (+70 por nivel de habilidad) (+40% de ataque físico adicional)"
+        }
+      },
+      {
+        "patch": {
+          "id": "97f7ddacaa700a464caafe7a6d0c1de69b0f",
+          "title": "Anuncio de actualización del servidor-29/05",
+          "title_es": "Anuncio de actualización del servidor-29/05",
+          "pub_timestamp": "1748426400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Atributos potenciados\n\nEscudo mejorado\n\nHabilidad 2: Campo de Minas\n\nNuevo efecto:\n\nLa velocidad de lanzamiento aumenta si los objetivos enemigos están al alcance cuando no se está en modo torreta.\n\nEscudo:\n\nAntes: 320 (+64 por nivel de habilidad) (+4.5% de salud adicional)\n\nAhora: 360 (+72 por nivel de habilidad) (+5.5% de salud adicional)\n\nEnfriamiento:\n\nAntes: 8s (- 0.3s por nivel de habilidad)\n\nAhora: 8s (- 0.4s por nivel de habilidad)\n\nDr. Bian\n\nPotenciadores de atributos\n\nAumento del daño y la recuperación de la habilidad 2\n\nHabilidad 2: Diagnóstico Fatal\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 130 (+26 por nivel de habilidad) (+30% de ataque mágico)\n\nRecuperación base:\n\nAntes: 50 (+10 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+15% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
+          "title": "Anuncio de actualización del servidor-5 de septiembre",
+          "title_es": "Anuncio de actualización del servidor-5 de septiembre",
+          "pub_timestamp": "1725379200"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Huang Zhong",
+          "name": "Huang Zhong",
+          "changesText": "Se aumentó la velocidad de movimiento base.\n\nHuang Zhong aún tiene mucha fortaleza, y esperamos que este cambio lo vuelva más flexible en combate.\n\nAtributos base\n\nVelocidad de movimiento base:\n\nAntes: 350\n\nAhora: 365\n\nAtributos potenciados"
+        }
+      }
+    ],
+    "Shi": [
+      {
+        "patch": {
+          "id": "f6e3afc7a926ea42efaa701af9f24f1ac887",
+          "title": "Anuncio de actualización del servidor-30/12",
+          "title_es": "Anuncio de actualización del servidor-30/12",
+          "pub_timestamp": "1798538400"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Shi",
+          "name": "Shi",
+          "changesText": "Mejoras de calidad\n\nDefinitiva:\n\nNuevo efecto: usar la habilidad definitivadurante la atracción de la habilidad 1ahora también permite una segunda atracción.\n\nAjuste en los efectos: reinicia el enfriamiento de la habilidad 2 → otorga un uso adicional de la habilidad"
+        }
+      },
+      {
+        "patch": {
+          "id": "4f810c6fabb8ba4b52aa579ad633f8996b0d",
+          "title": "Anuncio de actualización del servidor-02/07",
+          "title_es": "Anuncio de actualización del servidor-02/07",
+          "pub_timestamp": "1782900000"
+        },
+        "category": "buff",
+        "hero": {
+          "displayName": "Shi",
+          "name": "Shi",
+          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Belleza de Seda\n\nDaño base:\n\nAntes: 150 (+30 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 160 (+32 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño de explosión:\n\nAntes: 150 (+30 por nivel de habilidad) (+33% de ataque mágico)\n\nAhora: 160 (+32 por nivel de habilidad) (+33% de ataque mágico)"
+        }
+      },
+      {
+        "patch": {
+          "id": "3e41f346aaeaba4fb5a907bada887829f970",
+          "title": "Anuncio de actualización del servidor-7 de noviembre",
+          "title_es": "Anuncio de actualización del servidor-7 de noviembre",
+          "pub_timestamp": "1730822400"
+        },
+        "category": "adjusted",
+        "hero": {
+          "displayName": "Shi",
+          "name": "Shi",
+          "changesText": "Pasiva: Truco de la Doncella\n\nCuanto más lejos está el enemigo, más daño inflige la habilidad.\n\nHabilidad 1: Huella de Seda\n\nLanza su artefacto, inflige daño a los enemigos y los atrae. Si se usa otra vez, arrastra al enemigo en la dirección designada.\n\nHabilidad 2: Belleza de Seda\n\nLanza un orbe de energía que inflige daño continuo a los enemigos al alcance por un breve periodo y luego explota para infligir daño adicional. Los enemigos quedan ralentizados la primera vez que el orbe los golpea.\n\nDefinitiva: Enfoque Único\n\nReinicia el enfriamiento de la habilidad 2 y ella recibe una mejora.\n\nDurante la mejora, la velocidad de movimiento aumenta y el enfriamiento de la habilidad 2 se reduce a la mitad. La habilidad 1 puede atraer al enemigo dos veces.\n\nAjustes en el balance de los héroes:"
+        }
+      }
+    ],
     "Dun": [
       {
         "patch": {
@@ -9512,36 +9656,6 @@
         }
       }
     ],
-    "Shi": [
-      {
-        "patch": {
-          "id": "4f810c6fabb8ba4b52aa579ad633f8996b0d",
-          "title": "Anuncio de actualización del servidor-02/07",
-          "title_es": "Anuncio de actualización del servidor-02/07",
-          "pub_timestamp": "1782900000"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Shi",
-          "name": "Shi",
-          "changesText": "Atributos potenciados\n\nSe aumentó el daño de habilidad\n\nHabilidad 2: Belleza de Seda\n\nDaño base:\n\nAntes: 150 (+30 por nivel de habilidad) (+50% de ataque mágico)\n\nAhora: 160 (+32 por nivel de habilidad) (+50% de ataque mágico)\n\nDaño de explosión:\n\nAntes: 150 (+30 por nivel de habilidad) (+33% de ataque mágico)\n\nAhora: 160 (+32 por nivel de habilidad) (+33% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "3e41f346aaeaba4fb5a907bada887829f970",
-          "title": "Anuncio de actualización del servidor-7 de noviembre",
-          "title_es": "Anuncio de actualización del servidor-7 de noviembre",
-          "pub_timestamp": "1730822400"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Shi",
-          "name": "Shi",
-          "changesText": "Pasiva: Truco de la Doncella\n\nCuanto más lejos está el enemigo, más daño inflige la habilidad.\n\nHabilidad 1: Huella de Seda\n\nLanza su artefacto, inflige daño a los enemigos y los atrae. Si se usa otra vez, arrastra al enemigo en la dirección designada.\n\nHabilidad 2: Belleza de Seda\n\nLanza un orbe de energía que inflige daño continuo a los enemigos al alcance por un breve periodo y luego explota para infligir daño adicional. Los enemigos quedan ralentizados la primera vez que el orbe los golpea.\n\nDefinitiva: Enfoque Único\n\nReinicia el enfriamiento de la habilidad 2 y ella recibe una mejora.\n\nDurante la mejora, la velocidad de movimiento aumenta y el enfriamiento de la habilidad 2 se reduce a la mitad. La habilidad 1 puede atraer al enemigo dos veces.\n\nAjustes en el balance de los héroes:"
-        }
-      }
-    ],
     "Menki": [
       {
         "patch": {
@@ -10999,50 +11113,6 @@
           "displayName": "Di Renjie",
           "name": "Di Renjie",
           "changesText": "Atributos potenciados\n\nAumento de la velocidad de movimiento base y del daño de las fichas de la habilidad 1 en el juego temprano.\n\n\"El Magistrado Di se ha mantenido al margen por un tiempo. Ya es hora de que castigue a sus oponentes\".\n\nAtributos base\n\nVelocidad de movimiento base:\n\nAntes: 360\n\nAhora: 370\n\nHabilidad 1: Respeta la Ley\n\nDaño base:\n\nAntes: 140 (+28 por nivel de habilidad) (+22% de ataque físico)\n\nAhora: 155 (+25 por nivel de habilidad) (+22% de ataque físico)"
-        }
-      }
-    ],
-    "Huang Zhong": [
-      {
-        "patch": {
-          "id": "22df629fa9c47a4577a9d11a256a3d89073b",
-          "title": "Anuncio de actualización del servidor-16/12",
-          "title_es": "Anuncio de actualización del servidor-16/12",
-          "pub_timestamp": "1765794600"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Huang Zhong",
-          "name": "Huang Zhong",
-          "changesText": "Ajustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 2: Campo de Minas\n\nDaño base:\n\nAntes: 200 (+40 por nivel de habilidad) (+60% de ataque físico)\n\nAhora: 360 (+72 por nivel de habilidad) (+80% de ataque físico adicional)\n\nColmillo\n\nAjustes de atributos\n\nSe ajustó el daño de habilidad\n\nHabilidad 1: Objetivo Avistado\n\nDaño base:\n\nAntes: 90 (+18 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 220 (+44 por nivel de habilidad) (+70% de ataque físico adicional)\n\nHabilidad 2: ¡A Rodar!\n\nDaño base:\n\nAntes: 150 (+30 por nivel de habilidad) (+65% de ataque físico)\n\nAhora: 260 (+52 por nivel de habilidad) (+80% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 70 (+14 por nivel de habilidad) (+20% de ataque físico)\n\nAhora: 110 (+22 por nivel de habilidad) (+30% de ataque físico adicional)\n\nDefinitiva: Tormenta de Espadas\n\nDaño base:\n\nAntes: 160 (+80 por nivel de habilidad) (+85% de ataque físico)\n\nAhora: 320 (+160 por nivel de habilidad) (+100% de ataque físico adicional)\n\nDaño prolongado:\n\nAntes: 60 (+30 por nivel de habilidad) (+50% de ataque físico)\n\nAhora: 140 (+70 por nivel de habilidad) (+40% de ataque físico adicional)"
-        }
-      },
-      {
-        "patch": {
-          "id": "97f7ddacaa700a464caafe7a6d0c1de69b0f",
-          "title": "Anuncio de actualización del servidor-29/05",
-          "title_es": "Anuncio de actualización del servidor-29/05",
-          "pub_timestamp": "1748426400"
-        },
-        "category": "buff",
-        "hero": {
-          "displayName": "Huang Zhong",
-          "name": "Huang Zhong",
-          "changesText": "Atributos potenciados\n\nEscudo mejorado\n\nHabilidad 2: Campo de Minas\n\nNuevo efecto:\n\nLa velocidad de lanzamiento aumenta si los objetivos enemigos están al alcance cuando no se está en modo torreta.\n\nEscudo:\n\nAntes: 320 (+64 por nivel de habilidad) (+4.5% de salud adicional)\n\nAhora: 360 (+72 por nivel de habilidad) (+5.5% de salud adicional)\n\nEnfriamiento:\n\nAntes: 8s (- 0.3s por nivel de habilidad)\n\nAhora: 8s (- 0.4s por nivel de habilidad)\n\nDr. Bian\n\nPotenciadores de atributos\n\nAumento del daño y la recuperación de la habilidad 2\n\nHabilidad 2: Diagnóstico Fatal\n\nDaño base:\n\nAntes: 100 (+20 por nivel de habilidad) (+30% de ataque mágico)\n\nAhora: 130 (+26 por nivel de habilidad) (+30% de ataque mágico)\n\nRecuperación base:\n\nAntes: 50 (+10 por nivel de habilidad) (+15% de ataque mágico)\n\nAhora: 65 (+13 por nivel de habilidad) (+15% de ataque mágico)"
-        }
-      },
-      {
-        "patch": {
-          "id": "49a08b57a93c8a4f1da92f8aaa07b302e7e4",
-          "title": "Anuncio de actualización del servidor-5 de septiembre",
-          "title_es": "Anuncio de actualización del servidor-5 de septiembre",
-          "pub_timestamp": "1725379200"
-        },
-        "category": "adjusted",
-        "hero": {
-          "displayName": "Huang Zhong",
-          "name": "Huang Zhong",
-          "changesText": "Se aumentó la velocidad de movimiento base.\n\nHuang Zhong aún tiene mucha fortaleza, y esperamos que este cambio lo vuelva más flexible en combate.\n\nAtributos base\n\nVelocidad de movimiento base:\n\nAntes: 350\n\nAhora: 365\n\nAtributos potenciados"
         }
       }
     ],

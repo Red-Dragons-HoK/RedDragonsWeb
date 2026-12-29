@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-29",
+  "patches": [
+    {
+      "id": "f6e3afc7a926ea42efaa701af9f24f1ac887",
+      "title": "Anuncio de actualización del servidor-30/12",
+      "title_es": "Anuncio de actualización del servidor-30/12",
+      "category": "server_update",
+      "pub_timestamp": "1798538400",
+      "heroChanges": [
+        {
+          "name": "Huang Zhong",
+          "displayName": "Huang Zhong",
+          "changesText": "Mejoras de calidad\n\nSe mejoraron las mecánicas, los efectos de las habilidades y la experiencia de juego en general.\n\nVelocidad de ataque base del héroe\n\nAntes: 1000\n\nAhora: 1200\n\nHabilidad 1\n\nAumento de vel. de movimiento:\n\nAntes: +70% de velocidad de movimiento, disminuye progresivamente durante 2s\n\nAhora: +30% (+6% por nivel de habilidad) de velocidad de movimiento, disminuye gradualmente durante 3.5s\n\nHabilidad 2\n\nCambios en las mecánicas de habilidades:\n\nLa mina ahora explota al instantesi impacta contra un héroe enemigotras el lanzamiento.El primer héroe alcanzado es repelidoy lanzado por los aires durante 0.33 sen dirección opuesta a Huang Zhong.Cuanto más cerca esté el héroe,mayor será la distancia de repulsión.\n\nRevela a los objetivos alcanzados por la explosión.\n\nRalentización + Desgarro:\n\nAntes: solo se aplica a héroes\n\nAhora: se aplica a todos los enemigos\n\nDefinitiva\n\nDisparos de cañón:\n\nAntes: 5/7/9\n\nAhora: 6/7/8\n\nDaño adicional:\n\nAntes: 350 (+175 por nivel de habilidad)\n\nAhora: 300 (+150 por nivel de habilidad)"
+        },
+        {
+          "name": "Shi",
+          "displayName": "Shi",
+          "changesText": "Mejoras de calidad\n\nDefinitiva:\n\nNuevo efecto: usar la habilidad definitivadurante la atracción de la habilidad 1ahora también permite una segunda atracción.\n\nAjuste en los efectos: reinicia el enfriamiento de la habilidad 2 → otorga un uso adicional de la habilidad"
+        }
+      ]
+    }
+  ]
+}
